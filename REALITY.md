@@ -47,3 +47,7 @@ What relationship links an underlying physical model, an observer's available ex
 ## Observer calibration — REALITY 011–012
 
 [Research record](research/017-reality-calibration.md). Repeated single-channel observations with an unknown persistent offset saturate at 50.54% expected binary accuracy for the specified weak hidden-geometry signal. A reference sharing the offset raises predicted accuracy to 98.54% with 1024 total scalar samples. Residual differential drift restores an accuracy ceiling; the modeled 95% target requires residual offset SD below 8.29e-7. This is a conditional Gaussian estimation result, not a physical instrument measurement or general law. Next: independent RC simulation, hardware calibration and spectral dimension.
+
+## Hidden dimensionality — REALITY 013
+
+[Research record](research/018-reality-hidden-dimension.md). A degree-matched ring and square torus with different intrinsic scale-dependent spectral dimensions share the same exact single-port diffusion transfer under uniform coupling. Local damping and a three-reading gain/offset-invariant ratio expose a hidden resolvent diagonal in this model. Simulations compare calibrated and naive templates; calibration is useful under strong shared errors but may lose accuracy under good calibration and high random noise. Next: infer spectral intervals rather than two known labels, independent physical verification, and published curved-circuit replication.
