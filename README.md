@@ -47,6 +47,12 @@ In v0.1, a single Euler refinement spot check differed by more than the assumed 
 
 The agreement is specific to the selected architecture and tested samples. The second method is implemented in the same codebase; independent external verification and physical validation remain outstanding. [Methodology and limitations](research/008-compiler-verification.md).
 
+## Flagship application: self-diagnosing physical networks
+
+[Experiment 009](research/009-fault-observability.md) investigates hidden resistor-fault localization from boundary transfer measurements. At the middle tested noise level, 16 selected coefficients localized 96.72% of single faults in the hyperbolic model versus 98.44% with all 36 coefficients; eight selected achieved 89.50% versus 67.17% for eight random. This is a simulated measurement-budget result, not reduced terminal count or a measured physical advantage. Exact baseline calibration, stronger tomography/measurement-design baselines, healthy cases and real bench verification remain necessary.
+
+Run `node experiments/fault_observability.js`. [Raw data](research/results/fault-observability-001.json).
+
 ## Six research divisions
 
 ![HOLOS CORE, MATTER, MEMORY, BOUNDARY, OPT and REALITY research divisions](docs/visuals/research-divisions.svg)
