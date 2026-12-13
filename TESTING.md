@@ -30,3 +30,7 @@ python experiments/certify_joint.py --verify joint_certificates.json
 ```
 
 See [observability report](research/025-observability-calculator.md). JS computational functions and the original fixed/separation-aware replay passed in the evaluation environment; the standalone Node test runner was not separately executed in this pass. Python endpoint witnesses were generated and verified locally with exact rational/integer arithmetic; the verifier rejects a deliberately tightened invalid endpoint. This does not constitute independent challenge validation.
+
+### Observability follow-up
+
+Actual Node v22.16.0 `node --test tests/observability.test.js` passed all four tests with no failures. Three copied JS sources matched repository blob hashes; the replay input was a verified projection of the archived fields actually used. Full checkout was unavailable due to DNS; no CI run claimed. The updated tests include exact contraction-ratio checks and rejection of nonpositive shifts. [Evidence](research/results/observability-node-001.json).
