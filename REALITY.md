@@ -16,3 +16,12 @@ Use prior compiler and electrical work as infrastructure, not the primary missio
 Define the question, write down competing models and a null hypothesis; identify what is observable and what is not. Freeze development settings, use fresh test seeds, track prediction errors as well as incorrect discoveries. When models are observationally equivalent, report equivalence rather than force an identification. Record numerical artifacts and refine solvers; do not tune on exposed test sets. Require independent verification and a literature novelty check before calling any result a discovery. No scheduled compute, autonomous repo writes or physical purchasing is enabled.
 
 Current result: [Reality boundary experiments](research/010-reality-boundary.md). Next target: metric inference and independent dynamical verification. No actual spacetime, quantum or gravity claim has been validated.
+
+## Six foundational questions
+
+1. Emergent distance — operational distance from observable interactions.
+2. Emergent curvature — distinguish geometric properties with uncertainty; [first four-point pilot](research/012-reality-four-point.md), not continuum curvature.
+3. Emergent dimension — investigate scale-dependent diffusion and volume growth, finite-size effects, and disagreement between estimators.
+4. Hidden physical laws — distinguish competing dynamical explanations and recognize equivalence.
+5. Holographic relationships — reproduce published boundary correlations before extensions.
+6. Novel physical predictions — a literature-checked prediction that survives independent numerical and physical verification.
