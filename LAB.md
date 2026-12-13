@@ -30,3 +30,7 @@ Future backends should expose the same observation and budget interface; extend 
 ## Unfamiliar law challenges — REALITY 020–021
 
 [Research record](research/023-holos-law-challenge.md). Run `node experiments/holos_law_challenge_v2.js` for a 22-reading pilot with eight mechanism families, necessary-condition rejection of symmetric linear relaxation, discrete recurrence fitting, and frozen new-time forecasts. On 80 fresh simulator cases, 189/240 time predictions meet tolerance; the heuristic selective policy accepts only 73 and succeeds on 72. Wave and circulation forecasts remain difficult. This is effective recurrence inference, not microscopic law discovery. Multi-port access and physical instrumentation are pending.
+
+## Multi-port instrument interface
+
+[Instrument documentation](instrument/README.md). The new instrument layer extends the scalar oracle with voltage drives, multiple ports, timed pulses, complex frequency responses, affine calibration and explicit scalar cost. Offline capture replay runs the same fixed protocol and validates response identities. The generic instrument interface is implemented; device-specific live adapters, physical safety review and hardware calibration remain pending. The existing blind law-challenge scripts still use their earlier scalar oracle; full cross-division integration remains a next gate.
