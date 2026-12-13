@@ -1,0 +1,4692 @@
+{
+  "schema": "holos.type-only-composition.v1",
+  "scope": "Abstract arbitrary membership, known positive region capacities, independently selectable binary types; each distinct site reveals only its type. No physical graph or noise assumption.",
+  "examples": [
+    {
+      "sizes": [
+        9,
+        9
+      ],
+      "N": 18,
+      "k": 2,
+      "minimumDifferentCountWeightGap": 9,
+      "witness": [
+        {
+          "mask": 0,
+          "weight": 0,
+          "count": 0
+        },
+        {
+          "mask": 1,
+          "weight": 9,
+          "count": 1
+        }
+      ],
+      "visitThreshold": 10,
+      "identifyThreshold": 10,
+      "gap": 0,
+      "stages": [
+        {
+          "queries": 0,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 1,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 2,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 3,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 4,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 5,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 6,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 7,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 8,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 9,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 10,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 11,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 12,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 13,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 14,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 15,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 16,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 17,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 18,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        }
+      ]
+    },
+    {
+      "sizes": [
+        6,
+        6,
+        6
+      ],
+      "N": 18,
+      "k": 3,
+      "minimumDifferentCountWeightGap": 6,
+      "witness": [
+        {
+          "mask": 0,
+          "weight": 0,
+          "count": 0
+        },
+        {
+          "mask": 1,
+          "weight": 6,
+          "count": 1
+        }
+      ],
+      "visitThreshold": 13,
+      "identifyThreshold": 13,
+      "gap": 0,
+      "stages": [
+        {
+          "queries": 0,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 1,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 2,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 3,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 4,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 5,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 6,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 7,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 8,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 9,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 10,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 10,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 11,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 11,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 12,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 12,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 13,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 14,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 15,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 16,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 17,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 18,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        }
+      ]
+    },
+    {
+      "sizes": [
+        4,
+        6,
+        8
+      ],
+      "N": 18,
+      "k": 3,
+      "minimumDifferentCountWeightGap": 2,
+      "witness": [
+        {
+          "mask": 3,
+          "weight": 10,
+          "count": 2
+        },
+        {
+          "mask": 4,
+          "weight": 8,
+          "count": 1
+        }
+      ],
+      "visitThreshold": 15,
+      "identifyThreshold": 17,
+      "gap": 2,
+      "stages": [
+        {
+          "queries": 0,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 1,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 2,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 3,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 4,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 5,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 6,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 7,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 8,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 9,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 10,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 10,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 11,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 11,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 12,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 12,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 13,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 13,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 14,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 14,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 15,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 16,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 17,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 18,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        }
+      ]
+    },
+    {
+      "sizes": [
+        5,
+        6,
+        7
+      ],
+      "N": 18,
+      "k": 3,
+      "minimumDifferentCountWeightGap": 4,
+      "witness": [
+        {
+          "mask": 3,
+          "weight": 11,
+          "count": 2
+        },
+        {
+          "mask": 4,
+          "weight": 7,
+          "count": 1
+        }
+      ],
+      "visitThreshold": 14,
+      "identifyThreshold": 15,
+      "gap": 1,
+      "stages": [
+        {
+          "queries": 0,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 1,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 2,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 3,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 4,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 5,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 6,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 7,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 8,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 9,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 10,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 10,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 11,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 11,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 12,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 12,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 13,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 13,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 14,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 15,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 16,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 17,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 18,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        }
+      ]
+    },
+    {
+      "sizes": [
+        3,
+        6,
+        9
+      ],
+      "N": 18,
+      "k": 3,
+      "minimumDifferentCountWeightGap": 0,
+      "witness": [
+        {
+          "mask": 3,
+          "weight": 9,
+          "count": 2
+        },
+        {
+          "mask": 4,
+          "weight": 9,
+          "count": 1
+        }
+      ],
+      "visitThreshold": 16,
+      "identifyThreshold": null,
+      "gap": null,
+      "stages": [
+        {
+          "queries": 0,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 1,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 2,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 3,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 4,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 5,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 6,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 7,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 8,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 9,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 10,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 10,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 11,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 11,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 12,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 12,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 13,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 13,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 14,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 14,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 15,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 15,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 16,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 17,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 18,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sizes": [
+        1,
+        1,
+        2
+      ],
+      "N": 4,
+      "k": 3,
+      "minimumDifferentCountWeightGap": 0,
+      "witness": [
+        {
+          "mask": 3,
+          "weight": 2,
+          "count": 2
+        },
+        {
+          "mask": 4,
+          "weight": 2,
+          "count": 1
+        }
+      ],
+      "visitThreshold": 4,
+      "identifyThreshold": null,
+      "gap": null,
+      "stages": [
+        {
+          "queries": 0,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 1,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 2,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 3,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 4,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sizes": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "N": 12,
+      "k": 4,
+      "minimumDifferentCountWeightGap": 3,
+      "witness": [
+        {
+          "mask": 0,
+          "weight": 0,
+          "count": 0
+        },
+        {
+          "mask": 1,
+          "weight": 3,
+          "count": 1
+        }
+      ],
+      "visitThreshold": 10,
+      "identifyThreshold": 10,
+      "gap": 0,
+      "stages": [
+        {
+          "queries": 0,
+          "worstCountDiameter": 4,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 1,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 2,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 3,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 4,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 5,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 6,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 7,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 8,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 9,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 10,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 11,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        },
+        {
+          "queries": 12,
+          "worstCountDiameter": 0,
+          "ambiguousTranscripts": []
+        }
+      ]
+    },
+    {
+      "sizes": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "N": 14,
+      "k": 4,
+      "minimumDifferentCountWeightGap": 0,
+      "witness": [
+        {
+          "mask": 3,
+          "weight": 5,
+          "count": 2
+        },
+        {
+          "mask": 8,
+          "weight": 5,
+          "count": 1
+        }
+      ],
+      "visitThreshold": 13,
+      "identifyThreshold": null,
+      "gap": null,
+      "stages": [
+        {
+          "queries": 0,
+          "worstCountDiameter": 4,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 1,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 2,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 3,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 4,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 5,
+          "worstCountDiameter": 3,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 6,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 7,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 8,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 9,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                2,
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 10,
+          "worstCountDiameter": 2,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 1,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 10,
+              "counts": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 11,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 2,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 6,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 11,
+              "counts": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 12,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 0,
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "observedTorusSites": 3,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 7,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 12,
+              "counts": [
+                3,
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 13,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 4,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 8,
+              "counts": [
+                2,
+                3
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "queries": 14,
+          "worstCountDiameter": 1,
+          "ambiguousTranscripts": [
+            {
+              "observedTorusSites": 5,
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "observedTorusSites": 9,
+              "counts": [
+                2,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sweep": {
+    "families": 750,
+    "equalSizes": 22,
+    "equalSizesWithGap": 0,
+    "finitePositiveGap": 93,
+    "unidentifiable": 326,
+    "noGap": 331
+  }
+}
