@@ -54,8 +54,15 @@ function observability(){
   // All coefficients nonnegative, <=4^k, so tail <= (4/d)^(K+1)/(d-4).
   function separationCertificate(sNumerator,sDenominator,K=640){
     const n=1024,m=32,N=8192n;
+    assert(Number.isSafeInteger(sNumerator)&&sNumerator>0&&Number.isSafeInteger(sDenominator)&&sDenominator>0,"s must be a positive rational");
+    assert(Number.isSafeInteger(K)&&K>=0,"invalid walk order");
     const sn=BigInt(sNumerator),sd=BigInt(sDenominator);
     const B=sd*N,A=4n*B+sn*N+sd;
+    // Both explicit adjacency matrices have exactly four unit neighbors per row.
+    // Infinity norm = 4 and the constant vector is an eigenvector with eigenvalue 4.
+    // Thus rho(A_graph/d) = ||A_graph/d||_infinity = 4B/A < 1.
+    const decayNumerator=4n*B,decayDenominator=A;
+    assert(decayNumerator<decayDenominator,"geometric tail requires contraction");
     let ring=Array(n).fill(0n),torus=Array(n).fill(0n);
     ring[0]=torus[0]=1n;
     let sumRing=0n,sumTorus=0n,powerB=1n,powerA=1n;
@@ -67,7 +74,7 @@ function observability(){
       ring=ring.map((_,i)=>ring[(i+1)%n]+ring[(i+n-1)%n]+ring[(i+2)%n]+ring[(i+n-2)%n]);
       torus=torus.map((_,i)=>torus[Math.floor(i/m)*m+(i+1)%m]+torus[Math.floor(i/m)*m+(i+m-1)%m]+torus[(i+m)%n]+torus[(i+n-m)%n]);
     }
-    const tailNumerator=B*(4n*B)**BigInt(K+1);
+    const tailNumerator=B*decayNumerator**BigInt(K+1);
     const delta=(sumRing-sumTorus)*(A-4n*B);
     const denominator=sd*powerA*(A-4n*B);
     const low=sn*(delta-tailNumerator),high=sn*(delta+tailNumerator);
@@ -75,7 +82,7 @@ function observability(){
     const scale=1000000n;
     assert(low>0n,"separation not established");
     const lo=(low*scale)/denominator,hi=(high*scale+denominator-1n)/denominator;
-    return {s:sNumerator/sDenominator,sRational:[sNumerator,sDenominator],walkOrder:K,lower:Number(lo)/1e6,upper:Number(hi)/1e6,positive:lo>0n,method:"BigInt closed-walk counts and geometric tail; exact integer comparisons"};
+    return {s:sNumerator/sDenominator,sRational:[sNumerator,sDenominator],walkOrder:K,lower:Number(lo)/1e6,upper:Number(hi)/1e6,positive:lo>0n,decay:{numerator:String(decayNumerator),denominator:String(decayDenominator),approximate:Number(decayNumerator)/Number(decayDenominator),strictlyBelowOne:decayNumerator<decayDenominator,method:"Both graphs are 4-regular: maximum absolute row sum is 4, and the all-ones vector is an eigenvector with eigenvalue 4."},method:"BigInt closed-walk counts and geometric tail; exact integer comparisons"};
   }
   function run(){
     const worlds=Array.from({length:256},(_,id)=>({id,bits:Array.from({length:8},(_,i)=>(id>>i)&1)}));
@@ -111,7 +118,7 @@ function observability(){
     const noiseWorlds=[0,1,2].map(id=>({id}));
     const c=compatible(noiseWorlds,[{interaction:"scalar",value:.5,error:.6}],w=>w.id);
     assert(JSON.stringify(c)==="[0,1]","compatibility example");
-    return {schema:"holos.observability.v1",assumptions:{blocks:8,sitesPerBlock:1024,coupling:"g=1/8192 per hidden site",dynamics:"symmetric linear diffusion",knownMembership:true,measurements:"exact normalized collocated real Laplace response; hub-only full transfer invariant",allowedS:[.1,.3]},certificates,schedules,subsetChecks,minimum:{nontrivialSplit:1,fullAssignment:8,fullTorusCount:8},repeated:summarize(repeated),noiseExample:{compatibleAtPointFive:c,scope:"compatibility sets are not equivalence partitions in general"}};
+    return {schema:"holos.observability.v1",assumptions:{blocks:8,sitesPerBlock:1024,coupling:"g=1/8192 per hidden site",dynamics:"symmetric linear diffusion",knownMembership:true,observationLocality:"Every allowed measurement factors through the types of its addressed blocks; no measured response depends on unaddressed block types.",measurements:"exact normalized collocated real Laplace response; hub-only full transfer invariant",allowedS:[.1,.3]},certificates,schedules,subsetChecks,minimum:{nontrivialSplit:1,fullAssignment:8,fullTorusCount:8},repeated:summarize(repeated),noiseExample:{compatibleAtPointFive:c,scope:"compatibility sets are not equivalence partitions in general"}};
   }
   return {partition,summarize,refinement,compatible,separationCertificate,run};
 }
