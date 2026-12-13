@@ -1,0 +1,119 @@
+{
+  "schema": "holos.paper-verification.v1",
+  "verifiedCommit": "cdc48537d3853c74a023862a89d9558e9a0704db",
+  "run": 49165448875,
+  "certificateJob": 151243787236,
+  "certificateConclusion": "success",
+  "results": [
+    {
+      "module": "observability",
+      "numeric": 8510,
+      "exact": 10627,
+      "maxDelta": 0
+    },
+    {
+      "module": "refinement",
+      "numeric": 216,
+      "exact": 18,
+      "maxDelta": 0
+    },
+    {
+      "module": "membership",
+      "numeric": 1057,
+      "exact": 36,
+      "maxDelta": 0
+    },
+    {
+      "module": "membership_contrast",
+      "numeric": 629,
+      "exact": 118,
+      "maxDelta": 2.220446049250313e-16
+    },
+    {
+      "module": "membership_crossing",
+      "numeric": 242,
+      "exact": 82,
+      "maxDelta": 2.220446049250313e-16
+    },
+    {
+      "module": "membership_crossport",
+      "numeric": 6998,
+      "exact": 974,
+      "maxDelta": 0
+    },
+    {
+      "module": "membership_crossport_audit",
+      "numeric": 15,
+      "exact": 4,
+      "maxDelta": 0
+    },
+    {
+      "module": "type_composition",
+      "numeric": 2062,
+      "exact": 8,
+      "maxDelta": 0
+    },
+    {
+      "module": "membership_mixed",
+      "numeric": 149,
+      "exact": 35,
+      "maxDelta": 0
+    },
+    {
+      "module": "membership_mixed_audit",
+      "numeric": 141,
+      "exact": 120,
+      "maxDelta": 0
+    },
+    {
+      "module": "limits_of_knowledge",
+      "numeric": 63,
+      "exact": 19,
+      "maxDelta": 0
+    },
+    {
+      "module": "multiscale_limits",
+      "numeric": 39,
+      "exact": 26,
+      "maxDelta": 0
+    },
+    {
+      "module": "multiscale_extended",
+      "numeric": 121,
+      "exact": 95,
+      "maxDelta": 1.0795210693868056e-78
+    }
+  ],
+  "totals": {
+    "modules": 13,
+    "numeric": 20242,
+    "exact": 12162,
+    "maxDelta": 2.220446049250313e-16
+  },
+  "observabilityTests": {
+    "passed": 5,
+    "total": 5
+  },
+  "frozenBaseline": "8e6344a9dacdac1cf65ab2d361dd3d8f4ce57740",
+  "relativeLinkAudit": {
+    "documents": 9,
+    "checked": 117,
+    "missing": 0,
+    "treeEntries": 213,
+    "externalLinksNotChecked": 25,
+    "scope": "Relative path existence against untruncated repository tree at verifiedCommit, not fragment or external-link validation."
+  },
+  "firstBrowserJob": {
+    "id": 151243787576,
+    "conclusion": "failure",
+    "reason": "Playwright 1.55.0 does not support chromium on ubuntu26.04-x64; browser audit skipped."
+  },
+  "retry": {
+    "commit": "117dab9b9110eaa6364476900811591b6bf3792b",
+    "run": 49165541017,
+    "change": "pin standard ubuntu-24.04 runner",
+    "certificateConclusion": "success",
+    "browserConclusion": "in_progress at time of evidence collection"
+  },
+  "scope": "Fresh checkout observed via GitHub Actions job results and logs. Exact strings/counts and declared numeric tolerance pass; byte-identical regeneration is not a claim."
+}
