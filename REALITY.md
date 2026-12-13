@@ -63,3 +63,7 @@ What relationship links an underlying physical model, an observer's available ex
 ## Six-capability research architecture
 
 See [SCIENTIFIC_ARCHITECTURE.md](SCIENTIFIC_ARCHITECTURE.md) for the integrated GEOMETRY, PHYSICS, OBSERVER, DISCOVERY, HOLOGRAPHY and MATTER roadmap. [REALITY 017](research/021-reality-local-observer.md) shows that local dimension bounds can exclude the true global dimension in heterogeneous graphs. Uniformly sampled ports improve point estimates but conservative sparse-sampling intervals are wide. Next: shared blind benchmark interface, law discrimination, independent solver and published-model replication.
+
+## REALITY 020–021 — Unfamiliar physical laws
+
+[Research record](research/023-holos-law-challenge.md). Under a specified calibrated collocated linear relaxation model, finite-decrement, scaling and log-convexity inequalities give falsification witnesses. 021 rejects 55/60 out-of-class simulator cases, misses five directed circulation cases, and retains all 20 diffusion/leakage cases. Frozen time forecasts meet tolerance on 189/240 observations; selective heuristic passes 72/73 accepted forecasts with low coverage. No unique governing law or physical validation established.
