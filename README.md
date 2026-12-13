@@ -16,6 +16,12 @@ Test whether non-Euclidean network topology can provide a measurable accuracy, l
 
 Latest pilot: invariant hyperbolic reservoir 58.33%; stronger direct statistical baseline 70.57% on 1,920 fresh synthetic test frames. Two ideal circuit solvers agree across 724 frequency points. The R1 linear prototype is a proposal only; no independent SPICE validation or measured hardware acceleration yet.
 
+### Beyond RF: boundary computing and unconventional architectures
+
+[Experiment 004 and broader research program](research/004-boundary-computing.md) · Run `node experiments/boundary_nonlinear.js`.
+
+With eight sensors on an 85-node simulated network, a nonlinear hyperbolic model recovered both hidden sources in 59.17% of cases at the highest tested absolute noise level, versus 50.56% for a nonlinear degree-matched rewired control. At lower noise the rewired model won. This exploratory result does not establish a general geometry advantage. See the research record for controls and limitations.
+
 ## Enter the laboratory
 
 [Visual workbench source](docs/index.html) · [Learning curriculum](CURRICULUM.md) · [Experiment record](research/001-workbench-and-reservoir.md)
