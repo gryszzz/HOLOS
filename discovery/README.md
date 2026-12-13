@@ -87,3 +87,8 @@ See [M3.1 evaluation contract](M3.1-EVALUATION.md) for proposed unknown-symmetry
 
 
 The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-only access resolves the finite scale ambiguity, never the graph-type ambiguity: every opaque root-shell assignment is available in both graph families at fixed scale. The 14-read lower bound follows from an adversary, not merely enumeration. The full 30-read bundle and the 19-read protocol solve joint identification, not shell recovery. Strict nonempty subset and strict superset controls are now included in the finite scorer. The continuous worked fixture receives equations, so its contribution is verification of exact transformation witnesses and scoring machinery, not unknown-law discovery.
+
+
+## M3.1 process pilot
+
+[Run the process pilot](m31-process-pilot.js) to test data-driven law selection within a declared positive monomial grammar. The hidden generator supplies continuous log parameters, 1,200 cases across matched, prior restriction, noise bound mismatch, detectable outside-grammar and observationally aliased outside-grammar regimes. The exact symbolic ledger is cross-checked independently of investigator claims. The investigator receives data and grammar rather than the true equation. [Metrics](m31-process-result.json) report two-sided model-inadequacy scores per track, truth retention, scalar credible coverage and symmetry recovery. The intentionally aliased outside-grammar case is a genuine negative result: observation access cannot guarantee detection. This is an authored process-separated pilot, not independent custody or completion of M3.1.

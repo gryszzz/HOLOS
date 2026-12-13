@@ -146,6 +146,8 @@ The eight-world observation partitions refine from (4,2,2) to (2,2,2,2) to eight
 
 The uniform-scale action $\ell\mapsto\lambda\ell$, $D\mapsto\lambda^2D$ preserves $r=D/\ell^2$ and the diffusion generator for a fixed graph. Known symmetry invariance is necessary, not sufficient, for identifiability; distinct orbits can share observations. The engine reports compatible sets and model-relative provenance rather than forcing a unique answer. Bounded-error compatibility and Bayesian calibration are separate evaluations.
 
+**M3.1 process pilot:** [first executable benchmark](discovery/m31-process-result.json) tests 1,200 authored noisy cases, data-driven selection within a supplied equation grammar, and two-sided inadequacy diagnostics. Generator, investigator and scorer execute as separate processes; independent custody and held-out model families remain open.
+
 **Next gate:** [M3.1 evaluation contract](discovery/M3.1-EVALUATION.md) — independently controlled hidden families, continuous parameters, noise, unknown-symmetry precision/recall, model-relative abstention and matched-access experiment design. This is a specification, not a completed blind benchmark.
 
 [Discovery research program](discovery/README.md) · [Reproduction workflow](https://github.com/gryszzz/HOLOS/actions/workflows/discovery-reproduce.yml)
