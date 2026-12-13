@@ -1,0 +1,15 @@
+{
+  "frozenCommit": "8e6344a9dacdac1cf65ab2d361dd3d8f4ce57740",
+  "toleranceAbsolute": 0.000001,
+  "method": "Executed exact computational function bodies retrieved from frozen commit in JavaScript evaluation environment; JSON round-trip before recursive comparison; not Node CLI or CI run",
+  "results": {
+    "theory002": {
+      "numbers": 10985,
+      "max": 0
+    },
+    "unified001": {
+      "numbers": 8219,
+      "max": 0
+    }
+  }
+}
