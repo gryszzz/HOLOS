@@ -1,0 +1,163 @@
+# Precision–cost tradeoffs in finite geometric observation models
+
+**HOLOS research project — draft, 13 December 2026**
+
+Research manuscript for internal review; not submitted or peer-reviewed. Authorship and affiliations remain to be confirmed.
+
+## Abstract
+
+Three hidden regions of capacities 3, 6 and 9 can remain compositionally ambiguous after every site has been observed: nine sites of one type may occupy either one region or two. Nevertheless, ten exact site-type observations suffice and are necessary to guarantee that the diameter of the compatible count set is at most one. We derive the deterministic worst-case acquisition cost for any allowed count diameter in an arbitrary-membership model with known positive capacities. The formula is a capacity-induced version of the Hamming-weight gap argument for partial symmetric functions, extended to multivalued targets and intrinsically ambiguous complete observations. We connect this cost to the standard scalar radius of information and instantiate it in two equal-size ring/torus blocks with exact graph diffusion responses. A fixed mixed-port schedule requires ten scalar queries, whereas a coarsened adaptive response policy requires six; the full-response adaptive optimum remains open. Certified integer enclosures establish a common spectral-dimension crossing and a dominant candidate among 24 sampled diffusion times under uniform bounded additive error. Rational response gaps yield a sufficient per-query error margin for the six-query policy. The emphasis is on explicit assumptions, reproducible arithmetic and finite-instance guarantees, rather than priority for the underlying information-complexity concepts or physical validation.
+
+## 1. Introduction
+
+Suppose three unobserved regions contain respectively 3, 6 and 9 labeled sites. Each region is uniformly of type R or T, but membership is unknown. Observing the type of all 18 sites need not identify the number of T regions. If nine sites are T, those sites may form the capacity-nine region or the union of the capacity-three and capacity-six regions. The same full binary observation admits counts one and two. Exact recovery is impossible even with complete access. In contrast, ten distinct site queries suffice to constrain the count to diameter one, and nine do not.
+
+The example separates the cost of obtaining observations from the precision attainable in the target. We study deterministic worst-case cost, not a probability of successful recovery. Our principal mathematical object is the minimum number of permitted scalar measurements required to guarantee a prescribed diameter of the compatible target set.
+
+Information-based complexity (IBC), partial identification, decision trees and bounded-error inverse problems provide the established conceptual setting [1–4]. The closest direct antecedent is Huffstutler et al. [5], Definition 25 and Lemma 28: for a nonconstant symmetric partial Boolean function, deterministic query complexity equals input length minus the minimum cross-output Hamming-weight gap plus one. Our site bits themselves are unweighted and exchangeable; capacity weights act on latent region types and generate the feasible Hamming layers. The identifiable Boolean special case is precisely within the antecedent. We give the corresponding capacity-induced relation for a count target, including cases in which no single-valued target function exists on the full observations, and state the cost for a prescribed target diameter. Weighted symmetric gates [6] and approximate search relations are established areas; priority for the diameter extension is not asserted. Our emphasis is an explicit geometric application and exact arithmetic witnesses.
+
+The study has four components: the subset-weight threshold, a certified blind scale and its sampled-scale dominance comparison, exact adaptive versus fixed budgets in a graph instance, and the sufficient error margin of that policy. The two measurement models below must not be conflated: the first uses binary site types for arbitrary capacities, the second uses rational graph responses for two equal blocks. Their costs share a target-diameter interpretation, not a common physical cost unit.
+
+## 2. The capacity-induced observation relation
+
+Let positive integer capacities be $n_1,\ldots,n_k$, with $N=\sum_i n_i$. The world consists of a partition of the $N$ labeled sites into regions of these capacities, together with an independent binary type assignment to each region. All memberships of the stated sizes and all assignments are admitted. A query reveals only the type of one selected physical site. Repeated queries add no information in this exact model.
+
+Let $S\subseteq\{1,\ldots,k\}$ be the set of T regions, $W(S)=\sum_{i\in S}n_i$ and $q(S)=|S|$. After $m$ distinct queries let $b$ be the number of T responses and $u=N-m$ the number of unobserved sites. The compatible target set is exactly
+
+$$
+C(b,m)=\{q(S): b\le W(S)\le b+u\}.
+$$
+
+Necessity follows by counting the observed sites of both types. For sufficiency, the $b$ known T sites and $m-b$ known R sites fit the respective type capacities; assign the remaining sites to the two types to reach $W(S)$ and $N-W(S)$, then partition each type into regions of the specified capacities. Arbitrary membership is essential to this completion argument.
+
+### Theorem 1 (resolution-dependent budget)
+
+For integer allowed diameter $h\ge0$, define
+
+$$
+\delta_h=\min\{|W(S)-W(T)|: |q(S)-q(T)|>h\},
+$$
+
+with the empty minimum equal to infinity. The optimal deterministic worst-case number of site-type queries is
+
+$$
+m_h=\begin{cases}
+0 & \delta_h=\infty,\\
+N-\delta_h+1 & 0<\delta_h<\infty,\\
+\text{impossible} & \delta_h=0.
+\end{cases}
+$$
+
+*Proof.* If the set of violating pairs is empty, the prior target diameter is at most $h$. If two violating counts have the same subset weight, every complete type vector of that weight is compatible with both, so even all sites do not guarantee the requested resolution. Otherwise, once $m>N-\delta_h$ distinct sites are queried, the compatible weight window has width smaller than $\delta_h$. It cannot contain any violating pair. For necessity, take a minimizing pair with weights $W_1\le W_2$. On an adaptive path, answer T for $W_1$ distinct queries and R for $N-W_2$ more distinct queries, returning consistent labels to repeats. Both worlds remain completable at every prefix, including the prefix of length $N-\delta_h$. The strategy cannot guarantee diameter at most $h$ there. A fixed distinct-site schedule attains the bound. $\square$
+
+For any complete type vector, the possible counts depend only on its Hamming weight. Thus the proof is the same window/adversary mechanism underlying the exact Boolean GAP identity of [5]. The subset capacities generate the promise and the possibly set-valued target relation. It is not a theorem about querying weighted coordinates or about pooled group tests.
+
+| Capacities | Exact count (h=0) | Diameter ≤1 | Diameter ≤2 | Diameter ≤3 |
+|---|---:|---:|---:|---:|
+| 3,6,9 | Impossible | 10 | 1 | 0 |
+| 5,6,7 | 15 | 8 | 1 | 0 |
+| 4,6,8 | 17 | 9 | 1 | 0 |
+| 9,9 | 10 | 1 | 0 | 0 |
+
+For 3,6,9, weight nine gives counts one and two, so $\delta_0=0$. The minimum weight gap between counts differing by more than one is nine, giving $m_1=18-9+1=10$. The other entries follow from enumerating subset weights; the executable audit independently checks every possible observed count and budget in these examples. Equal capacities $n$ give $W(S)=nq(S)$, so exact count identification coincides with the minimum budget forcing a visit to every region. Unequal capacities can break that coincidence.
+
+![Exact precision-cost curves](figures/precision-cost.svg)
+
+*Figure 1. Minimum worst-case acquisition cost by permitted compatible count diameter. The missing exact-count point for capacities 3,6,9 represents impossibility, not an unmeasured or infinite numeric observation. Lines connect discrete resolution levels for readability.*
+
+### Radius of information
+
+For a nonempty compatible finite set $C\subseteq\mathbb R$, the minimax absolute error over unrestricted real estimates $a$ satisfies
+
+$$
+\inf_a\max_{q\in C}|a-q|=\frac{\max C-\min C}{2}.
+$$
+
+The two extremes give a lower bound, and their midpoint attains it. This standard IBC identity [1] turns Theorem 1 into an exact cost-of-precision curve: $m_h$ is the minimum cost guaranteeing worst-case absolute estimation error at most $h/2$. Integer-only estimators have an additional rounding constraint; no such constraint is assumed here. The impossibility branch is a limit of the information itself rather than a failure of an estimator.
+
+## 3. A finite geometric instance: spectral scale and blindness
+
+Consider two nine-site blocks of independently chosen type R or T with arbitrary unknown membership and ascending site-ID internal ordering. R is the degree-four circulant on nine vertices with offsets ±1 and ±2; T is the periodic 3-by-3 square grid. There are \binom{17}{8}=24310$ unlabeled partitions (canonical first block contains site zero) and 97240 worlds after choosing types. The target $q$ is the number of T blocks, so $q=0,1,2$.
+
+In this section the observable is the intrinsic spectral dimension of the uncoupled two-block graph, not the response of a single port. For Laplacian $L$ and normalized heat trace $P(t)=\operatorname{tr}(e^{-tL})/n$,
+
+$$
+d_s(t)=-2t\frac{P'(t)}{P(t)}.
+$$
+
+Each block has adjacency matrix $H$ and $L=4I-H$. Vertex transitivity gives closed-walk counts $a_j=(H^j)_{00}$. With $F(t)=\sum_{j\ge0}a_jt^j/j!$, the dimension equals $2t(4-F'/F)$. For the mixed world, add the block heat traces before taking the ratio. In particular,
+
+$$
+d_{RT}=\frac{P_Rd_{RR}+P_Td_{TT}}{P_R+P_T}.
+$$
+
+The positive weights force the mixed value strictly between the homogeneous values unless all three coincide. Certified opposite signs of $d_{RR}-d_{TT}$ at the endpoints 0.999754985868 and 0.999754985869 prove by continuity the existence of a common crossing $t_*$ strictly inside this interval. This is an exact noninjectivity certificate on the target domain; no uniqueness of the crossing is proved. At $t=1.5$ the certified ordering is RR > RT > TT and each target is identified by an exact measurement.
+
+![Target partitions and sampled scale contrast](figures/scale-partitions.svg)
+
+*Figure 2. Target partition at the certified crossing, the separating scale and their joint exact observation, with sampled spectral contrast. The crossing is not simply a small rounded gap. The joint partition is no finer than the discrete partition at the separating scale. Late-time numerical contrast below the enclosure grid is illustrative, not certified nonzero.*
+
+At small times the dimension vanishes since the trace is smooth and positive at zero. At late times the normalized heat trace tends to the zero-eigenvalue multiplicity divided by graph size; its derivative decays exponentially, and the dimension again vanishes. A finite-time dimension is not a topological invariant or a claim about continuum geometry.
+
+### Bounded-error dominance on the declared candidate set
+
+Let $O(q,t)=d_s(q,t)$ and $y_t=O(q,t)+e_t$, with $|e_t|\le\varepsilon$. Errors can be chosen arbitrarily within their individual bounds, with no additional joint constraints. Exact equivalence partitions no longer describe the information; intersect the compatible sets associated with the measured values.
+
+Two counts can be jointly consistent with a measurement at $t$ iff their separation is at most $2\varepsilon$. If a candidate $t_d$ maximizes every pairwise separation over a declared finite set, any pair separated by another candidate is also separated by $t_d$. Conversely, a pair unresolved at $t_d$ admits a common midpoint at every candidate. Returning those midpoints along any deterministic adaptive path proves that no fixed or adaptive combination improves the worst-case diameter over one reading at $t_d$. This is a pairwise overlap argument, not equality of the realized compatible sets for every possible transcript.
+
+For 24 rational candidate times from 0.01 to 100, $t_d=1.5$ strictly dominates every other candidate in all three pair gaps. At $t_d$, the respective gaps for pairs (0,1), (0,2), (1,2) are approximately 0.069713057, 0.142218451 and 0.072505394. The comparison uses outward-rounded integer enclosures; all 69 comparisons are strict. The original 19-point set already extended to 16; the five added times (5,10,25,50,100) all pass. At times 25,50,100 each gap is bounded above by $10^{-15}$ at the output resolution. This is not a proof of continuous-time global dominance. The critical observable-error thresholds for diameter zero and one are respectively enclosed in [0.034856528497478,0.034856528497479] and [0.071109225445801,0.071109225445802]. Strictly below the lower endpoint the guarantee holds; at or above the upper endpoint it cannot be guaranteed with any candidate policy. Nonzero observable error can still give zero count-estimation error because the target is discrete.
+
+## 4. Fixed versus adaptive scalar resolvent queries
+
+Now couple every hidden site to a common hub with weight $g=1/18$. For the full Laplacian $L_f$ the permitted observation is one normalized scalar $s[(sI+L_f)^{-1}]_{ji}$ at $s=3/10$, either diagonal ($j=i$) or a distinct unordered pair. No simultaneous drives, other frequencies, arbitrary linear combinations, or hub stimuli are included. Scalar query count does not model energy, experimental setup time or hardware cost.
+
+The hidden block matrix is $D_r=(s+g)I+L_r$. Since $D_r^{-1}\mathbf1=\mathbf1/(s+g)$, elimination of the hub gives the common additive correction
+
+$$
+C_0=\frac{g^2}{(s+g)(s+1+g)}=\frac{25}{3904}.
+$$
+
+A cross-block query equals $C_0$ independent of both types and internal positions. A same-block query equals $C_0+s(D_r^{-1})_{ji}$. Rational Gaussian elimination of $(196I-45H)/45$ gives disjoint response classes: R, T, or C (cross-block) for distinct sites; R or T for diagonals. Full exact responses can contain additional position information.
+
+**Fixed lower bound.** A fixed mixed schedule with $d$ distinct diagonal sites and $e$ distinct cross edges can delete the diagonal sites and at most one endpoint of each remaining edge, leaving at least $18-d-e$ unmarked mutually nonadjacent sites. If $d+e\le9$, nine of them can constitute a block with no type-sensitive query. Flipping its type preserves the complete transcript while changing the target. Ten diagonal queries suffice because each block contains nine sites. The fixed mixed optimum is therefore ten, including under full rational responses.
+
+**Adaptive policy.** Query disjoint pairs (0,1),(2,3),(4,5),(6,7). If a cross response C is encountered, read both endpoints diagonally and return the sum of their type-T indicators. If both same-block types occur, return one. If four pair responses all reveal the same type, eight sites have that type; read sites 8 and 9 diagonally, stopping on a different type or concluding both blocks have the same type. Every leaf identifies the count; the maximum cost is six. Exhaustive enumeration gives 34 reachable leaves and depths two through six on respectively 6864, 53064, 24264, 7674 and 5374 worlds.
+
+**Coarsened lower bound.** For an arbitrary policy on the R/T/C alphabet, answer R to the first four queries; at most eight distinct addressed sites can be placed in one ring block A. If query five uses at most nine addressed sites in total, continue with R. Otherwise it is a pair of two fresh sites, place one in A and one in B, and answer C. In either case complete the membership with both RR and RT types compatible. No deterministic five-query policy can identify the target on all worlds. Six is thus optimal on the coarsened alphabet. The full rational-response adaptive optimum is only bounded between two and six, since the adversary has not specified position-sensitive exact responses. Adaptivity separations and decision-tree adversaries are standard [3]; these constants are results for the specified geometric instance.
+
+## 5. Policy-specific measurement precision
+
+For disjoint exact response classes, half their minimum interclass gap is a sufficient uniform additive error margin for nearest-template classification. The six-query policy uses only the four specified disjoint pairs and diagonals. Exact rational comparisons give:
+
+| Required classification | Minimum interclass half-gap |
+|---|---:|
+| Common off-diagonal class decoder, all pairs | 110716875/1079254588984 |
+| Each of the four policy cross pairs | 2471911425/1079254588984 |
+| Diagonal | 592950375/539627294492 |
+
+The diagonal margin binds; it is approximately 0.001098814646798. Under the exact forward model, if every scalar error has absolute value strictly smaller than this bound, nearest-template classification is correct at every queried node. Induction along the decision tree establishes the same terminal count in at most six scalar queries. The bound permits arbitrary correlated errors within the per-scalar bound, but does not cover unknown gain, offset, model mismatch or unbounded noise. The approximately 10.71 ratio is a comparison of sufficient *classification* half-gaps, not a ratio of optimal noisy-policy margins or transcript tolerances. The spectral-dimension oracle in Section 3 has a different observable and error unit.
+
+## 6. Exact arithmetic and reproducibility
+
+The rational resolvent solver verifies exact linear residuals, with additional full-system residual checks for the hub reduction. The integer spectral certificate uses positive closed-walk coefficients bounded by $4^j$. For truncation order $K$, the tail of $F$ is bounded by the first omitted dominating term $(4t)^{K+1}/(K+1)!$ multiplied by $1/(1-4t/(K+2))$, whenever the denominator is positive. The $F'$ tail is bounded by four times that quantity. Integer outward rounding at internal scale $10^{30}$ and output scale $10^{15}$ encloses the ratio; rational times and exact scaled endpoints are authoritative. The original archive uses $K=384$; the five extended times use $K=2048$. Floating-point eigenvalue checks are supplemental, not the basis of the proofs.
+
+The finite enumeration checks the policy across all 97240 worlds, while the adversary and completion arguments supply the lower bounds. The archive audit evaluates the tree's actual query-specific class alphabet rather than assuming the smallest global response gap applies to every query.
+
+See [reproduction instructions](REPRODUCIBILITY.md) and the [literature audit](literature-audit.md). The historical results and certificate sources are linked in [the research report](../research/030-limits-of-knowledge.md). Targeted Node replay of the spectral modules matched the integer-certificate projection checksum with source blob hashes checked. Whole regenerated JSON byte equality has not been established: the locally regenerated input and output archives differ in bytes from committed archives, and complete source/archive checkout was blocked by DNS. The precise origin of all byte differences has not been isolated. The clean-checkout workflow is configured separately; this draft does not assert it passed. Exact integer and rational comparisons, rather than floating-point display strings, are the decisive certificate checks.
+
+## 7. Discussion and scope
+
+A target can be unidentifiable at exact precision yet attainable at a coarser precision. Better observation access changes the cost curve; a different scale changes the separation of response intervals. But more observations need not improve the worst-case resolution if one candidate dominates every pairwise separation. These facts are complementary manifestations of partial identification under declared information, rather than evidence of a universal physical law.
+
+The model assumes known capacities and unrestricted membership, ideal graph responses and fixed permitted interventions. Global spectral trace data are not arbitrary local readings. No physical apparatus, continuum reconstruction, general multiscale advantage, optimal noisy decision tree, continuous-scale maximum or independent unknown-mechanism validation is claimed. The paper deliberately stops at the certified finite instances. The novelty of the capacity-diameter extension and the specific graph instance relative to all prior work is not established. No additional scientific experiment is part of this draft.
+
+## References
+
+1. Traub, J. F., Wasilkowski, G. W., and Woźniakowski, H. *Information-Based Complexity*. Academic Press, 1988.
+2. Manski, C. F. *Partial Identification of Probability Distributions*. Springer, 2003.
+3. Buhrman, H., and de Wolf, R. [Complexity measures and decision tree complexity: a survey](https://doi.org/10.1016/S0304-3975(01)00144-X). Theoretical Computer Science, 2002.
+4. Engl, H. W., Hanke, M., and Neubauer, A. *Regularization of Inverse Problems*. Kluwer, 1996.
+5. Huffstutler, T., Kapshikar, U., Miloschewsky, D., and Podder, S. [A Framework for Ruling out Quantum Speedups](https://doi.org/10.4230/LIPIcs.MFCS.2026.10). MFCS 2026, Definition 25 and Lemma 28.
+6. [Bounded Depth Circuits with Weighted Symmetric Gates: Satisfiability, Lower Bounds and Compression](https://doi.org/10.4230/LIPIcs.MFCS.2016.82). MFCS 2016.
+
+The manuscript bibliography is provisional and requires final bibliographic and related-work review before submission.
