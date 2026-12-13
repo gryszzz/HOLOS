@@ -1,0 +1,18 @@
+{
+  "schema": "holos.frozen.v1",
+  "commit": "8e6344a9dacdac1cf65ab2d361dd3d8f4ce57740",
+  "files": {
+    "theory/engine_v2.js": "9831a5235e4af608f4f7ba9f488ece15084394fa",
+    "theory/engine.js": "d9a0d7567205b28076158a451ae9654a7691fa87",
+    "instrument/holos_instrument.js": "6ff52524c5132a624c44313d5f4e9bc82ac9dd59",
+    "theory/benchmark_v2.js": "bc44339e8ad23bf6cc194f9dc6c3189229341b9e"
+  },
+  "historical": {
+    "artifact": "research/results/theory-002.json",
+    "blob": "e5e2db13fc1b307ec73c6a31d3b217e5a74a87de",
+    "retained": 51,
+    "total": 64,
+    "scope": "authored family-informed benchmark, not independent unknown-law test"
+  },
+  "independentScore": null
+}
