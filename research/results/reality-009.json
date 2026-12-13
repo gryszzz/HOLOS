@@ -452,28 +452,88 @@
   ],
   "noiseTests": [
     {
+      "reps": 1,
       "sd": 1e-7,
       "total": 240,
-      "correct": 192,
-      "uncalibratedCorrect": 150
+      "correct": 240,
+      "uncalibratedCorrect": 166
     },
     {
+      "reps": 1,
       "sd": 0.000001,
       "total": 240,
-      "correct": 193,
-      "uncalibratedCorrect": 149
+      "correct": 240,
+      "uncalibratedCorrect": 163
     },
     {
+      "reps": 1,
       "sd": 0.00001,
       "total": 240,
-      "correct": 173,
-      "uncalibratedCorrect": 152
+      "correct": 209,
+      "uncalibratedCorrect": 163
     },
     {
+      "reps": 1,
       "sd": 0.0001,
       "total": 240,
-      "correct": 142,
-      "uncalibratedCorrect": 147
+      "correct": 137,
+      "uncalibratedCorrect": 153
+    },
+    {
+      "reps": 4,
+      "sd": 1e-7,
+      "total": 240,
+      "correct": 240,
+      "uncalibratedCorrect": 166
+    },
+    {
+      "reps": 4,
+      "sd": 0.000001,
+      "total": 240,
+      "correct": 240,
+      "uncalibratedCorrect": 163
+    },
+    {
+      "reps": 4,
+      "sd": 0.00001,
+      "total": 240,
+      "correct": 231,
+      "uncalibratedCorrect": 163
+    },
+    {
+      "reps": 4,
+      "sd": 0.0001,
+      "total": 240,
+      "correct": 153,
+      "uncalibratedCorrect": 153
+    },
+    {
+      "reps": 16,
+      "sd": 1e-7,
+      "total": 240,
+      "correct": 240,
+      "uncalibratedCorrect": 166
+    },
+    {
+      "reps": 16,
+      "sd": 0.000001,
+      "total": 240,
+      "correct": 240,
+      "uncalibratedCorrect": 163
+    },
+    {
+      "reps": 16,
+      "sd": 0.00001,
+      "total": 240,
+      "correct": 237,
+      "uncalibratedCorrect": 163
+    },
+    {
+      "reps": 16,
+      "sd": 0.0001,
+      "total": 240,
+      "correct": 158,
+      "uncalibratedCorrect": 153
     }
   ]
 }
