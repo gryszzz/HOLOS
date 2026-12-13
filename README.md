@@ -1,251 +1,218 @@
-# HOLOS — Hyperbolic Simulation Engine
+# HOLOS
 
-![HOLOS research lab: geometry as a computational resource](docs/visuals/holos-banner.svg)
+![HOLOS — an experimental laboratory for unknown physical systems](docs/visuals/holos-banner.svg)
 
-**An independent research laboratory for designing, simulating and verifying unconventional physical computing architectures.**
+**Hyperbolic Simulation Engine / REALITY research laboratory**
 
-[Start the lab](#start-the-lab) · [Compiler](#the-holos-compiler) · [Research evidence](#research-evidence) · [Hardware](#from-equations-to-electronics) · [Roadmap](#development-roadmap) · [Research program](RESEARCH_PROGRAM.md)
+HOLOS is an independent research project investigating how geometry, effective dynamics and hidden physical structure can be inferred from restricted observations. It combines classical graph simulations, inverse problems, experimental design and ideal electronic models in a shared evidence-driven laboratory.
 
-`RESEARCH PROTOTYPE` · `LOCAL EXECUTION` · `REPRODUCIBLE SIMULATIONS` · `HARDWARE NOT VALIDATED`
+> Can we reconstruct the geometry of an unseen reality from the laws that emerge within it?
 
-## Primary frontier — HOLOS REALITY
+[Run HOLOS](#run-the-laboratory) · [Research architecture](#six-scientific-divisions) · [Evidence](#research-evidence) · [Next frontiers](#next-frontiers) · [Hardware](#from-simulation-to-physical-experiment)
 
-**Investigate how observable geometry and effective physical laws arise from hidden interactions, and determine the limits of what boundary information can reveal.**
+**Current status:** Executable research prototype. Simulated validation and internal numerical checks only; no demonstrated new fundamental law, physical spacetime reconstruction or completed hardware laboratory.
 
-[Reality research program](REALITY.md) · [Reality 001–002 experiment](research/010-reality-boundary.md) · [Refined inference engine](experiments/reality_boundary_v2.js)
+## The research problem
 
-Four classical artificial-world families share a static boundary map. Two distinct hidden realizations also share exactly the same full zero-initial-state transfer function. A refined model-order inference benchmark correctly identifies the effective response order for 238 of 240 fresh simulated worlds at normalized noise SD 0.002, without claiming to distinguish observationally equivalent interiors. This is an elementary classical inverse-problem demonstration, not proof of holographic spacetime. All previous engineering experiments remain available as supporting infrastructure.
+An observer may be able to predict every available measurement while remaining unable to identify the system's actual internal structure. HOLOS investigates this distinction through controlled artificial worlds.
 
-The next research gates are blind metric inference, replication of published hyperbolic-circuit results, nonlinear boundary correlations, and independent verification of genuinely novel predictions.
+| Layer | Meaning |
+|---|---|
+| **Underlying reality** | Internal states, connectivity, dynamics and initial conditions |
+| **Observable reality** | Outputs accessible through a specified measurement and intervention protocol |
+| **Effective reality** | A mathematical model that predicts the observed behavior, without necessarily identifying a unique interior |
 
-### REALITY 003–004 — Blind metric inference
+Two models are observationally equivalent under an experiment family if their output probability laws agree for every experiment in that family. Expanding the allowed experiments can refine the equivalence classes, but cannot guarantee unique reconstruction. This is established systems and statistical theory; HOLOS applies it to artificial geometry and physical-computing experiments.
 
-[Metric inference research record](research/011-reality-metric.md) · [Feasibility engine](experiments/reality_metric_bounds.js) · [Raw results](research/results/reality-004.json)
+## HOLOS LAB — a unified black-box environment
 
-Recovered observable shortest-path distances from simulated impulse responses without passing graph connectivity to the estimator. On 80 fresh weighted worlds, conservative mathematical feasibility bounds produced 1,161 correct singleton distances out of 2,240 pairs (51.83% coverage) at normalized noise SD 1e-6, conditional on known model and parameter bounds; no true distance was excluded. At greater noise coverage falls sharply. Internal uniformization/RK4 cross-checks agree to below 8e-13 absolute error. This is classical graph metric inference, not curvature or spacetime reconstruction, and the underlying short-time heat-kernel law is established mathematics.
+![Implemented observation and evaluation protocol](docs/visuals/discovery-pipeline.svg)
 
-## The engineering foundation
+The current implementation separates a hidden simulated world, a restricted observation interface, an investigator and an evaluator. The investigator receives measurements, error bounds and a fixed budget, not the hidden graph or mechanism label. Its evidence ledger records hypotheses, observations, predictions, failures and unresolved properties.
 
-Conventional software specifies instructions for a pre-existing processor. HOLOS asks a different question:
+The executable pilot supports twenty-node weighted graphs, linear diffusion, cubic local dynamics, saturating readout and combinations of these mechanisms. It uses one accessible node, controlled initial impulses and 18 scalar observations per run. The investigator is separated at the interface level, not by a process or security boundary.
 
-> Can we design the structure of a physical system so that its natural dynamics perform part of a useful computation?
+[Laboratory interface and JSON record](LAB.md) · [Pilot implementation](experiments/holos_blackbox_v2.js) · [Experimental report](research/022-holos-blackbox.md)
 
-A graph defines which components interact; electrical or other physical laws define how they interact. Together, geometry, coupling, nonlinear dynamics, input locations and measurement channels determine what information can be transformed or recovered. HOLOS explores those design variables rather than assuming any one geometry is always better.
+## Six scientific divisions
 
-The long-term goal is a **physical-computation compiler**: specify a task, search candidate architectures under resource constraints, simulate them, compare against strong alternatives, and export an experimentally testable design. Today the compiler supports one synthetic task and the circuit models are idealized. It is not a general hardware compiler, a demonstrated accelerator, a new fundamental force, or a test of whether the universe is holographic.
+![Six current HOLOS research divisions](docs/visuals/research-divisions.svg)
 
-## The HOLOS compiler
-
-![Five-stage discovery pipeline: specify, generate, simulate, select and verify](docs/visuals/discovery-pipeline.svg)
-
-The current v0.2 compiler evaluates 23 candidates per run: hyperbolic, ring, task-aligned hierarchical, scrambled-group and rewired families; three nonlinear coefficients; and eight connected degree-preserving mutations. Every candidate has 29 nodes and 63 links, with 16 input ports, eight readout nodes and three measurement times. The software selects using development data, freezes the readout, then evaluates on held-out inputs.
-
-For the example task, four groups of four input values are supplied. The desired result is the variance of the four group means. The network generates features through its dynamics; a trained affine readout estimates the target. Direct digital arithmetic computes the target exactly and is the reference, not something HOLOS has surpassed.
-
-![Actual compiler v0.2 held-out R² scores for all selected architectures](docs/visuals/compiler-results.svg)
-
-The structured hierarchy won all three exploratory runs across compiler versions. In the latest run, swapping group assignments while preserving the hierarchical graph up to relabeling reduced its score from 0.717 to −0.061 (each family selected its nonlinear coefficient on development data). This supports task-aligned architecture design, not universal hyperbolic superiority. The winning architecture is a manually designed starting candidate; search mutations have not demonstrated a better architecture.
-
-[Actual graph visualization from run 001](docs/compiler-001.svg) · [Compiler v0.2 code](experiments/geometry_compiler_v2.js) · [Full v0.2 run record](research/results/compiler-003.json)
-
-### Numerical verification, not just optimization
-
-In v0.1, a single Euler refinement spot check differed by more than the assumed sensor noise. Version 0.2 uses fourth-order Runge–Kutta and checks the selected design on all 300 held-out examples without retraining its readout.
-
-| Check | Result (seed 731) |
-|---|---:|
-| RK4 step 0.05 vs 0.025: maximum voltage difference | 1.60 × 10⁻⁶ |
-| RK4 0.025 vs Heun 0.00625: maximum voltage difference | 6.39 × 10⁻⁶ |
-| Assumed sensor noise SD (normalized units) | 1.00 × 10⁻⁴ |
-| Held-out R², original RK4 | 0.716653 |
-| Held-out R², refined RK4 | 0.716659 |
-| Held-out R², Heun | 0.716275 |
-
-The agreement is specific to the selected architecture and tested samples. The second method is implemented in the same codebase; independent external verification and physical validation remain outstanding. [Methodology and limitations](research/008-compiler-verification.md).
-
-## Flagship application: self-diagnosing physical networks
-
-[Experiment 009](research/009-fault-observability.md) investigates hidden resistor-fault localization from boundary transfer measurements. At the middle tested noise level, 16 selected coefficients localized 96.72% of single faults in the hyperbolic model versus 98.44% with all 36 coefficients; eight selected achieved 89.50% versus 67.17% for eight random. This is a simulated measurement-budget result, not reduced terminal count or a measured physical advantage. Exact baseline calibration, stronger tomography/measurement-design baselines, healthy cases and real bench verification remain necessary.
-
-Run `node experiments/fault_observability.js`. [Raw data](research/results/fault-observability-001.json).
-
-## Six research divisions
-
-![HOLOS CORE, MATTER, MEMORY, BOUNDARY, OPT and REALITY research divisions](docs/visuals/research-divisions.svg)
-
-| Division | Engineering objective | Evidence or proposed first milestone |
+| Division | Scientific responsibility | Current evidence |
 |---|---|---|
-| **CORE** | Nonlinear mathematical transformations | [Nonlinear product and topology controls](research/006-geometry-controls.md); stronger multi-input benchmarks |
-| **MATTER** | Programmable wave routing, filters, resonant structures | Proposed: tunable pass/stop bands versus ordinary filters |
-| **MEMORY** | Persistent distributed states and recovery after perturbation | Proposed: bistable dynamics and recall versus conventional attractor networks |
-| **BOUNDARY** | Internal-state inference and boundary operators | [Sparse source-reconstruction pilot](research/004-boundary-computing.md); stronger inverse solvers |
-| **OPT** | Physical relaxation toward mathematical solutions | Proposed: convex quadratic solver versus digital alternatives |
-| **REALITY** | Artificial curvature, propagation and bulk-boundary models | [Geometry and wave labs](labs.py); reproduce published measurements |
+| **GEOMETRY** | Reconstruct operational distance, spectral dimension, curvature proxies and connectivity | [Metric inference](research/011-reality-metric.md), [label-free dimension](research/019-reality-spectrum.md), [local/global limits](research/021-reality-local-observer.md) |
+| **PHYSICS** | Infer candidate mathematical interactions and predict new responses | [Restricted black-box prediction](research/022-holos-blackbox.md) |
+| **OBSERVER** | Identify equivalence classes, inaccessible properties and uncertainty | [Hidden equivalence](research/013-reality-observation-and-equivalence.md), [intervention hierarchy](research/015-reality-intervention-hierarchy.md) |
+| **DISCOVERY** | Select experiments that distinguish compatible explanations under a budget | [Active measurement pilot](research/020-reality-active-discovery.md) |
+| **HOLOGRAPHY** | Investigate bulk–boundary relationships and reproduce published models | Classical boundary counterexamples; published curved-circuit and nonlinear holographic replication pending |
+| **MATTER** | Implement and test numerical predictions in electronic networks | [Ideal RC behavioral model](hardware/n1/README.md), internal numerical checks; physical tests pending |
 
-These are research directions, not marketed products. The current convex biased-cubic cell has a unique equilibrium for fixed inputs and cannot itself provide multistable memory.
+These are integrated research responsibilities, not six finished software packages or autonomous agents. See the [scientific architecture and verification gates](SCIENTIFIC_ARCHITECTURE.md).
 
-## Start the lab
+## Research evidence
 
-Clone the project:
+### 01 / Hidden dimensionality
+
+![Calculated intrinsic spectral dimensions of the ring and torus](docs/visuals/reality-dimension.svg)
+
+A degree-matched ring and square torus containing 4,096 hidden nodes each share the same exact unperturbed single-port transfer under uniform coupling. At normalized diffusion time 32 their intrinsic spectral dimensions are approximately 1.0027 and 2.0079. Local damping can reveal hidden spectral information under additional actuator access. These are classical graph properties, not measurements of spacetime.
+
+[Experiment 013](research/018-reality-hidden-dimension.md) · [Source](experiments/reality_hidden_dimension.js) · [Numerical data](research/results/reality-013.json)
+
+### 02 / Predictive validation in the black-box lab
+
+![Actual pass counts from REALITY 019](docs/visuals/reality-predictions.svg)
+
+Under the same 18-reading budget, the refined empirical predictor passed 117 of 120 withheld-amplitude checks (97.5%) compared with 84 of 120 (70%) for the baseline on 60 fresh simulated worlds. Three refined predictions failed. The tests interpolate amplitude at previously sampled times, using a candidate readout form informed by the simulator family; they are not general physical-law discovery.
+
+[Experiment 019](research/022-holos-blackbox.md) · [Results and example ledger](research/results/reality-019.json)
+
+### 03 / Selected research record
+
+| Experiment | Result | Important limitation |
+|---|---|---|
+| [REALITY 001–002](research/010-reality-boundary.md) | 238/240 effective response orders identified at noise SD .002 | Equivalent interiors remain indistinguishable |
+| [003–004](research/011-reality-metric.md) | 1,161/2,240 uniquely resolved distance pairs at SD 10⁻⁶; all correct in that test | Conditional known weight and diffusion bounds; 51.83% coverage |
+| [005](research/012-reality-four-point.md) | Exact observed-submetric four-point statistic in 71/80 noiseless worlds | Not continuum curvature; noise sharply reduces coverage |
+| [006–007](research/013-reality-observation-and-equivalence.md) | Exact observable equivalence of three different hidden graphs | Restricted linear diffusion protocol |
+| [008–009](research/015-reality-intervention-hierarchy.md) | Local interventions can expose hidden modes; some single-site equivalences persist | Additional internal actuator access required |
+| [010–012](research/016-reality-information-cost.md) | Fourth-power weak-intervention sample cost in the specified Gaussian model | Known hypotheses and noise model; [calibration limits](research/017-reality-calibration.md) |
+| [014](research/019-reality-spectrum.md) | 30/30 tested dimension intervals enclose ground truth without geometry labels | Idealized global spectral observations; some wide intervals |
+| [015–016](research/020-reality-active-discovery.md) | Direct return probabilities reduce dimension uncertainty in the tested examples | Different assumed measurement access; active resolvent scheduling has mixed results |
+| [017](research/021-reality-local-observer.md) | 934/1,280 local intervals exclude the global dimension if interpreted globally | Sparse local observations do not establish global geometry |
+| [018–019](research/022-holos-blackbox.md) | Unified pilot with 18 scalar measurements per run | Weak nonlinear behavior remains unresolved; validation is simulated |
+
+The studies use different tasks and assumptions; they are not one comparable leaderboard. See [REALITY.md](REALITY.md) for the full research program and [the earlier engineering foundation](research/ENGINEERING_FOUNDATION.md) for physical-computation, RF, compiler and fault-observability experiments.
+
+## Mathematical foundation
+
+For symmetric linear graph diffusion with Laplacian $L$, the heat kernel and normalized global return probability are
+
+$$
+H(t)=e^{-tL}, \qquad P(t)=\frac{1}{n}\operatorname{tr}H(t).
+$$
+
+The scale-dependent spectral dimension is
+
+$$
+d_s(t)=-2t\frac{d}{dt}\log P(t).
+$$
+
+Local return probabilities are not generally equal to the global trace. The engine must distinguish local, sampled and global geometry. Log-convexity of return probabilities permits conditional interval bounds from finite-time observations; the assumptions must be verified before interpreting them.
+
+A separate intervention model compares two equivalent unperturbed systems with a shared observable-to-hidden Green-function vector $v$ and hidden diagonal responses $a_A,a_B$. Local positive damping $\epsilon$ gives
+
+$$
+\Delta G(\epsilon)=\frac{\epsilon^2(a_A-a_B)vv^{\mathsf T}}{(1+\epsilon a_A)(1+\epsilon a_B)}.
+$$
+
+If the leading coefficient is nonzero, the weak-intervention distinguishing signal scales quadratically. Under fixed independent Gaussian noise and two known hypotheses, the required number of observations for fixed discrimination accuracy then scales as $N\propto\epsilon^{-4}$. These are model-specific consequences of established mathematics, not new universal laws.
+
+[Derivation and scope](research/014-reality-intervention.md) · [Information cost](research/016-reality-information-cost.md)
+
+## Run the laboratory
+
+Clone the repository:
 
 ```sh
 git clone https://github.com/gryszzz/hyperbolic-simulation-engine.git
 cd hyperbolic-simulation-engine
 ```
 
-### Visual workbench
+### Unified lab
 
-Open [docs/index.html](docs/index.html) locally in a browser (download the repository first). No server, API key or npm packages are required. GitHub's source viewer is not the running application; GitHub Pages has not been enabled.
-
-| Workbench | Available experiment |
-|---|---|
-| Circuit dynamics | Select source and probe, observe RC diffusion, calculate LC frequency response, export CSV |
-| Boundary intelligence | Blind source localization and seeded synthetic tests |
-| Hardware design | Representative LC diagram, component quantities and SPICE exports |
-
-Browser interaction is not yet end-to-end verified. Browser and Python models remain separate implementations. [Learning curriculum](CURRICULUM.md).
-
-### Command-line experiments
-
-Node.js, no third-party packages for the JavaScript experiments:
+Node.js; no third-party packages, API key or service needed.
 
 ```sh
-node experiments/geometry_compiler_v2.js compiler/verification.json result.json
-node experiments/geometry_controls.js
-node experiments/boundary_nonlinear.js
-node experiments/rf_invariant.js
-```
-
-Python 3 for the geometry and electrical labs; install NumPy and SciPy in an isolated environment for the numerical validation scripts:
-
-```sh
-python -m venv .venv
-# macOS / Linux:
-source .venv/bin/activate
-# Windows PowerShell alternative: .venv\Scripts\Activate.ps1
-python -m pip install numpy scipy
-python experiment.py --radius 3 --steps 10
-python labs.py
-python validate_circuit.py
-python hardware/n1/validate.py
-```
-
-The pure geometry experiment does not require third-party packages. The generated WAV, CSV and circuit files are simulated outputs. No scheduled CI or paid infrastructure is necessary.
-
-## Scientific foundation
-
-### Geometry and boundary growth
-
-The finite triangular tilings {3,6} and {3,7} differ in their shell growth. The current lattice generator represents combinatorial connectivity rather than exact metric coordinates.
-
-| Graph radius | Euclidean {3,6} nodes | Hyperbolic {3,7} nodes |
-|---:|---:|---:|
-| 0 | 1 | 1 |
-| 1 | 7 | 8 |
-| 2 | 19 | 29 |
-| 3 | 37 | 85 |
-| 4 | 61 | 232 |
-
-In the initial ungrounded RC model, the radius-three outer ring held 37.1104% of the charge in the Euclidean network and 56.7447% in the hyperbolic network after ten time steps. This comparison holds graph radius and per-edge coupling constant, not total components, degree or capacitance. It is not evidence of computational speed or efficiency.
-
-### Nonlinear state dynamics
-
-The main nonlinear model uses a graph of coupled states. At each node, its rate of change combines resistive neighbor coupling, linear leakage, cubic nonlinear damping, a constant bias and an external drive.
-
-```text
-dx_i/dt = sum_j(x_j - x_i) - x_i - beta*x_i^3 + bias + input_i
-```
-
-A linear network can only produce additive responses to independent inputs. A nonlinear network can produce mixed features; topology can change their strength and usefulness. The electrical challenge is to measure those features reliably in the presence of noise and component variation.
-
-## Research evidence
-
-| Record | Finding | Limitation |
-|---|---|---|
-| [001 · Reservoir and circuit workbench](research/001-workbench-and-reservoir.md) | 95.83% hyperbolic vs 95.17% degree-matched waveform classification | Small difference; synthetic task |
-| [002 · Radio modulation](research/002-rf-benchmark.md) | 44.22% hyperbolic vs 60.83% statistical baseline | Negative result; no RF hardware |
-| [003 · RF invariants and V1–V4](research/003-holos-development.md) | 58.33% improved hyperbolic vs 70.57% direct features | Representation matters more than tested geometry |
-| [004 · Sparse boundary sensing](research/004-boundary-computing.md) | 59.17% vs 50.56% exact pair recovery at highest tested noise | Rewired control wins at lower noise |
-| [005 · Analog product](research/005-geometry-as-resource.md) | R² 0.774 hyperbolic vs 0.555 rewired, noiseless | Direct arithmetic exact; poor noise tolerance |
-| [006 · Stronger geometry controls](research/006-geometry-controls.md) | R² 0.725 vs 0.544–0.545 distance-matched, noiseless | Uncalibrated drift catastrophic; high noise defeats model |
-| [007 · Compiler v0.1](research/007-geometry-compiler.md) | Hierarchy wins both seeded searches | Euler refinement concerns |
-| [008 · Compiler v0.2](research/008-compiler-verification.md) | Hierarchy wins; refined integrators agree on selected model | One new seed; external validation still open |
-
-Results come from different tasks and test distributions and must not be treated as one comparable leaderboard. Accuracy and R² measure different quantities. Negative findings are retained to prevent repeated dead ends.
-
-## From equations to electronics
-
-The lab currently has two distinct circuit families. They should not be confused.
-
-| Model | Purpose | Status |
-|---|---|---|
-| Linear LC R1 | Study resonant spectra and wave propagation | Ideal netlist and BOM exporter; independent SPICE and bench pending |
-| Nonlinear RC N1/N2 | Implement cubic local interactions | Behavioral current-source model and numerical validation; component-level implementation pending |
-
-For N1, the reference mapping uses 10 kΩ coupling and leakage, 100 nF state capacitance, a 60 µA bias and a signed cubic current law of 200 µA at 1 V. The characteristic time is 1 ms. These values are an ideal behavioral model, not a validated hardware bill of materials. Actual nonlinear devices need appropriate supply rails, transfer characterization, noise measurement and stability review.
-
-[N1 physical-unit model and bench gates](hardware/n1/README.md) · [Two-cell behavioral SPICE netlist](hardware/n1/two_cell.cir) · [Measured-run comparator](compare_hardware.py).
-
-A valid accelerator claim must include input conversion, biasing, active stages, output conversion, readout, calibration and control overhead. No physical processor, measured energy advantage or processing-latency advantage has been demonstrated.
-
-## Development roadmap
-
-| Stage | Objective | Current state |
-|---|---|---|
-| V1 | Architecture discovery and nonlinear computation | Compiler and exploratory numerical experiments implemented |
-| V2 | Independent electrical and numerical verification | Internal numerical cross-checks; external solver/SPICE comparisons pending |
-| V3 | Single-cell and multi-cell physical prototype | Behavioral models only; no physical construction |
-| V4 | End-to-end calibrated benchmarks | Measurement protocol and comparator available; no physical data |
-
-**Promotion gates:** predefine success criteria, use matched budgets and credible baselines, verify numerical convergence, quantify robustness, validate component-level circuits, and require independent reproduction. Energy and latency improvements must be measured at equivalent accuracy; aspirational targets are not results.
-
-### Evidence-driven self-improvement
-
-[Research improvement protocol](research/RESEARCH_LOOP.md) describes a bounded manual loop: formulate a hypothesis, preserve the previous result, generate candidates, select using development data, verify the frozen design on fresh inputs, record failures and choose the next experiment. This is not a continuously running or self-modifying agent. No unattended automation is installed.
-
-## Repository structure
-
-```text
-experiment.py                      Lattice geometry and RC diffusion
-labs.py                            Spectra, waves, audio and LC models
-validate_circuit.py                LC solver cross-check / R1 exporter
-compare_hardware.py                Paired measured performance comparator
-experiments/
-  reservoir.js                     Synthetic waveform classification
-  rf_benchmark.js                  RF modulation benchmark
-  rf_invariant.js                  Phase-invariant input experiment
-  boundary_nonlinear.js            Sparse source sensing
-  geometry_product.js              Nonlinear multiplication pilot
-  geometry_controls.js             Distance controls and calibration
-  geometry_compiler.js             Original architecture search
-  geometry_compiler_v2.js          RK4 and frozen-readout verification
-compiler/                          Reproducible task specifications
-hardware/n1/                       Nonlinear RC behavioral design
-docs/                              Workbench and research illustrations
-research/                          Experiments, limitations and result archives
-CURRICULUM.md                      Learning path
-RESEARCH_PROGRAM.md                Six research divisions
-```
-
-## Research references
-
-- Lenggenhager et al., *Simulating hyperbolic space on a circuit board*, Nature Communications 13, 4373 (2022). [DOI](https://doi.org/10.1038/s41467-022-32042-4)
-- Dey et al., *Simulating Holographic Conformal Field Theories on Hyperbolic Lattices*, Physical Review Letters 133, 061603 (2024). [DOI](https://doi.org/10.1103/PhysRevLett.133.061603)
-
-These are scientific starting points, not claims of replication or endorsement.
-
-## Contribute
-
-Independent reproduction, critical feedback, better controls and experimentally justified circuit designs are welcome. Include the exact code version, parameters, measurement units, random seeds, baselines, raw data and known limitations in any proposed research result. For an unfamiliar dataset, describe its provenance and how the test split was protected. A negative finding is useful evidence.
-
-**Design the structure. Simulate the physics. Measure the result. Keep the evidence.**
-
-## Unified HOLOS black-box laboratory
-
-[Laboratory interface and quickstart](LAB.md) · [Six scientific divisions](SCIENTIFIC_ARCHITECTURE.md) · [REALITY 018–019 evaluation](research/022-holos-blackbox.md)
-
-```sh
+node experiments/holos_blackbox.js > lab-v1.json
 node experiments/holos_blackbox_v2.js > lab-v2.json
 ```
 
-The reference pilot separates a hidden simulated world, measurement-only oracle, bounded investigator and evaluator. It exchanges observation, hypothesis, prediction and validation records across all six division interfaces. Under the same 18-reading budget, a refined empirical predictor passed 117/120 held-out amplitude-interpolation checks versus 84/120 baseline on 60 fresh worlds. It does not uniquely identify governing laws, reconstruct global geometry, reproduce holographic physics or validate physical hardware.
+Each executable runs its own deterministic seeded simulation and outputs observations, division events and evaluation data. See [LAB.md](LAB.md).
+
+### Geometry and observer experiments
+
+```sh
+node experiments/reality_metric_bounds.js
+node experiments/reality_hidden_geometry.js
+node experiments/reality_intervention_hierarchy.js
+node experiments/reality_hidden_dimension.js
+node experiments/reality_local_observer.js
+```
+
+For Python numerical experiments, use an isolated environment:
+
+```sh
+python -m venv .venv
+# macOS / Linux
+source .venv/bin/activate
+# Windows PowerShell: .venv\Scripts\Activate.ps1
+python -m pip install numpy scipy
+python experiments/reality_spectrum.py
+python experiments/reality_active.py
+python experiments/reality_heat_bounds.py
+```
+
+The original [browser workbench](docs/index.html) can be opened from a local checkout. It supports circuit dynamics, source localization and ideal circuit exports; browser end-to-end validation remains pending. GitHub's source viewer is not the running application.
+
+## Next frontiers
+
+The goal is a laboratory that can investigate a device without receiving its internal design, report independently supported mathematical properties, and identify the next experiment needed to resolve remaining ambiguity.
+
+| Frontier | Next development | Required evidence before promotion |
+|---|---|---|
+| **01 / Unknown physical laws** | Introduce unfamiliar interactions, wave dynamics, alternative readout mechanisms and out-of-family worlds | Reject misspecified models instead of forcing a label; evaluate on protected challenge sets |
+| **02 / Scientific theory generation** | Generate candidate equations, fit uncertainty and freeze predictions at new times, drives and ports | Held-out extrapolation and competing model comparison; distinguish effective from microscopic laws |
+| **03 / Hidden geometry reconstruction** | Integrate validated dynamical assumptions with distance, dimensionality, curvature and connectivity inference | Conditional coverage, local/global separation and exact-equivalence controls |
+| **04 / Experimental intelligence** | Select informative interventions accounting for uncertainty, measurement time, settling and energy | Compare against strong fixed and adaptive baselines at genuinely matched costs |
+| **05 / Holographic replication** | Reproduce published hyperbolic circuit spectra, propagation and nonlinear bulk–boundary correlations | Original data, exact conventions, uncertainties and independent numerical reproduction |
+| **06 / Physical artificial worlds** | Build switchable low-voltage electronic networks with known internal structures withheld from the investigator | Independent circuit solver, calibration, component tolerances and blinded bench measurements |
+
+The current priority is the first two frontiers: a process-separated challenge generator, new mechanisms outside the present candidate families, and predictions at unobserved times. The other divisions build on those validated capabilities rather than assume a governing law is correct.
+
+## From simulation to physical experiment
+
+HOLOS has two earlier ideal circuit families: LC resonant lattices and nonlinear RC behavioral models. The N1 RC mapping uses 10 kΩ coupling and leakage, 100 nF state capacitance, and an ideal signed cubic current law. It is not a validated component-level design.
+
+[Physical-unit model](hardware/n1/README.md) · [Behavioral SPICE netlist](hardware/n1/two_cell.cir) · [Hardware comparison script](compare_hardware.py) · [Earlier engineering research](research/ENGINEERING_FOUNDATION.md)
+
+The proposed physical milestone is a calibrated, switchable RC network connected through a defined measurement interface. The investigator receives only allowed stimuli, readouts, uncertainty and acquisition costs. An independent evaluator knows the device topology and compares frozen predictions against actual readings. No physical measurements, measured energy savings or hardware speedups have been established.
+
+## Research discipline
+
+- Specify the model, access protocol, uncertainty, budget and success criteria before interpreting a result.
+- Preserve failed predictions and unresolved hypotheses; use independent implementations and held-out experiments.
+- Separate analytical equivalence from practical indistinguishability, and simulation from physical evidence.
+- Establish novelty through literature review and independent reproduction, not a compelling visual or numerical coincidence.
+
+[Bounded research improvement protocol](research/RESEARCH_LOOP.md) · [Scientific architecture](SCIENTIFIC_ARCHITECTURE.md)
+
+No unattended research jobs or paid infrastructure are required.
+
+## Repository guide
+
+| Path | Purpose |
+|---|---|
+| [LAB.md](LAB.md) | Black-box interface, run commands and evidence records |
+| [REALITY.md](REALITY.md) | Evolving research program |
+| [SCIENTIFIC_ARCHITECTURE.md](SCIENTIFIC_ARCHITECTURE.md) | Six divisions and verification gates |
+| [experiments/](experiments/) | Reproducible simulations and inference algorithms |
+| [research/](research/) | Derivations, negative results and evaluation reports |
+| [research/results/](research/results/) | Archived numerical evidence |
+| [hardware/n1/](hardware/n1/) | Ideal nonlinear RC model |
+| [docs/](docs/) | Browser workbench and research figures |
+| [CURRICULUM.md](CURRICULUM.md) | Learning path |
+
+## Scientific starting points
+
+- Lenggenhager et al., *Simulating hyperbolic space on a circuit board*, Nature Communications 13, 4373 (2022). [Paper](https://doi.org/10.1038/s41467-022-32042-4) · [Original data](https://doi.org/10.3929/ethz-b-000503548).
+- Dey et al., *Simulating Holographic Conformal Field Theories on Hyperbolic Lattices*, Physical Review Letters 133, 061603 (2024). [Paper](https://doi.org/10.1103/PhysRevLett.133.061603).
+- O'Clery et al., *Observability and coarse graining of consensus dynamics through the external equitable partition*, Physical Review E 88, 042805 (2013). [Paper](https://doi.org/10.1103/PhysRevE.88.042805).
+
+These are scientific foundations and replication targets, not claims of reproduction or endorsement.
+
+## Contribute
+
+Independent replication, rigorous counterexamples, stronger controls and experimentally justified circuit designs are welcome. Include exact code version, parameters, units, seeds, raw observations, test conditions and known limitations.
+
+**The objective is not to assign a hidden structure to every observation. It is to determine what the evidence actually establishes.**
