@@ -51,3 +51,7 @@ What relationship links an underlying physical model, an observer's available ex
 ## Hidden dimensionality — REALITY 013
 
 [Research record](research/018-reality-hidden-dimension.md). A degree-matched ring and square torus with different intrinsic scale-dependent spectral dimensions share the same exact single-port diffusion transfer under uniform coupling. Local damping and a three-reading gain/offset-invariant ratio expose a hidden resolvent diagonal in this model. Simulations compare calibrated and naive templates; calibration is useful under strong shared errors but may lose accuracy under good calibration and high random noise. Next: infer spectral intervals rather than two known labels, independent physical verification, and published curved-circuit replication.
+
+## Label-free spectral inference — REALITY 014
+
+[Research record](research/019-reality-spectrum.md). Bound scale-dependent spectral dimension from 18 idealized noisy normalized resolvent readings with no candidate geometry labels. All 30 test intervals enclosed their true value under the assumed bounded-error model; several remain wide. The anisotropic torus shows a resolved scale-dependent change at low noise. Next: active measurement design, robust joint bounds, nonperiodic tests and real boundary acquisition.
