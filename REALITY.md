@@ -81,3 +81,9 @@ See [SCIENTIFIC_ARCHITECTURE.md](SCIENTIFIC_ARCHITECTURE.md) for the integrated 
 [Observability calculator and two-sided result](research/025-observability-calculator.md) · [Core](geometry/observability.js) · [Refinement archive](research/results/observability-001.json)
 
 Under the existing eight labeled hidden-block model and certified local interactions, hub-only access yields one cell of 256 assignments. Each distinct hidden block doubles the exact partition: k observed blocks give 2^k cells of size 2^(8-k). Eight are necessary and sufficient for full identification in this family. Both original four-port schedules yield 16 cells of 16; their bounded-error compatible-set replay reproduces the original interval widths. Exact equivalence and bounded-error compatibility are separate concepts. All eight prior global spectral intervals have arithmetic endpoint certificates under their stated assumptions, with median width reduction 22.3%. These are conditional model-family results, not an independent unknown-mechanism score or a hardware demonstration.
+
+## MEMBERSHIP 001 — unknown labels versus physical sites
+
+[Two-block pilot](research/026-membership.md) · [Calculator](geometry/membership.js) · [Evidence](research/results/membership-001.json)
+
+For two nine-site ring/torus blocks, unknown descriptive labels add no geometric ambiguity. Across 97,240 physical membership/type worlds, two distinct local addresses can belong to the same region. Worst-case torus-count diameter remains one after two readings (versus zero with known membership); ten distinct diagonal sites are necessary and sufficient for the target count in this restricted family. The finite-time spectral dimension is reported separately and is nearly degenerate at t=1 for these small graphs. No unknown internal orderings, cross-port interactions, adaptive advantage, independent challenge score or hardware validation claimed.
