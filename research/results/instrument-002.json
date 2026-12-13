@@ -1,0 +1,2002 @@
+{
+  "replayMatched": true,
+  "records": 21,
+  "scalarCost": 216,
+  "negativeControls": {
+    "reciprocal": {
+      "reciprocity": 0,
+      "superposition": 0
+    },
+    "directed": {
+      "reciprocity": 34,
+      "superposition": 0
+    },
+    "distortedReadout": {
+      "reciprocity": 0,
+      "superposition": 14
+    }
+  },
+  "captureRejections": 5,
+  "capture": {
+    "schema": "holos.capture.v1",
+    "units": "V,s,Hz",
+    "ports": [
+      "P0",
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "error": 0.00000201,
+    "provenance": {
+      "origin": "simulation",
+      "instrumentId": "holos-rc-simulator",
+      "calibrationNote": "ideal references; injected bounded noise"
+    },
+    "records": [
+      {
+        "request": {
+          "kind": "reference",
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ],
+          "channel": "dc",
+          "value": -0.5
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "dc",
+            "value": -0.5057941075975565
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "value": -0.5174432150815368
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "value": -0.5080542190005655
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "value": -0.5038574584953706
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "reference",
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ],
+          "channel": "dc",
+          "value": 0.5
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "dc",
+            "value": 0.5038489162381212
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "value": 0.5171536019869246
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "value": 0.5047588484554901
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "value": 0.502508559278768
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "reference",
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ],
+          "channel": "i",
+          "value": -0.5
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": -0.482451282285009
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": -0.4858431327859773
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": -0.4987490122005888
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": -0.481852127790242
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "reference",
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ],
+          "channel": "i",
+          "value": 0.5
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": 0.48155732815997254
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": 0.4864108215652727
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": 0.5017964058608947
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": 0.48479903256911455
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "reference",
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ],
+          "channel": "q",
+          "value": -0.5
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.501338786052924
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.5174174075135379
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.5059061084915422
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.49131233669871793
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "reference",
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ],
+          "channel": "q",
+          "value": 0.5
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": 0.5001468849245677
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": 0.5139868190964111
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": 0.505031630367802
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": 0.4903771416194108
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "ac",
+          "hz": 30,
+          "drives": [
+            {
+              "port": "P0",
+              "v": 0.25
+            }
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": 0.10853861263680785
+          },
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.023113631475636488
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": 0.014454773711505308
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.014243260029391457
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": 0.02361084151888898
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.013763975348696545
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": 0.015963421658111685
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.012719614587729893
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "ac",
+          "hz": 30,
+          "drives": [
+            {
+              "port": "P1",
+              "v": 0.25
+            }
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": 0.013604008594071248
+          },
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.012759334165154948
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": 0.109157687280333
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.0234781821737138
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": 0.016451035405293028
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.013017640925989235
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": 0.025408757690924214
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.013710823300017994
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "ac",
+          "hz": 30,
+          "drives": [
+            {
+              "port": "P2",
+              "v": 0.25
+            }
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": 0.02083016390709981
+          },
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.013799309224028354
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": 0.014783739301349505
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.014548018901433094
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": 0.11565140314697125
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.02262623454592823
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": 0.015600882364612217
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.012650025899151299
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "ac",
+          "hz": 30,
+          "drives": [
+            {
+              "port": "P3",
+              "v": 0.25
+            }
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": 0.01400617790078397
+          },
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.01309505441183389
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": 0.024357751272099225
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.01562844970261503
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": 0.01615106351915262
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.012983741970502184
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": 0.10886172593811573
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.021554562079081872
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "ac",
+          "hz": 100,
+          "drives": [
+            {
+              "port": "P0",
+              "v": 0.25
+            }
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": 0.08253001222935082
+          },
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.039634480095926586
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": -0.0012757286119373823
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.011596770101439459
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": 0.006567213843467018
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.013161653102273971
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": -0.00020171001393072983
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.010205961546935262
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "ac",
+          "hz": 100,
+          "drives": [
+            {
+              "port": "P1",
+              "v": 0.25
+            }
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": -0.001993742531713988
+          },
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.010192023378509687
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": 0.08494935739132915
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.03860172315271055
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": -0.00022549090919208467
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.010418130842619302
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": 0.0086262113752766
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.013895551094285238
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "ac",
+          "hz": 100,
+          "drives": [
+            {
+              "port": "P2",
+              "v": 0.25
+            }
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": 0.004408629260850518
+          },
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.013201270104029586
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": -0.0014183492155474561
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.011897339549378728
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": 0.08978984021988103
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.038247282488723264
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": -0.0003944882223663841
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.009900099718186835
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "ac",
+          "hz": 100,
+          "drives": [
+            {
+              "port": "P3",
+              "v": 0.25
+            }
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": -0.002116304310349343
+          },
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.01053139150487632
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": 0.0074772364747134725
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.015825716655051808
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": -0.0004042138041416161
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.010150291224676136
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": 0.08436212364367418
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.03602439036283107
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "ac",
+          "hz": 300,
+          "drives": [
+            {
+              "port": "P0",
+              "v": 0.25
+            }
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": 0.047673953343668335
+          },
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.04458198339791781
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": -0.001796400086616382
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.0017804839584862006
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": 0.001304598653755362
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.005463846307090719
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": -0.0006350078805550269
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.0004327351664347753
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "ac",
+          "hz": 300,
+          "drives": [
+            {
+              "port": "P1",
+              "v": 0.25
+            }
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": -0.002508743533520109
+          },
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.0006572247688169895
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": 0.05385542764899892
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.04562043694812165
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": -0.0006548630708563715
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.0003755204519122469
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": 0.0021051139745395073
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.00691985674967226
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "ac",
+          "hz": 300,
+          "drives": [
+            {
+              "port": "P2",
+              "v": 0.25
+            }
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": -0.0006587361329074776
+          },
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.00557505670961975
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": -0.0018346935186841324
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.0016518959825618355
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": 0.05560349964236926
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.045551785551086736
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": -0.0005414544407152375
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.00034394596833476937
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "ac",
+          "hz": 300,
+          "drives": [
+            {
+              "port": "P3",
+              "v": 0.25
+            }
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "i",
+            "value": -0.002551667693665844
+          },
+          {
+            "port": "P0",
+            "channel": "q",
+            "value": -0.0005605112164497328
+          },
+          {
+            "port": "P1",
+            "channel": "i",
+            "value": 0.0009210102519351
+          },
+          {
+            "port": "P1",
+            "channel": "q",
+            "value": -0.00849399963896045
+          },
+          {
+            "port": "P2",
+            "channel": "i",
+            "value": -0.0005583408989891922
+          },
+          {
+            "port": "P2",
+            "channel": "q",
+            "value": -0.0003098656978380426
+          },
+          {
+            "port": "P3",
+            "channel": "i",
+            "value": 0.052808230417742984
+          },
+          {
+            "port": "P3",
+            "channel": "q",
+            "value": -0.04267399402817788
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "pulse",
+          "drives": [
+            {
+              "port": "P0",
+              "v": 0.25,
+              "start": 0.0005,
+              "stop": 0.003
+            }
+          ],
+          "times": [
+            0,
+            0.0005,
+            0.001,
+            0.002,
+            0.003,
+            0.004,
+            0.006,
+            0.01
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0,
+            "value": -0.0009737679980811663
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0,
+            "value": -0.00014603065572073683
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0,
+            "value": -0.0016487442917847077
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0,
+            "value": -0.0006744618374179118
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.0005,
+            "value": -0.0009712544385869987
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.0005,
+            "value": -0.00014341362645244225
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.0005,
+            "value": -0.0016461014837608674
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.0005,
+            "value": -0.0006744359548273497
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.001,
+            "value": 0.0629475930897405
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.001,
+            "value": 0.00006912791463319892
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.001,
+            "value": 0.0017481062021257655
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.001,
+            "value": -0.00047058935793034405
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.002,
+            "value": 0.09496079235415805
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.002,
+            "value": 0.003530026742347365
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.002,
+            "value": 0.009123723938933683
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.002,
+            "value": 0.00292217586143046
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.003,
+            "value": 0.10581251806678449
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.003,
+            "value": 0.008371914700284396
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.003,
+            "value": 0.01440176259930406
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.003,
+            "value": 0.007800557168959981
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.004,
+            "value": 0.02606953106090441
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.004,
+            "value": 0.010873527069440793
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.004,
+            "value": 0.010883738407633481
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.004,
+            "value": 0.010400959548933268
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.006,
+            "value": 0.00689571719023831
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.006,
+            "value": 0.00672937194946567
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.006,
+            "value": 0.005055054856399225
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.006,
+            "value": 0.006233984401147596
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.01,
+            "value": 0.000679210747920121
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.01,
+            "value": 0.0015279141458378227
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.01,
+            "value": 0.00001703778239721608
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.01,
+            "value": 0.000978557371548066
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "pulse",
+          "drives": [
+            {
+              "port": "P2",
+              "v": -0.2,
+              "start": 0.001,
+              "stop": 0.004
+            }
+          ],
+          "times": [
+            0,
+            0.0005,
+            0.001,
+            0.002,
+            0.003,
+            0.004,
+            0.006,
+            0.01
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0,
+            "value": -0.000973518468212802
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0,
+            "value": -0.0001453265165775083
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0,
+            "value": -0.0016475369093143382
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0,
+            "value": -0.0006761553458939307
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.0005,
+            "value": -0.0009744504839559085
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.0005,
+            "value": -0.00014483131109690293
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.0005,
+            "value": -0.0016456343046710828
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.0005,
+            "value": -0.0006751615310790948
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.001,
+            "value": -0.0009728458194178529
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.001,
+            "value": -0.00014459110400220378
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.001,
+            "value": -0.0016469200005778113
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.001,
+            "value": -0.0006761406783456915
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.002,
+            "value": -0.006892788172893555
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.002,
+            "value": -0.0013134652751228663
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.002,
+            "value": -0.07246964235027041
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.002,
+            "value": -0.0017467049800407248
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.003,
+            "value": -0.011828375561195873
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.003,
+            "value": -0.0050958314423295145
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.003,
+            "value": -0.0850857387777394
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.003,
+            "value": -0.005300587922847983
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.004,
+            "value": -0.015447300631606983
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.004,
+            "value": -0.008848151798578677
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.004,
+            "value": -0.09068297262777093
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.004,
+            "value": -0.008891248143209629
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.006,
+            "value": -0.009193844709336242
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.006,
+            "value": -0.008783769492472253
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.006,
+            "value": -0.012666797992974887
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.006,
+            "value": -0.009016228106505141
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.01,
+            "value": -0.0030898787841361804
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.01,
+            "value": -0.002314795421944714
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.01,
+            "value": -0.0038206031922313395
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.01,
+            "value": -0.002811617677530588
+          }
+        ]
+      },
+      {
+        "request": {
+          "kind": "pulse",
+          "drives": [
+            {
+              "port": "P0",
+              "v": 0.25,
+              "start": 0.0005,
+              "stop": 0.003
+            },
+            {
+              "port": "P2",
+              "v": -0.2,
+              "start": 0.001,
+              "stop": 0.004
+            }
+          ],
+          "times": [
+            0,
+            0.0005,
+            0.001,
+            0.002,
+            0.003,
+            0.004,
+            0.006,
+            0.01
+          ],
+          "read": [
+            "P0",
+            "P1",
+            "P2",
+            "P3"
+          ]
+        },
+        "raw": [
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0,
+            "value": -0.0009722371352133342
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0,
+            "value": -0.00014651557735493405
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0,
+            "value": -0.0016489274539374748
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0,
+            "value": -0.0006764441722105258
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.0005,
+            "value": -0.0009730751143773086
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.0005,
+            "value": -0.00014378349204873666
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.0005,
+            "value": -0.0016486331557021478
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.0005,
+            "value": -0.000673674014526885
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.001,
+            "value": 0.06294827172062896
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.001,
+            "value": 0.00007120753195469017
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.001,
+            "value": 0.0017511282573344485
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.001,
+            "value": -0.00047214312483660547
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.002,
+            "value": 0.08904009428748409
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.002,
+            "value": 0.0023616411143608873
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.002,
+            "value": -0.06169473798531424
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.002,
+            "value": 0.0018522748863080544
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.003,
+            "value": 0.09495975555831108
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.003,
+            "value": 0.0034216908334249933
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.003,
+            "value": -0.06903888605130773
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.003,
+            "value": 0.003174005396052911
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.004,
+            "value": 0.011594037226765042
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.004,
+            "value": 0.002171954693072908
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.004,
+            "value": -0.07815094804123705
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.004,
+            "value": 0.0021838244822647308
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.006,
+            "value": -0.0013240715436714753
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.006,
+            "value": -0.0019108762221108308
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.006,
+            "value": -0.005965548393469053
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.006,
+            "value": -0.0021032952825237403
+          },
+          {
+            "port": "P0",
+            "channel": "dc",
+            "time": 0.01,
+            "value": -0.0014338241970917476
+          },
+          {
+            "port": "P1",
+            "channel": "dc",
+            "time": 0.01,
+            "value": -0.0006385382803463921
+          },
+          {
+            "port": "P2",
+            "channel": "dc",
+            "time": 0.01,
+            "value": -0.0021550164367445746
+          },
+          {
+            "port": "P3",
+            "channel": "dc",
+            "time": 0.01,
+            "value": -0.0011554495260456296
+          }
+        ]
+      }
+    ]
+  },
+  "plan": {
+    "schema": "holos.plan.v1",
+    "units": "V,s,Hz",
+    "ports": [
+      "P0",
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "scalarCost": 216,
+    "requests": [
+      {
+        "kind": "reference",
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "channel": "dc",
+        "value": -0.5
+      },
+      {
+        "kind": "reference",
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "channel": "dc",
+        "value": 0.5
+      },
+      {
+        "kind": "reference",
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "channel": "i",
+        "value": -0.5
+      },
+      {
+        "kind": "reference",
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "channel": "i",
+        "value": 0.5
+      },
+      {
+        "kind": "reference",
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "channel": "q",
+        "value": -0.5
+      },
+      {
+        "kind": "reference",
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "channel": "q",
+        "value": 0.5
+      },
+      {
+        "kind": "ac",
+        "hz": 30,
+        "drives": [
+          {
+            "port": "P0",
+            "v": 0.25
+          }
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "ac",
+        "hz": 30,
+        "drives": [
+          {
+            "port": "P1",
+            "v": 0.25
+          }
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "ac",
+        "hz": 30,
+        "drives": [
+          {
+            "port": "P2",
+            "v": 0.25
+          }
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "ac",
+        "hz": 30,
+        "drives": [
+          {
+            "port": "P3",
+            "v": 0.25
+          }
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "ac",
+        "hz": 100,
+        "drives": [
+          {
+            "port": "P0",
+            "v": 0.25
+          }
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "ac",
+        "hz": 100,
+        "drives": [
+          {
+            "port": "P1",
+            "v": 0.25
+          }
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "ac",
+        "hz": 100,
+        "drives": [
+          {
+            "port": "P2",
+            "v": 0.25
+          }
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "ac",
+        "hz": 100,
+        "drives": [
+          {
+            "port": "P3",
+            "v": 0.25
+          }
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "ac",
+        "hz": 300,
+        "drives": [
+          {
+            "port": "P0",
+            "v": 0.25
+          }
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "ac",
+        "hz": 300,
+        "drives": [
+          {
+            "port": "P1",
+            "v": 0.25
+          }
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "ac",
+        "hz": 300,
+        "drives": [
+          {
+            "port": "P2",
+            "v": 0.25
+          }
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "ac",
+        "hz": 300,
+        "drives": [
+          {
+            "port": "P3",
+            "v": 0.25
+          }
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "pulse",
+        "drives": [
+          {
+            "port": "P0",
+            "v": 0.25,
+            "start": 0.0005,
+            "stop": 0.003
+          }
+        ],
+        "times": [
+          0,
+          0.0005,
+          0.001,
+          0.002,
+          0.003,
+          0.004,
+          0.006,
+          0.01
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "pulse",
+        "drives": [
+          {
+            "port": "P2",
+            "v": -0.2,
+            "start": 0.001,
+            "stop": 0.004
+          }
+        ],
+        "times": [
+          0,
+          0.0005,
+          0.001,
+          0.002,
+          0.003,
+          0.004,
+          0.006,
+          0.01
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "kind": "pulse",
+        "drives": [
+          {
+            "port": "P0",
+            "v": 0.25,
+            "start": 0.0005,
+            "stop": 0.003
+          },
+          {
+            "port": "P2",
+            "v": -0.2,
+            "start": 0.001,
+            "stop": 0.004
+          }
+        ],
+        "times": [
+          0,
+          0.0005,
+          0.001,
+          0.002,
+          0.003,
+          0.004,
+          0.006,
+          0.01
+        ],
+        "read": [
+          "P0",
+          "P1",
+          "P2",
+          "P3"
+        ]
+      }
+    ],
+    "warning": "Abstract acquisition plan only. Not a hardware wiring diagram or authorization to energize a device."
+  }
+}
