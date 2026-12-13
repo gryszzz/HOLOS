@@ -18,6 +18,12 @@ Four classical artificial-world families share a static boundary map. Two distin
 
 The next research gates are blind metric inference, replication of published hyperbolic-circuit results, nonlinear boundary correlations, and independent verification of genuinely novel predictions.
 
+### REALITY 003–004 — Blind metric inference
+
+[Metric inference research record](research/011-reality-metric.md) · [Feasibility engine](experiments/reality_metric_bounds.js) · [Raw results](research/results/reality-004.json)
+
+Recovered observable shortest-path distances from simulated impulse responses without passing graph connectivity to the estimator. On 80 fresh weighted worlds, conservative mathematical feasibility bounds produced 1,161 correct singleton distances out of 2,240 pairs (51.83% coverage) at normalized noise SD 1e-6, conditional on known model and parameter bounds; no true distance was excluded. At greater noise coverage falls sharply. Internal uniformization/RK4 cross-checks agree to below 8e-13 absolute error. This is classical graph metric inference, not curvature or spacetime reconstruction, and the underlying short-time heat-kernel law is established mathematics.
+
 ## The engineering foundation
 
 Conventional software specifies instructions for a pre-existing processor. HOLOS asks a different question:
