@@ -4,7 +4,7 @@ The root README uses static vector artwork for legibility, portability and preci
 
 | Figure | Source / scope |
 |---|---|
-| [Banner](holos-banner.svg) | Conceptual field and network illustration; scalable vector identity, not experimental data |
+| [Banner](holos-research-lab-banner.svg) | Conceptual field and network illustration; scalable vector identity, not experimental data |
 | [Scientific workflow](discovery-pipeline.svg) | Common instrument, coupled geometry–physics model space, epistemic audit and discovery feedback; conceptual research architecture, not full implemented integration |
 | [Six divisions](research-divisions.svg) | Scientific responsibilities defined in [LAB](../../LAB.md) |
 | [Observability](observability-partitions.svg) | [Exact partitions](../../research/results/observability-001.json); schematic cell colors, exact counts |

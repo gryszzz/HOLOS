@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/visuals/holos-banner.svg" alt="HOLOS — Computational research laboratory" width="100%">
+  <img src="./docs/visuals/holos-research-lab-banner.svg" alt="HOLOS — Computational research laboratory" width="100%">
 </p>
 
 <h1 align="center">HOLOS</h1>
