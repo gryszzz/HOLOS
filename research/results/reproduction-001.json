@@ -11,5 +11,56 @@
       "numbers": 8219,
       "max": 0
     }
-  }
+  },
+  "additional": [
+    {
+      "archive": "theory-001",
+      "numbers": 9814,
+      "maxAbsoluteDifference": 0,
+      "comparison": "All archived fields checked; extra live fields permitted in these initial function-body checks",
+      "projectedArchive": false
+    },
+    {
+      "archive": "instrument-001",
+      "numbers": 2933,
+      "maxAbsoluteDifference": 0,
+      "comparison": "All archived fields checked; extra live fields permitted in these initial function-body checks",
+      "projectedArchive": false
+    },
+    {
+      "archive": "instrument-002",
+      "numbers": 455,
+      "maxAbsoluteDifference": 0,
+      "comparison": "All archived fields checked; extra live fields permitted in these initial function-body checks",
+      "projectedArchive": false
+    },
+    {
+      "archive": "reality-018",
+      "numbers": 1792,
+      "maxAbsoluteDifference": 0,
+      "comparison": "All archived fields checked; extra live fields permitted in these initial function-body checks",
+      "projectedArchive": true
+    },
+    {
+      "archive": "reality-019",
+      "numbers": 1802,
+      "maxAbsoluteDifference": 0,
+      "comparison": "All archived fields checked; extra live fields permitted in these initial function-body checks",
+      "projectedArchive": true
+    },
+    {
+      "archive": "reality-020",
+      "numbers": 2675,
+      "maxAbsoluteDifference": 0,
+      "comparison": "All archived fields checked; extra live fields permitted in these initial function-body checks",
+      "projectedArchive": true
+    },
+    {
+      "archive": "reality-021",
+      "numbers": 3320,
+      "maxAbsoluteDifference": 0,
+      "comparison": "All archived fields checked; extra live fields permitted in these initial function-body checks",
+      "projectedArchive": true
+    }
+  ]
 }
