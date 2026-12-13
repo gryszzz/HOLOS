@@ -29,3 +29,7 @@ Current result: [Reality boundary experiments](research/010-reality-boundary.md)
 ## Recoverable geometry versus hidden equivalence
 
 [REALITY 006–007](research/013-reality-observation-and-equivalence.md) compares fixed-budget timing strategies and constructs three distinct hidden graph structures with the same exact observable diffusion law. Improved timing narrows intervals modestly but cannot overcome observational equivalence. Next: determine which additional interventions can break equivalence, and quantify spectral dimension and curvature ambiguity separately.
+
+## Underlying, observable and effective reality
+
+The underlying model specifies microscopic states and interactions. Observable reality is the output behavior under a specified intervention and measurement protocol. Effective reality is a predictive mathematical representation of that behavior, not necessarily the unique underlying model. [REALITY 008](research/014-reality-intervention.md) demonstrates a quadratic weak-perturbation signature of previously invisible hidden topology in three classical diffusion networks. Uniform and observed-only damping preserve equivalence; local hidden-node damping can break it, requiring new intervention access. Next: distinguishability with unknown parameters, optimal experiment design and external replication.
