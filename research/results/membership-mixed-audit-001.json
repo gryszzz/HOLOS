@@ -1,0 +1,642 @@
+{
+  "schema": "holos.membership.mixed-depth-audit.v1",
+  "source": "research/results/membership-mixed-001.json",
+  "sourceBlob": "9023ad398ed6e39c3bfc575e389156b9f406b367",
+  "scope": "Existing tree over exact type-only diagonal responses and coarsened cross-port response classes R/T/C; exact within-block position values not used.",
+  "groups": {
+    "fourSameTypePairsAndFifthSameType": {
+      "worlds": 2494,
+      "leaves": 4,
+      "byTarget": [
+        1246,
+        2,
+        1246
+      ]
+    },
+    "fourthPairCrossBlock": {
+      "worlds": 2880,
+      "leaves": 6,
+      "byTarget": [
+        1350,
+        180,
+        1350
+      ]
+    }
+  },
+  "depthSixWorlds": 5374,
+  "leaves": [
+    {
+      "depth": 6,
+      "worlds": 1246,
+      "count": 0,
+      "trace": [
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              2,
+              3
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              4,
+              5
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              6,
+              7
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 8
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 9
+          },
+          "response": "R"
+        }
+      ]
+    },
+    {
+      "depth": 6,
+      "worlds": 1,
+      "count": 1,
+      "trace": [
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              2,
+              3
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              4,
+              5
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              6,
+              7
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 8
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 9
+          },
+          "response": "T"
+        }
+      ]
+    },
+    {
+      "depth": 6,
+      "worlds": 1350,
+      "count": 0,
+      "trace": [
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              2,
+              3
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              4,
+              5
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              6,
+              7
+            ]
+          },
+          "response": "C"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 6
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 7
+          },
+          "response": "R"
+        }
+      ]
+    },
+    {
+      "depth": 6,
+      "worlds": 45,
+      "count": 1,
+      "trace": [
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              2,
+              3
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              4,
+              5
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              6,
+              7
+            ]
+          },
+          "response": "C"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 6
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 7
+          },
+          "response": "T"
+        }
+      ]
+    },
+    {
+      "depth": 6,
+      "worlds": 45,
+      "count": 1,
+      "trace": [
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              2,
+              3
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              4,
+              5
+            ]
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              6,
+              7
+            ]
+          },
+          "response": "C"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 6
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 7
+          },
+          "response": "R"
+        }
+      ]
+    },
+    {
+      "depth": 6,
+      "worlds": 1,
+      "count": 1,
+      "trace": [
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              2,
+              3
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              4,
+              5
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              6,
+              7
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 8
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 9
+          },
+          "response": "R"
+        }
+      ]
+    },
+    {
+      "depth": 6,
+      "worlds": 1246,
+      "count": 2,
+      "trace": [
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              2,
+              3
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              4,
+              5
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              6,
+              7
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 8
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 9
+          },
+          "response": "T"
+        }
+      ]
+    },
+    {
+      "depth": 6,
+      "worlds": 45,
+      "count": 1,
+      "trace": [
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              2,
+              3
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              4,
+              5
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              6,
+              7
+            ]
+          },
+          "response": "C"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 6
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 7
+          },
+          "response": "R"
+        }
+      ]
+    },
+    {
+      "depth": 6,
+      "worlds": 1350,
+      "count": 2,
+      "trace": [
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              2,
+              3
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              4,
+              5
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              6,
+              7
+            ]
+          },
+          "response": "C"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 6
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 7
+          },
+          "response": "T"
+        }
+      ]
+    },
+    {
+      "depth": 6,
+      "worlds": 45,
+      "count": 1,
+      "trace": [
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              0,
+              1
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              2,
+              3
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              4,
+              5
+            ]
+          },
+          "response": "T"
+        },
+        {
+          "query": {
+            "kind": "cross",
+            "pair": [
+              6,
+              7
+            ]
+          },
+          "response": "C"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 6
+          },
+          "response": "R"
+        },
+        {
+          "query": {
+            "kind": "diagonal",
+            "site": 7
+          },
+          "response": "T"
+        }
+      ]
+    }
+  ],
+  "optimalCoarsenedDepth": 6,
+  "lowerBound": "For the first four distinct scalar queries, answer R, placing every addressed endpoint in a ring block A (at most eight distinct sites). For query five, if the union of addressed sites has size at most nine, answer R and extend A to contain all of them. Otherwise the first four queries must address eight sites and the fifth must be a cross pair of two new sites; put one in A and one in B and answer C. Complete A and B to nine sites. Both RR and RT worlds produce the transcript. This works for any deterministic adaptive strategy over the coarsened class, not necessarily the full rational response alphabet.",
+  "fullRationalAdaptiveOptimality": "not established"
+}
