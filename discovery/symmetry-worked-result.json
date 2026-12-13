@@ -1,0 +1,376 @@
+{
+  "schema": "holos.undeclared-symmetry-worked.v1",
+  "scope": "Authored exact positive monomial systems; investigator given channel equations, not symmetry ledger. Log coordinates make global fibers linear. No noise, unknown forward-law discovery, independently sealed custody or M3.1 completion.",
+  "packets": [
+    {
+      "id": "two-rates",
+      "parameters": [
+        "a",
+        "b",
+        "c"
+      ],
+      "exponents": [
+        [
+          -2,
+          0,
+          1
+        ],
+        [
+          0,
+          -2,
+          1
+        ]
+      ],
+      "logObservations": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "two-rates-plus-length",
+      "parameters": [
+        "a",
+        "b",
+        "c"
+      ],
+      "exponents": [
+        [
+          -2,
+          0,
+          1
+        ],
+        [
+          0,
+          -2,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "logObservations": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "coupled-product",
+      "parameters": [
+        "a",
+        "b",
+        "c"
+      ],
+      "exponents": [
+        [
+          1,
+          2,
+          -1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "logObservations": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "single-rate",
+      "parameters": [
+        "a",
+        "b",
+        "c"
+      ],
+      "exponents": [
+        [
+          -2,
+          0,
+          1
+        ]
+      ],
+      "logObservations": [
+        2
+      ]
+    }
+  ],
+  "ledger": [
+    {
+      "id": "two-rates",
+      "truthLog2": [
+        1,
+        2,
+        5
+      ],
+      "basis": [
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      "dimension": 1,
+      "construction": "Positive monomial channel; full connected fiber is an affine space in log coordinates. Generator declares independent kernel directions and full rank by nonzero minor."
+    },
+    {
+      "id": "two-rates-plus-length",
+      "truthLog2": [
+        1,
+        2,
+        5
+      ],
+      "basis": [],
+      "dimension": 0,
+      "construction": "Positive monomial channel; full connected fiber is an affine space in log coordinates. Generator declares independent kernel directions and full rank by nonzero minor."
+    },
+    {
+      "id": "coupled-product",
+      "truthLog2": [
+        2,
+        1,
+        4
+      ],
+      "basis": [
+        [
+          -3,
+          1,
+          -1
+        ]
+      ],
+      "dimension": 1,
+      "construction": "Positive monomial channel; full connected fiber is an affine space in log coordinates. Generator declares independent kernel directions and full rank by nonzero minor."
+    },
+    {
+      "id": "single-rate",
+      "truthLog2": [
+        2,
+        3,
+        6
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "dimension": 2,
+      "construction": "Positive monomial channel; full connected fiber is an affine space in log coordinates. Generator declares independent kernel directions and full rank by nonzero minor."
+    }
+  ],
+  "outputs": [
+    {
+      "status": "ambiguous_within_model",
+      "rank": 2,
+      "basis": [
+        [
+          "1",
+          "1",
+          "2"
+        ]
+      ],
+      "orbitDimension": 1,
+      "identified": false,
+      "witnesses": [
+        {
+          "action": "x_i -> x_i * lambda^(v_i), lambda>0",
+          "v": [
+            "1",
+            "1",
+            "2"
+          ],
+          "exponentChanges": [
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "assumptions": "All parameters positive; declared monomial observation map is exact; no unknown model-family claim."
+    },
+    {
+      "status": "identified_within_model",
+      "rank": 3,
+      "basis": [],
+      "orbitDimension": 0,
+      "identified": true,
+      "witnesses": [],
+      "assumptions": "All parameters positive; declared monomial observation map is exact; no unknown model-family claim."
+    },
+    {
+      "status": "ambiguous_within_model",
+      "rank": 2,
+      "basis": [
+        [
+          "3",
+          "-1",
+          "1"
+        ]
+      ],
+      "orbitDimension": 1,
+      "identified": false,
+      "witnesses": [
+        {
+          "action": "x_i -> x_i * lambda^(v_i), lambda>0",
+          "v": [
+            "3",
+            "-1",
+            "1"
+          ],
+          "exponentChanges": [
+            "0",
+            "0"
+          ]
+        }
+      ],
+      "assumptions": "All parameters positive; declared monomial observation map is exact; no unknown model-family claim."
+    },
+    {
+      "status": "ambiguous_within_model",
+      "rank": 1,
+      "basis": [
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "2"
+        ]
+      ],
+      "orbitDimension": 2,
+      "identified": false,
+      "witnesses": [
+        {
+          "action": "x_i -> x_i * lambda^(v_i), lambda>0",
+          "v": [
+            "0",
+            "1",
+            "0"
+          ],
+          "exponentChanges": [
+            "0"
+          ]
+        },
+        {
+          "action": "x_i -> x_i * lambda^(v_i), lambda>0",
+          "v": [
+            "1",
+            "0",
+            "2"
+          ],
+          "exponentChanges": [
+            "0"
+          ]
+        }
+      ],
+      "assumptions": "All parameters positive; declared monomial observation map is exact; no unknown model-family claim."
+    }
+  ],
+  "cases": [
+    {
+      "id": "two-rates",
+      "trueDimension": 1,
+      "predictedDimension": 1,
+      "reportedDimension": 1,
+      "precision": 1,
+      "recall": 1,
+      "dimensionError": 0,
+      "falseIdentification": false,
+      "falseAmbiguity": false,
+      "finiteWitnesses": 4,
+      "invalidWitnesses": 0,
+      "status": "ambiguous_within_model"
+    },
+    {
+      "id": "two-rates-plus-length",
+      "trueDimension": 0,
+      "predictedDimension": 0,
+      "reportedDimension": 0,
+      "precision": null,
+      "recall": null,
+      "dimensionError": 0,
+      "falseIdentification": false,
+      "falseAmbiguity": false,
+      "finiteWitnesses": 0,
+      "invalidWitnesses": 0,
+      "status": "identified_within_model"
+    },
+    {
+      "id": "coupled-product",
+      "trueDimension": 1,
+      "predictedDimension": 1,
+      "reportedDimension": 1,
+      "precision": 1,
+      "recall": 1,
+      "dimensionError": 0,
+      "falseIdentification": false,
+      "falseAmbiguity": false,
+      "finiteWitnesses": 4,
+      "invalidWitnesses": 0,
+      "status": "ambiguous_within_model"
+    },
+    {
+      "id": "single-rate",
+      "trueDimension": 2,
+      "predictedDimension": 2,
+      "reportedDimension": 2,
+      "precision": 1,
+      "recall": 1,
+      "dimensionError": 0,
+      "falseIdentification": false,
+      "falseAmbiguity": false,
+      "finiteWitnesses": 8,
+      "invalidWitnesses": 0,
+      "status": "ambiguous_within_model"
+    }
+  ],
+  "scorerControls": {
+    "missedDirection": {
+      "id": "two-rates",
+      "trueDimension": 1,
+      "predictedDimension": 0,
+      "reportedDimension": 0,
+      "precision": null,
+      "recall": 0,
+      "dimensionError": 1,
+      "falseIdentification": true,
+      "falseAmbiguity": false,
+      "finiteWitnesses": 0,
+      "invalidWitnesses": 0,
+      "status": "identified_within_model"
+    },
+    "spuriousDirection": {
+      "id": "two-rates-plus-length",
+      "trueDimension": 0,
+      "predictedDimension": 1,
+      "reportedDimension": 1,
+      "precision": 0,
+      "recall": null,
+      "dimensionError": 1,
+      "falseIdentification": false,
+      "falseAmbiguity": true,
+      "finiteWitnesses": 0,
+      "invalidWitnesses": 4,
+      "status": "ambiguous_within_model"
+    },
+    "inconsistent": {
+      "status": "inconsistent",
+      "basis": [],
+      "orbitDimension": null,
+      "identified": false
+    }
+  },
+  "checks": "passed"
+}

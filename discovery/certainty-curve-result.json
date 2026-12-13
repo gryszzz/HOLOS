@@ -1,0 +1,131 @@
+{
+  "schema": "holos.certainty-curve.v1",
+  "scope": "Continuous positive metric-scale toy; analytic uniform-phase lattice count conditional on interval width; separate authored seed, not external replication. Anchored grid curve is a comparison, not assumed uniform phase.",
+  "seed": 79341721,
+  "trials": 24000,
+  "formula": {
+    "empty": "max(0,1-W/h)",
+    "singleton": "max(0,1-|W/h-1|)",
+    "condition": "Uniform independent lattice phase modulo spacing h; interval width W>0. Boundary hits have measure zero."
+  },
+  "prediction": "For each W>0 singleton probability rises to one at h=W and vanishes as h tends to zero or infinity. Mixtures need not be unimodal; test intermediate peak for this interval distribution.",
+  "curves": [
+    {
+      "step": 0.5,
+      "predictedEmpty": 0.815732018,
+      "predictedSingleton": 0.184267982,
+      "observedEmpty": 0.819791667,
+      "observedSingleton": 0.180208333,
+      "anchoredSingleton": 0.192166667,
+      "anchoredEmpty": 0.807833333,
+      "toleranceCoverage": 0.066666667,
+      "singletonResidualSE": -1.650901756
+    },
+    {
+      "step": 0.25,
+      "predictedEmpty": 0.631464037,
+      "predictedSingleton": 0.368535963,
+      "observedEmpty": 0.632708333,
+      "observedSingleton": 0.367291667,
+      "anchoredSingleton": 0.378958333,
+      "anchoredEmpty": 0.621041667,
+      "toleranceCoverage": 0.137166667,
+      "singletonResidualSE": -0.418691193
+    },
+    {
+      "step": 0.125,
+      "predictedEmpty": 0.279083621,
+      "predictedSingleton": 0.704760832,
+      "observedEmpty": 0.281041667,
+      "observedSingleton": 0.702458333,
+      "anchoredSingleton": 0.714375,
+      "anchoredEmpty": 0.268541667,
+      "toleranceCoverage": 0.275583333,
+      "singletonResidualSE": -0.94289833
+    },
+    {
+      "step": 0.0625,
+      "predictedEmpty": 0.084596992,
+      "predictedSingleton": 0.388973257,
+      "observedEmpty": 0.084625,
+      "observedSingleton": 0.388708333,
+      "anchoredSingleton": 0.383125,
+      "anchoredEmpty": 0.079666667,
+      "toleranceCoverage": 0.547041667,
+      "singletonResidualSE": -0.11704277
+    },
+    {
+      "step": 0.03125,
+      "predictedEmpty": 0.022348588,
+      "predictedSingleton": 0.124496809,
+      "observedEmpty": 0.02225,
+      "observedSingleton": 0.12275,
+      "anchoredSingleton": 0.121,
+      "anchoredEmpty": 0.020666667,
+      "toleranceCoverage": 0.933166667,
+      "singletonResidualSE": -1.346515226
+    },
+    {
+      "step": 0.015625,
+      "predictedEmpty": 0.005826725,
+      "predictedSingleton": 0.033043725,
+      "observedEmpty": 0.006041667,
+      "observedSingleton": 0.033125,
+      "anchoredSingleton": 0.032166667,
+      "anchoredEmpty": 0.005166667,
+      "toleranceCoverage": 0.993958333,
+      "singletonResidualSE": 0.119149165
+    },
+    {
+      "step": 0.0078125,
+      "predictedEmpty": 0.001351231,
+      "predictedSingleton": 0.008950989,
+      "observedEmpty": 0.0015,
+      "observedSingleton": 0.009041667,
+      "anchoredSingleton": 0.008541667,
+      "anchoredEmpty": 0.001083333,
+      "toleranceCoverage": 0.9985,
+      "singletonResidualSE": 0.262059597
+    },
+    {
+      "step": 0.00390625,
+      "predictedEmpty": 0.000245622,
+      "predictedSingleton": 0.002211218,
+      "observedEmpty": 0.000375,
+      "observedSingleton": 0.002166667,
+      "anchoredSingleton": 0.002166667,
+      "anchoredEmpty": 0.000166667,
+      "toleranceCoverage": 0.999625,
+      "singletonResidualSE": -0.255520066
+    },
+    {
+      "step": 0.001953125,
+      "predictedEmpty": 0.000054204,
+      "predictedSingleton": 0.000382835,
+      "observedEmpty": 0,
+      "observedSingleton": 0.0005,
+      "anchoredSingleton": 0.00025,
+      "anchoredEmpty": 0.000083333,
+      "toleranceCoverage": 1,
+      "singletonResidualSE": 1.621074436
+    },
+    {
+      "step": 0.0009765625,
+      "predictedEmpty": 0.000002247,
+      "predictedSingleton": 0.000103916,
+      "observedEmpty": 0,
+      "observedSingleton": 0.000083333,
+      "anchoredSingleton": 0.000166667,
+      "anchoredEmpty": 0,
+      "toleranceCoverage": 1,
+      "singletonResidualSE": -0.541834505
+    }
+  ],
+  "peakStep": 0.125,
+  "priorRun": {
+    "trials": 12000,
+    "thresholdChanges": 8058,
+    "gridExactCoverageMeaning": "For absolutely continuous truth and a countable fixed grid exact membership has probability zero; use declared tolerance or observation-equivalence coverage."
+  },
+  "checks": "passed"
+}

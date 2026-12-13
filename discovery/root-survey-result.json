@@ -1,0 +1,22 @@
+{
+  "schema": "holos.root-survey.v1",
+  "scope": "Root-only sequential distance reads, arbitrary unknown label permutation, known shell sizes six and nine; exact observations. No interleaving non-root measurements or scalar D calibration.",
+  "minimax": 14,
+  "states": 54,
+  "assignments": 5005,
+  "depthHistogram": {
+    "6": 1,
+    "7": 6,
+    "8": 21,
+    "9": 57,
+    "10": 135,
+    "11": 297,
+    "12": 627,
+    "13": 1287,
+    "14": 2574
+  },
+  "meanUniformAssignment": 13.114285714,
+  "lowerBound": "After 13 reads, an adversary can leave five near and eight far observed, so either of two unread handles can be the sixth near. All unread handles are exchangeable conditional on a root-only transcript. No deterministic policy can guarantee fewer than 14; both shells are necessarily observed by then, so scale also follows.",
+  "combinedUpperBound": 19,
+  "checks": "passed"
+}
