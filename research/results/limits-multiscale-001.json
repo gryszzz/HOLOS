@@ -1,0 +1,104 @@
+{
+  "schema": "holos.limits.multiscale.v1",
+  "scope": "Nineteen archived diffusion times only. Oracle observes intrinsic spectral dimension of the same two equal nine-site blocks, with uniform absolute additive error bound per scalar, independent choice of errors within bounds (not stochastic independence). Exact mathematical forward model. No physical or numerical measurement error model beyond supplied bound.",
+  "scaleCount": 19,
+  "scales": [
+    0.01,
+    0.03,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.75,
+    0.9,
+    0.99,
+    1,
+    1.01,
+    1.1,
+    1.25,
+    1.5,
+    2,
+    3,
+    4,
+    8,
+    16
+  ],
+  "integerScale": "1000000000000000",
+  "dominantScale": 1.5,
+  "pairwiseCertificates": [
+    {
+      "pair": [
+        0,
+        1
+      ],
+      "bestScale": 1.5,
+      "bestGapScaled": [
+        "69713056994956",
+        "69713056994958"
+      ],
+      "largestOtherUpperScaled": "62125708603588",
+      "largestOtherScale": 2,
+      "strictDominance": true
+    },
+    {
+      "pair": [
+        0,
+        2
+      ],
+      "bestScale": 1.5,
+      "bestGapScaled": [
+        "142218450891602",
+        "142218450891604"
+      ],
+      "largestOtherUpperScaled": "125433646946366",
+      "largestOtherScale": 2,
+      "strictDominance": true
+    },
+    {
+      "pair": [
+        1,
+        2
+      ],
+      "bestScale": 1.5,
+      "bestGapScaled": [
+        "72505393896645",
+        "72505393896647"
+      ],
+      "largestOtherUpperScaled": "63307938342779",
+      "largestOtherScale": 2,
+      "strictDominance": true
+    }
+  ],
+  "thresholds": [
+    {
+      "allowedCountDiameter": 0,
+      "criticalErrorBracket": [
+        0.034856528497478,
+        0.034856528497479
+      ],
+      "exactBracketNumerators": [
+        "69713056994956",
+        "69713056994958"
+      ],
+      "denominator": "2000000000000000",
+      "strictBelowLowerGuarantees": true,
+      "atOrAboveUpperImpossible": true
+    },
+    {
+      "allowedCountDiameter": 1,
+      "criticalErrorBracket": [
+        0.071109225445801,
+        0.071109225445802
+      ],
+      "exactBracketNumerators": [
+        "142218450891602",
+        "142218450891604"
+      ],
+      "denominator": "2000000000000000",
+      "strictBelowLowerGuarantees": true,
+      "atOrAboveUpperImpossible": true
+    }
+  ],
+  "conclusion": "The single scale t=1.5 strictly maximizes every pairwise target separation among these candidates. No fixed or adaptive combination of these scales improves worst-case count diameter over that single scale under the uniform adversarial error model.",
+  "sourceBlob": "4425bad57a82b7ed8138952285ddd02e15db7a52"
+}
