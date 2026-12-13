@@ -69,7 +69,17 @@ Even complete local observation leaves homogeneous memberships ambiguous. The fu
 
 [Membership theorem and adversarial argument](research/026-membership.md) · [Enumerator](geometry/membership.js) · [Results](research/results/membership-001.json)
 
-### 03 — Conditional spectral-dimension certificates
+### 03 — Scale-dependent contrast and cross-port access
+
+![Spectral contrast across diffusion times and fixed diagonal versus cross-port query counts](docs/visuals/scale-crossport.svg)
+
+The nine-site intrinsic dimension targets are now enclosed by integer-arithmetic certificates. Their near-degeneracy at diffusion time one is close to an actual crossing between t=.999 and 1; the contrast at t=1.5 is much larger. This is scale dependence, not a demonstrated physical noise advantage.
+
+Across all 153 distinct site pairs and 97,240 known-size physical membership worlds, no single off-diagonal normalized resolvent query identifies total torus count. At s=.3, the optimal fixed cross-only schedule needs 12 scalar responses, versus 10 for diagonal type-only access. Adaptive cross-only and mixed-class optimality remain open. Region sizes are known (9/9); arbitrary unknown sizes are a different model.
+
+[Study and proofs](research/027-membership-contrast-crossport.md) · [Spectral evidence](research/results/membership-contrast-001.json) · [Cross-port evidence](research/results/membership-crossport-001.json)
+
+### 04 — Conditional spectral-dimension certificates
 
 ![All eight relative interval-width reductions, with a median reduction of 22.3 percent and all 16 endpoints checked](docs/visuals/spectral-certificates.svg)
 
@@ -77,7 +87,7 @@ For global normalized resolvent observations, joint linear optimization bounds t
 
 [Joint inference](experiments/identifiability_joint.py) · [Arithmetic verifier](experiments/certify_joint.py) · [Verification record](research/results/observability-certificates-001.json)
 
-### 04 — Theory generation and the limits of generalization
+### 05 — Theory generation and the limits of generalization
 
 ![V1 and V2 benchmark retention alongside reproduced mechanism stress tests showing degraded performance](docs/visuals/theory-validation.svg)
 
@@ -87,7 +97,7 @@ The engine and its dependencies are frozen before the independent challenge. The
 
 [Theory engine and scope](theory/README.md) · [Frozen manifest](theory/frozen-v2.json) · [Independent challenge protocol](theory/INDEPENDENT_CHALLENGE.md)
 
-### 05 — Calibrated scientific acquisition
+### 06 — Calibrated scientific acquisition
 
 The multi-port pilot learns a reusable linear time-invariant step-response operator through the common instrument interface. On eight simulated fixtures, 576/576 delayed-pulse interval comparisons are consistent. Mean pulse prediction error is 1.613 µV under the simulator's idealized calibration assumptions; that number is not demonstrated physical instrument precision.
 
@@ -202,7 +212,7 @@ python experiments/certify_joint.py --verify joint_certificates.json
 
 | Priority | Open question | Evidence required |
 |---|---|---|
-| **Identifiability** | Can cross-port responses reveal geometry more efficiently than type-only local readings? | Explicit measurement class, exact compatible sets and matched scalar costs |
+| **Identifiability** | Can adaptive or mixed diagonal/cross-port schedules improve the fixed scalar thresholds? | Explicit measurement class, exact compatible sets and matched scalar costs |
 | **Independent challenge** | Does the frozen theory engine generalize to independently authored mechanisms? | Sealed measurement bank and published outcomes, including failures |
 | **Continuous-time laws** | Can effective equations predict intermediate and future times? | Independently verified predictions and stronger standard baselines |
 | **Experimental design** | When does adaptive branching genuinely reduce target uncertainty? | Best fixed comparator, declared budget and worst-case or prior-based objective |
