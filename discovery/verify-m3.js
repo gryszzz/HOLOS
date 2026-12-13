@@ -24,3 +24,5 @@ const m31=require("./m31-process-pilot.js").run();assert.equal(JSON.stringify(m3
 const channel=require("./m31-channel-audit.js").run();assert.equal(JSON.stringify(channel,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-channel-result.json"),"utf8"));console.log("byte-identical: m31-channel-result.json");
 
 const regime=require("./m31-regime-audit.js").run();assert.equal(JSON.stringify(regime,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-regime-result.json"),"utf8"));console.log("byte-identical: m31-regime-result.json");
+
+const structural=require("./m31-structural-audit.js").run();assert.equal(JSON.stringify(structural,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-structural-result.json"),"utf8"));console.log("byte-identical: m31-structural-result.json");

@@ -98,3 +98,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Shuffled regime decisions](M31-REGIME-DECISIONS.md): 600 fresh authored cases test exact channel-equivalence certificates, guaranteed and probabilistic selection, and threshold-based abstention against a separate integration implementation. Compare random positive/eligible, fixed-first and old guaranteed-only policies at a common cost cap. Wrong unique-law claims and realized zero-elimination reads are explicitly retained. No independent custody or multi-step optimality.
+
+
+[Structural objective audit](M31-STRUCTURAL-OBJECTIVE.md): replay historical denominators, score expected truth-aware loss with a privileged oracle, then compare null-test-aware and pure elimination objectives on an explicitly augmented synthetic measurement channel. Distinguish objective effects from added access, and report loss sensitivity and follow-up singleton audits. No independently held truth or general null-test guarantee.

@@ -25,3 +25,8 @@ Case-0323 from original process generator, reconstructed deterministically: true
 Authored shared-code benchmark, no independent custody; the new extension is in-process, not a structurally isolated run. The one-step design utility can miss multi-read complementarity and does not guarantee structural truth. No claim of held-out family performance. A future custody-controlled experiment must freeze threshold, loss function, grammar and source before hidden generation, and test multi-step policies against matched-cost baselines.
 
 Run `node discovery/m31-regime-audit.js` and inspect [evidence](m31-regime-result.json).
+
+
+## Structural scoring addendum
+
+[Truth-referenced audit](M31-STRUCTURAL-OBJECTIVE.md) reports all denominators, conditional unique precision, correct/false rejection, and ambiguity. The 600/600 result verifies the declared utility computation, not the objective's appropriateness. Original utility policy has 101 correct and 42 wrong unique claims versus 98 and 24 under guaranteed-only. Its precision is lower, but it gains ten correct rejections. The 55 zero-elimination reads are part of a 120-read batch across separate cases (110 total eliminations). Narrow prior excludes 185/240 true intercepts; four is the count of correct conditional singleton claims despite exclusion, not the count of prior exclusions.
