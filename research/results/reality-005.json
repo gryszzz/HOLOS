@@ -1,0 +1,752 @@
+{
+  "geometry": [
+    {
+      "sd": 0,
+      "families": {
+        "hyperbolic": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 1400,
+          "excluded": 0,
+          "sumTruth": 412,
+          "sumWidth": 0,
+          "globalExact": 20
+        },
+        "rewired": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 1400,
+          "excluded": 0,
+          "sumTruth": 493,
+          "sumWidth": 0,
+          "globalExact": 20
+        },
+        "ring": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 861,
+          "excluded": 0,
+          "sumTruth": 725,
+          "sumWidth": 307,
+          "globalExact": 14
+        },
+        "planar-mesh": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 1132,
+          "excluded": 0,
+          "sumTruth": 355.5,
+          "sumWidth": 157,
+          "globalExact": 17
+        }
+      }
+    },
+    {
+      "sd": 0.000001,
+      "families": {
+        "hyperbolic": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 26,
+          "excluded": 0,
+          "sumTruth": 412,
+          "sumWidth": 2882,
+          "globalExact": 0
+        },
+        "rewired": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 404,
+          "excluded": 0,
+          "sumTruth": 493,
+          "sumWidth": 788.5,
+          "globalExact": 4
+        },
+        "ring": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 73,
+          "excluded": 0,
+          "sumTruth": 725,
+          "sumWidth": 2683.5,
+          "globalExact": 0
+        },
+        "planar-mesh": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 229,
+          "excluded": 0,
+          "sumTruth": 355.5,
+          "sumWidth": 1110.5,
+          "globalExact": 1
+        }
+      }
+    },
+    {
+      "sd": 0.0001,
+      "families": {
+        "hyperbolic": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 0,
+          "excluded": 0,
+          "sumTruth": 412,
+          "sumWidth": 10100,
+          "globalExact": 0
+        },
+        "rewired": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 1,
+          "excluded": 0,
+          "sumTruth": 493,
+          "sumWidth": 4143,
+          "globalExact": 0
+        },
+        "ring": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 9,
+          "excluded": 0,
+          "sumTruth": 725,
+          "sumWidth": 7216,
+          "globalExact": 0
+        },
+        "planar-mesh": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 22,
+          "excluded": 0,
+          "sumTruth": 355.5,
+          "sumWidth": 3424.5,
+          "globalExact": 0
+        }
+      }
+    },
+    {
+      "sd": 0.001,
+      "families": {
+        "hyperbolic": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 0,
+          "excluded": 0,
+          "sumTruth": 412,
+          "sumWidth": 23468,
+          "globalExact": 0
+        },
+        "rewired": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 1,
+          "excluded": 0,
+          "sumTruth": 493,
+          "sumWidth": 9719.5,
+          "globalExact": 0
+        },
+        "ring": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 8,
+          "excluded": 0,
+          "sumTruth": 725,
+          "sumWidth": 13976,
+          "globalExact": 0
+        },
+        "planar-mesh": {
+          "worlds": 20,
+          "quadruples": 1400,
+          "exact": 21,
+          "excluded": 0,
+          "sumTruth": 355.5,
+          "sumWidth": 7139,
+          "globalExact": 0
+        }
+      }
+    }
+  ],
+  "certificates": [
+    {
+      "sd": 0,
+      "n": 2240,
+      "single": 2171,
+      "correct": 2171,
+      "excluded": 0,
+      "empty": 0,
+      "meanCandidates": 1.0321428571428573,
+      "coverage": 0.9691964285714286,
+      "accuracy": 1,
+      "per": {
+        "hyperbolic": {
+          "n": 560,
+          "single": 560,
+          "correct": 560,
+          "excluded": 0
+        },
+        "rewired": {
+          "n": 560,
+          "single": 560,
+          "correct": 560,
+          "excluded": 0
+        },
+        "ring": {
+          "n": 560,
+          "single": 516,
+          "correct": 516,
+          "excluded": 0
+        },
+        "planar-mesh": {
+          "n": 560,
+          "single": 535,
+          "correct": 535,
+          "excluded": 0
+        }
+      }
+    },
+    {
+      "sd": 0.000001,
+      "n": 2240,
+      "single": 1153,
+      "correct": 1153,
+      "excluded": 0,
+      "empty": 0,
+      "meanCandidates": 2.857142857142857,
+      "coverage": 0.5147321428571429,
+      "accuracy": 1,
+      "per": {
+        "hyperbolic": {
+          "n": 560,
+          "single": 192,
+          "correct": 192,
+          "excluded": 0
+        },
+        "rewired": {
+          "n": 560,
+          "single": 373,
+          "correct": 373,
+          "excluded": 0
+        },
+        "ring": {
+          "n": 560,
+          "single": 246,
+          "correct": 246,
+          "excluded": 0
+        },
+        "planar-mesh": {
+          "n": 560,
+          "single": 342,
+          "correct": 342,
+          "excluded": 0
+        }
+      }
+    },
+    {
+      "sd": 0.0001,
+      "n": 2240,
+      "single": 417,
+      "correct": 417,
+      "excluded": 0,
+      "empty": 0,
+      "meanCandidates": 7.9191964285714285,
+      "coverage": 0.1861607142857143,
+      "accuracy": 1,
+      "per": {
+        "hyperbolic": {
+          "n": 560,
+          "single": 73,
+          "correct": 73,
+          "excluded": 0
+        },
+        "rewired": {
+          "n": 560,
+          "single": 69,
+          "correct": 69,
+          "excluded": 0
+        },
+        "ring": {
+          "n": 560,
+          "single": 125,
+          "correct": 125,
+          "excluded": 0
+        },
+        "planar-mesh": {
+          "n": 560,
+          "single": 150,
+          "correct": 150,
+          "excluded": 0
+        }
+      }
+    },
+    {
+      "sd": 0.001,
+      "n": 2240,
+      "single": 327,
+      "correct": 327,
+      "excluded": 0,
+      "empty": 0,
+      "meanCandidates": 14.2625,
+      "coverage": 0.14598214285714287,
+      "accuracy": 1,
+      "per": {
+        "hyperbolic": {
+          "n": 560,
+          "single": 56,
+          "correct": 56,
+          "excluded": 0
+        },
+        "rewired": {
+          "n": 560,
+          "single": 55,
+          "correct": 55,
+          "excluded": 0
+        },
+        "ring": {
+          "n": 560,
+          "single": 104,
+          "correct": 104,
+          "excluded": 0
+        },
+        "planar-mesh": {
+          "n": 560,
+          "single": 112,
+          "correct": 112,
+          "excluded": 0
+        }
+      }
+    }
+  ],
+  "nodes": 29,
+  "edges": 63,
+  "observablePorts": 8,
+  "times": [
+    0.01,
+    0.02,
+    0.04,
+    0.08,
+    0.16,
+    0.32,
+    0.64
+  ],
+  "noiseLevels": [
+    0,
+    0.000001,
+    0.0001,
+    0.001
+  ],
+  "families": [
+    "hyperbolic",
+    "rewired",
+    "ring",
+    "planar-mesh"
+  ],
+  "developmentWorlds": 40,
+  "testWorlds": 80,
+  "results": [
+    {
+      "sd": 0,
+      "method": "slope",
+      "threshold": 3,
+      "tol": 0.2,
+      "curv": null,
+      "dev": {
+        "n": 1120,
+        "accepted": 1120,
+        "correct": 1120,
+        "coverage": 1,
+        "accuracy": 1,
+        "per": {
+          "hyperbolic": {
+            "n": 280,
+            "accepted": 280,
+            "correct": 280
+          },
+          "rewired": {
+            "n": 280,
+            "accepted": 280,
+            "correct": 280
+          },
+          "ring": {
+            "n": 280,
+            "accepted": 280,
+            "correct": 280
+          },
+          "planar-mesh": {
+            "n": 280,
+            "accepted": 280,
+            "correct": 280
+          }
+        }
+      },
+      "test": {
+        "n": 2240,
+        "accepted": 2239,
+        "correct": 2239,
+        "coverage": 0.9995535714285714,
+        "accuracy": 1,
+        "per": {
+          "hyperbolic": {
+            "n": 560,
+            "accepted": 560,
+            "correct": 560
+          },
+          "rewired": {
+            "n": 560,
+            "accepted": 560,
+            "correct": 560
+          },
+          "ring": {
+            "n": 560,
+            "accepted": 560,
+            "correct": 560
+          },
+          "planar-mesh": {
+            "n": 560,
+            "accepted": 559,
+            "correct": 559
+          }
+        }
+      }
+    },
+    {
+      "sd": 0,
+      "method": "extrapolated",
+      "threshold": 3,
+      "tol": 0.1,
+      "curv": 0.25,
+      "dev": {
+        "n": 1120,
+        "accepted": 1120,
+        "correct": 1120,
+        "coverage": 1,
+        "accuracy": 1,
+        "per": {
+          "hyperbolic": {
+            "n": 280,
+            "accepted": 280,
+            "correct": 280
+          },
+          "rewired": {
+            "n": 280,
+            "accepted": 280,
+            "correct": 280
+          },
+          "ring": {
+            "n": 280,
+            "accepted": 280,
+            "correct": 280
+          },
+          "planar-mesh": {
+            "n": 280,
+            "accepted": 280,
+            "correct": 280
+          }
+        }
+      },
+      "test": {
+        "n": 2240,
+        "accepted": 2240,
+        "correct": 2240,
+        "coverage": 1,
+        "accuracy": 1,
+        "per": {
+          "hyperbolic": {
+            "n": 560,
+            "accepted": 560,
+            "correct": 560
+          },
+          "rewired": {
+            "n": 560,
+            "accepted": 560,
+            "correct": 560
+          },
+          "ring": {
+            "n": 560,
+            "accepted": 560,
+            "correct": 560
+          },
+          "planar-mesh": {
+            "n": 560,
+            "accepted": 560,
+            "correct": 560
+          }
+        }
+      }
+    },
+    {
+      "sd": 0.000001,
+      "method": "slope",
+      "threshold": 5,
+      "tol": 0.1,
+      "curv": null,
+      "dev": {
+        "n": 1120,
+        "accepted": 465,
+        "correct": 447,
+        "coverage": 0.41517857142857145,
+        "accuracy": 0.9612903225806452,
+        "per": {
+          "hyperbolic": {
+            "n": 280,
+            "accepted": 80,
+            "correct": 77
+          },
+          "rewired": {
+            "n": 280,
+            "accepted": 136,
+            "correct": 136
+          },
+          "ring": {
+            "n": 280,
+            "accepted": 118,
+            "correct": 105
+          },
+          "planar-mesh": {
+            "n": 280,
+            "accepted": 131,
+            "correct": 129
+          }
+        }
+      },
+      "test": {
+        "n": 2240,
+        "accepted": 950,
+        "correct": 891,
+        "coverage": 0.42410714285714285,
+        "accuracy": 0.9378947368421052,
+        "per": {
+          "hyperbolic": {
+            "n": 560,
+            "accepted": 166,
+            "correct": 157
+          },
+          "rewired": {
+            "n": 560,
+            "accepted": 255,
+            "correct": 254
+          },
+          "ring": {
+            "n": 560,
+            "accepted": 247,
+            "correct": 215
+          },
+          "planar-mesh": {
+            "n": 560,
+            "accepted": 282,
+            "correct": 265
+          }
+        }
+      }
+    },
+    {
+      "sd": 0.000001,
+      "method": "extrapolated",
+      "threshold": 5,
+      "tol": 0.5,
+      "curv": 2,
+      "dev": {
+        "n": 1120,
+        "accepted": 996,
+        "correct": 950,
+        "coverage": 0.8892857142857142,
+        "accuracy": 0.9538152610441767,
+        "per": {
+          "hyperbolic": {
+            "n": 280,
+            "accepted": 277,
+            "correct": 257
+          },
+          "rewired": {
+            "n": 280,
+            "accepted": 280,
+            "correct": 270
+          },
+          "ring": {
+            "n": 280,
+            "accepted": 184,
+            "correct": 178
+          },
+          "planar-mesh": {
+            "n": 280,
+            "accepted": 255,
+            "correct": 245
+          }
+        }
+      },
+      "test": {
+        "n": 2240,
+        "accepted": 2002,
+        "correct": 1871,
+        "coverage": 0.89375,
+        "accuracy": 0.9345654345654346,
+        "per": {
+          "hyperbolic": {
+            "n": 560,
+            "accepted": 555,
+            "correct": 512
+          },
+          "rewired": {
+            "n": 560,
+            "accepted": 559,
+            "correct": 528
+          },
+          "ring": {
+            "n": 560,
+            "accepted": 392,
+            "correct": 364
+          },
+          "planar-mesh": {
+            "n": 560,
+            "accepted": 496,
+            "correct": 467
+          }
+        }
+      }
+    },
+    {
+      "sd": 0.0001,
+      "method": "slope",
+      "unavailable": true
+    },
+    {
+      "sd": 0.0001,
+      "method": "extrapolated",
+      "threshold": 10,
+      "tol": 0.45,
+      "curv": 1,
+      "dev": {
+        "n": 1120,
+        "accepted": 488,
+        "correct": 464,
+        "coverage": 0.4357142857142857,
+        "accuracy": 0.9508196721311475,
+        "per": {
+          "hyperbolic": {
+            "n": 280,
+            "accepted": 83,
+            "correct": 79
+          },
+          "rewired": {
+            "n": 280,
+            "accepted": 152,
+            "correct": 143
+          },
+          "ring": {
+            "n": 280,
+            "accepted": 105,
+            "correct": 102
+          },
+          "planar-mesh": {
+            "n": 280,
+            "accepted": 148,
+            "correct": 140
+          }
+        }
+      },
+      "test": {
+        "n": 2240,
+        "accepted": 979,
+        "correct": 945,
+        "coverage": 0.43705357142857143,
+        "accuracy": 0.965270684371808,
+        "per": {
+          "hyperbolic": {
+            "n": 560,
+            "accepted": 154,
+            "correct": 151
+          },
+          "rewired": {
+            "n": 560,
+            "accepted": 297,
+            "correct": 279
+          },
+          "ring": {
+            "n": 560,
+            "accepted": 227,
+            "correct": 225
+          },
+          "planar-mesh": {
+            "n": 560,
+            "accepted": 301,
+            "correct": 290
+          }
+        }
+      }
+    },
+    {
+      "sd": 0.001,
+      "method": "slope",
+      "unavailable": true
+    },
+    {
+      "sd": 0.001,
+      "method": "extrapolated",
+      "threshold": 10,
+      "tol": 0.3,
+      "curv": 1,
+      "dev": {
+        "n": 1120,
+        "accepted": 172,
+        "correct": 164,
+        "coverage": 0.15357142857142858,
+        "accuracy": 0.9534883720930233,
+        "per": {
+          "hyperbolic": {
+            "n": 280,
+            "accepted": 34,
+            "correct": 33
+          },
+          "rewired": {
+            "n": 280,
+            "accepted": 26,
+            "correct": 25
+          },
+          "ring": {
+            "n": 280,
+            "accepted": 51,
+            "correct": 49
+          },
+          "planar-mesh": {
+            "n": 280,
+            "accepted": 61,
+            "correct": 57
+          }
+        }
+      },
+      "test": {
+        "n": 2240,
+        "accepted": 366,
+        "correct": 344,
+        "coverage": 0.16339285714285715,
+        "accuracy": 0.9398907103825137,
+        "per": {
+          "hyperbolic": {
+            "n": 560,
+            "accepted": 72,
+            "correct": 72
+          },
+          "rewired": {
+            "n": 560,
+            "accepted": 65,
+            "correct": 55
+          },
+          "ring": {
+            "n": 560,
+            "accepted": 113,
+            "correct": 107
+          },
+          "planar-mesh": {
+            "n": 560,
+            "accepted": 116,
+            "correct": 110
+          }
+        }
+      }
+    }
+  ],
+  "maxSolverDiff": 2.7729207818794066e-13,
+  "maxReciprocity": 5.551115123125783e-17,
+  "gate": {
+    "accuracy": 0.95,
+    "coverage": 0.5
+  }
+}
