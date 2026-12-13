@@ -1,0 +1,44 @@
+{
+  "schema": "holos.observability.decay.v1",
+  "certificates": [
+    {
+      "s": 0.1,
+      "sRational": [
+        1,
+        10
+      ],
+      "walkOrder": 640,
+      "lower": 0.033416,
+      "upper": 0.033417,
+      "positive": true,
+      "decay": {
+        "numerator": "327680",
+        "denominator": "335882",
+        "approximate": 0.9755807098921645,
+        "strictlyBelowOne": true,
+        "method": "Both graphs are 4-regular: maximum absolute row sum is 4, and the all-ones vector is an eigenvector with eigenvalue 4."
+      },
+      "method": "BigInt closed-walk counts and geometric tail; exact integer comparisons"
+    },
+    {
+      "s": 0.3,
+      "sRational": [
+        3,
+        10
+      ],
+      "walkOrder": 640,
+      "lower": 0.036437,
+      "upper": 0.036438,
+      "positive": true,
+      "decay": {
+        "numerator": "327680",
+        "denominator": "352266",
+        "approximate": 0.9302061510335939,
+        "strictlyBelowOne": true,
+        "method": "Both graphs are 4-regular: maximum absolute row sum is 4, and the all-ones vector is an eigenvector with eigenvalue 4."
+      },
+      "method": "BigInt closed-walk counts and geometric tail; exact integer comparisons"
+    }
+  ],
+  "scope": "Every allowed measurement factors through the types of its addressed blocks; no measured response depends on unaddressed block types."
+}
