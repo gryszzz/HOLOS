@@ -2,6 +2,14 @@
 
 **Independent research laboratory for non-Euclidean geometry, circuit physics, signal processing and experimental computation.**
 
+## Primary research mission: geometry-based signal intelligence
+
+Test whether non-Euclidean network topology can provide a measurable accuracy, latency or energy advantage for signal processing under fair resource constraints. A physical accelerator is a research objective, not an existing product.
+
+[Experiment 002: I/Q modulation benchmark](research/002-rf-benchmark.md) · Run `node experiments/rf_benchmark.js`.
+
+**Current finding:** on 1,920 synthetic held-out I/Q frames, the hyperbolic reservoir scored 44.22%, its degree-matched control 45.05%, and a conventional statistical baseline 60.83%. The current architecture has not earned a hardware scale-up. Negative findings are part of the laboratory record.
+
 ## Enter the laboratory
 
 [Visual workbench source](docs/index.html) · [Learning curriculum](CURRICULUM.md) · [Experiment record](research/001-workbench-and-reservoir.md)
