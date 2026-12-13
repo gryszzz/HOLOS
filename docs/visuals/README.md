@@ -9,6 +9,7 @@ The root README uses static vector artwork for legibility, portability and preci
 | [Six divisions](research-divisions.svg) | Scientific responsibilities defined in [LAB](../../LAB.md) |
 | [Observability](observability-partitions.svg) | [Exact partitions](../../research/results/observability-001.json); schematic cell colors, exact counts |
 | [Membership](membership-uncertainty.svg) | [Two-block results](../../research/results/membership-001.json); worst-case diameters by schedule prefix |
+| [Target partition](target-partitions.svg) | [Membership archive](../../research/results/membership-001.json); exact cell multiplicities and three target values, schematic cell symbols |
 | [Spectral bounds](spectral-certificates.svg) | [Certificate verification](../../research/results/observability-certificates-001.json); all eight reductions |
 | [Theory validation](theory-validation.svg) | [Family-informed benchmark](../../research/results/theory-002.json) and [stress tests](../../research/results/theory-perturbations-001.json) |
 
