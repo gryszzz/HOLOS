@@ -1,0 +1,18 @@
+# HOLOS REALITY — primary research program
+
+Mission: investigate the emergence and identifiability of geometry, effective laws and bulk/boundary information in controlled artificial systems. Geometry is an engineered interaction structure; these analog models do not establish the ontology of real spacetime.
+
+| Track | Research question | First gate |
+|---|---|---|
+| Hidden laws | What can observations identify? | Infer effective model order, recognize equivalent interiors, abstain on underdetermined claims |
+| Emergent geometry | Can metric properties be reconstructed from dynamics? | Blind finite-graph benchmark with matched controls, finite-size tests and uncertainty |
+| Artificial curvature | Can the circuit reproduce known curved-space physics? | Replicate published spectra and geodesic propagation against original data |
+| Holographic emulation | Which boundary correlations encode the bulk model? | Reproduce published nonlinear lattice correlators; compare flat and rewired controls |
+| Discovery | Can a new relation predict previously untested behavior? | Literature review, preregistered prediction, independent solver and physical experiment |
+
+Use prior compiler and electrical work as infrastructure, not the primary mission. Retain all previous application experiments, including negative findings.
+
+## Bounded improvement cycle
+Define the question, write down competing models and a null hypothesis; identify what is observable and what is not. Freeze development settings, use fresh test seeds, track prediction errors as well as incorrect discoveries. When models are observationally equivalent, report equivalence rather than force an identification. Record numerical artifacts and refine solvers; do not tune on exposed test sets. Require independent verification and a literature novelty check before calling any result a discovery. No scheduled compute, autonomous repo writes or physical purchasing is enabled.
+
+Current result: [Reality boundary experiments](research/010-reality-boundary.md). Next target: metric inference and independent dynamical verification. No actual spacetime, quantum or gravity claim has been validated.
