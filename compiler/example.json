@@ -1,0 +1,7 @@
+{
+  "task": "group_coherence",
+  "groups": 4,
+  "inputs": 16,
+  "seed": 621,
+  "noiseSD": 0.0001
+}
