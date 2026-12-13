@@ -57,6 +57,27 @@ The critical uniform error for exact count recovery is enclosed in [.03485652849
 
 [Exact archive audit](../geometry/multiscale_limits.js) · [Integer witnesses](results/limits-multiscale-001.json). No strict multiscale advantage over the best single candidate is demonstrated. The meaningful next question is whether another physically justified observable family, or a justified scale-dependent uncertainty model, admits complementary pairwise separation. Do not introduce a hand-picked noise schedule merely to manufacture a positive example.
 
+### Extended late-time check (24 candidate scales)
+
+The original set already spans 0.01–16, with t=1.5 interior. To rule out an endpoint/truncated-range explanation, evaluate the five requested additional times 5,10,25,50,100 with the same walk-series enclosures. Increase the truncation order from 384 to 2048 (the original default and archive remain unchanged); the geometric tail ratio 4t/(K+2) is below one throughout. All 15 additional pairwise upper bounds are strictly smaller than their corresponding t=1.5 lower bounds.
+
+| t | Gap 0–1 | Gap 0–2 | Gap 1–2 |
+|---:|---:|---:|---:|
+| 1.5 | .069713056994957 | .142218450891603 | .072505393896646 |
+| 5 | .000508374194494 | .001016773022840 | .000508398828346 |
+| 10 | 2.6157275e-8 | 5.2314550e-8 | 2.6157275e-8 |
+| 25 | <=1e-15 | <=1e-15 | <=1e-15 |
+| 50 | <=1e-15 | <=1e-15 | <=1e-15 |
+| 100 | <=1e-15 | <=1e-15 | <=1e-15 |
+
+The late-time upper bounds are at the 10^-15 endpoint resolution, not exact zeros. The 24-point set now spans 0.01–100, with 69 strict pairwise dominance comparisons (54 original, 15 additional). The pair-overlap argument gives a theorem on this finite candidate set, not an assertion that the continuum has a global maximum at t=1.5. In fact, all pairwise maxima need not share a continuous-time maximizer. If any candidate separates a pair under the uniform error bound, the dominant candidate also separates it; the converse is not implied. Failure at the dominant candidate implies failure at every candidate. The same midpoint adversary covers fixed and adaptive selection.
+
+At t=1.5 the certified order is RR > RT > TT, with the mixed value strictly between the other two. The count-diameter-one threshold is half the extreme (0,2) gap; the exact-count threshold is half the minimum pair gap. Their ratio is approximately 2.04005, a ratio of allowable observable errors, not query budgets. A discrete target can be identified exactly in the presence of nonzero observable error if the response intervals are separated. Hence an error bound .025 on the ideal observable still yields zero count-estimation error in this model.
+
+The limiting behavior follows from the finite Laplacian spectrum: P(t) tends to 1 at t=0 and to the zero-eigenvalue multiplicity divided by the vertex count at infinity (not a decaying exponential alone). The logarithmic derivative vanishes at both limits. These are asymptotic and sampled-scale results; no claim of monotonic contrast or a unique continuous peak.
+
+[Extended sweep code](../geometry/multiscale_extended.js) · [Integer evidence](results/limits-multiscale-extended-001.json) · [Standalone Node replay](results/limits-multiscale-node-001.json). Node 22.16.0 ran both contrast and extended-sweep CLIs successfully with matching source Git blob hashes and matching integer-certificate projection checksum; whole regenerated JSON hashes differ from the archives, and no full checkout or clean CI has yet been verified.
+
 ## Literature positioning — initial orientation, not novelty review
 
 - Harry Buhrman and Ronald de Wolf, [Complexity measures and decision tree complexity: a survey](https://www.sciencedirect.com/science/article/pii/S030439750100144X) (2002): worst-case decision-tree query complexity.
