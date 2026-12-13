@@ -1,0 +1,28 @@
+{
+  "schema": "holos.limits.extended-node-replay.v1",
+  "runtime": "v22.16.0",
+  "commands": [
+    "node geometry/membership_contrast.js",
+    "node geometry/multiscale_extended.js"
+  ],
+  "sourceBlobs": {
+    "geometry/membership_contrast.js": "74d020c7943f0700d14f16606214558a1c64bc8e",
+    "geometry/multiscale_extended.js": "49333e90969b1ab66b8f51e609250c4d9cc4a235"
+  },
+  "archivedBlobs": {
+    "membership-contrast-001.json": "4425bad57a82b7ed8138952285ddd02e15db7a52",
+    "limits-multiscale-extended-001.json": "d572c389443bbd14e896736d2fdbddc21b079fc1"
+  },
+  "regeneratedBlobs": {
+    "membership-contrast-001.json": "92e46093d6278fb4993d3e0c3542e06c03d057e9",
+    "limits-multiscale-extended-001.json": "d7a3bc78e57f9d225d8c2163b6511fc903708fc0"
+  },
+  "certificateProjection": {
+    "description": "19 original times and every scaled integer endpoint, original fine-grid signs, all five extended times and their scaled integer endpoints and pairwise comparisons",
+    "length": 5164,
+    "archiveFNV1a": "a02bb94c",
+    "nodeFNV1a": "a02bb94c",
+    "checksumMatched": true
+  },
+  "scope": "Both standalone commands exited zero in a targeted local directory. Source Git blob hashes exactly match remote. The original archive was regenerated locally, not downloaded; whole JSON bytes do not match the archive. The authoritative integer-certificate projection transfer checksum matches. This noncryptographic checksum is not bytewise archive equality. Full clean checkout blocked by DNS; no CI run claimed."
+}
