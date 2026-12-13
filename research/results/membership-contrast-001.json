@@ -1,0 +1,1217 @@
+{
+  "schema": "holos.membership.spectral-contrast.v1",
+  "scope": "Same two equal nine-site blocks, intrinsic uncoupled graph, finite-time spectral dimension. Exact integer series enclosures, not instrument-noise coverage.",
+  "walkOrder": 384,
+  "internalScale": "1000000000000000000000000000000",
+  "outputScale": "1000000000000000",
+  "rows": [
+    {
+      "t": 0.01,
+      "tRational": [
+        1,
+        100
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 0.07919404108515522,
+          "scaledLower": "79194041085155",
+          "scaledUpper": "79194041085156",
+          "interval": [
+            0.079194041085155,
+            0.079194041085156
+          ]
+        },
+        {
+          "count": 1,
+          "point": 0.0791950407916865,
+          "scaledLower": "79195040791686",
+          "scaledUpper": "79195040791687",
+          "interval": [
+            0.079195040791686,
+            0.079195040791687
+          ]
+        },
+        {
+          "count": 2,
+          "point": 0.07919604049855092,
+          "scaledLower": "79196040498550",
+          "scaledUpper": "79196040498551",
+          "interval": [
+            0.07919604049855,
+            0.079196040498551
+          ]
+        }
+      ],
+      "contrast": 0.0000019994133956952043,
+      "certifiedMinimumPairGap": 9.9970653e-7
+    },
+    {
+      "t": 0.03,
+      "tRational": [
+        3,
+        100
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 0.23264150436169886,
+          "scaledLower": "232641504361698",
+          "scaledUpper": "232641504361699",
+          "interval": [
+            0.232641504361698,
+            0.232641504361699
+          ]
+        },
+        {
+          "count": 1,
+          "point": 0.23266843224577652,
+          "scaledLower": "232668432245776",
+          "scaledUpper": "232668432245777",
+          "interval": [
+            0.232668432245776,
+            0.232668432245777
+          ]
+        },
+        {
+          "count": 2,
+          "point": 0.23269536037181937,
+          "scaledLower": "232695360371819",
+          "scaledUpper": "232695360371820",
+          "interval": [
+            0.232695360371819,
+            0.23269536037182
+          ]
+        }
+      ],
+      "contrast": 0.00005385601012050656,
+      "certifiedMinimumPairGap": 0.000026927884077
+    },
+    {
+      "t": 0.1,
+      "tRational": [
+        1,
+        10
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 0.7145087515714086,
+          "scaledLower": "714508751571408",
+          "scaledUpper": "714508751571409",
+          "interval": [
+            0.714508751571408,
+            0.714508751571409
+          ]
+        },
+        {
+          "count": 1,
+          "point": 0.7154782703912097,
+          "scaledLower": "715478270391209",
+          "scaledUpper": "715478270391210",
+          "interval": [
+            0.715478270391209,
+            0.71547827039121
+          ]
+        },
+        {
+          "count": 2,
+          "point": 0.7164481065805485,
+          "scaledLower": "716448106580548",
+          "scaledUpper": "716448106580549",
+          "interval": [
+            0.716448106580548,
+            0.716448106580549
+          ]
+        }
+      ],
+      "contrast": 0.001939355009139887,
+      "certifiedMinimumPairGap": 0.0009695188198
+    },
+    {
+      "t": 0.2,
+      "tRational": [
+        1,
+        5
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 1.241784908083986,
+          "scaledLower": "1241784908083986",
+          "scaledUpper": "1241784908083987",
+          "interval": [
+            1.241784908083986,
+            1.241784908083987
+          ]
+        },
+        {
+          "count": 1,
+          "point": 1.2488077293293922,
+          "scaledLower": "1248807729329391",
+          "scaledUpper": "1248807729329392",
+          "interval": [
+            1.248807729329391,
+            1.248807729329392
+          ]
+        },
+        {
+          "count": 2,
+          "point": 1.2558479342687043,
+          "scaledLower": "1255847934268704",
+          "scaledUpper": "1255847934268705",
+          "interval": [
+            1.255847934268704,
+            1.255847934268705
+          ]
+        }
+      ],
+      "contrast": 0.01406302618471833,
+      "certifiedMinimumPairGap": 0.007022821245404
+    },
+    {
+      "t": 0.3,
+      "tRational": [
+        3,
+        10
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 1.574559569843928,
+          "scaledLower": "1574559569843927",
+          "scaledUpper": "1574559569843928",
+          "interval": [
+            1.574559569843927,
+            1.574559569843928
+          ]
+        },
+        {
+          "count": 1,
+          "point": 1.59445104115374,
+          "scaledLower": "1594451041153741",
+          "scaledUpper": "1594451041153742",
+          "interval": [
+            1.594451041153741,
+            1.594451041153742
+          ]
+        },
+        {
+          "count": 2,
+          "point": 1.6144934471830414,
+          "scaledLower": "1614493447183041",
+          "scaledUpper": "1614493447183042",
+          "interval": [
+            1.614493447183041,
+            1.614493447183042
+          ]
+        }
+      ],
+      "contrast": 0.039933877339113355,
+      "certifiedMinimumPairGap": 0.019891471309813
+    },
+    {
+      "t": 0.5,
+      "tRational": [
+        1,
+        2
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 1.7484740843325577,
+          "scaledLower": "1748474084332557",
+          "scaledUpper": "1748474084332558",
+          "interval": [
+            1.748474084332557,
+            1.748474084332558
+          ]
+        },
+        {
+          "count": 1,
+          "point": 1.7992666595732472,
+          "scaledLower": "1799266659573246",
+          "scaledUpper": "1799266659573247",
+          "interval": [
+            1.799266659573246,
+            1.799266659573247
+          ]
+        },
+        {
+          "count": 2,
+          "point": 1.8513692757826339,
+          "scaledLower": "1851369275782634",
+          "scaledUpper": "1851369275782635",
+          "interval": [
+            1.851369275782634,
+            1.851369275782635
+          ]
+        }
+      ],
+      "contrast": 0.1028951914500762,
+      "certifiedMinimumPairGap": 0.050792575240688
+    },
+    {
+      "t": 0.75,
+      "tRational": [
+        3,
+        4
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 1.46862035235342,
+          "scaledLower": "1468620352353419",
+          "scaledUpper": "1468620352353420",
+          "interval": [
+            1.468620352353419,
+            1.46862035235342
+          ]
+        },
+        {
+          "count": 1,
+          "point": 1.5165744056345278,
+          "scaledLower": "1516574405634528",
+          "scaledUpper": "1516574405634529",
+          "interval": [
+            1.516574405634528,
+            1.516574405634529
+          ]
+        },
+        {
+          "count": 2,
+          "point": 1.566888397888664,
+          "scaledLower": "1566888397888663",
+          "scaledUpper": "1566888397888664",
+          "interval": [
+            1.566888397888663,
+            1.566888397888664
+          ]
+        }
+      ],
+      "contrast": 0.09826804553524404,
+      "certifiedMinimumPairGap": 0.047954053281108
+    },
+    {
+      "t": 0.9,
+      "tRational": [
+        9,
+        10
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 1.2355488128714598,
+          "scaledLower": "1235548812871460",
+          "scaledUpper": "1235548812871461",
+          "interval": [
+            1.23554881287146,
+            1.235548812871461
+          ]
+        },
+        {
+          "count": 1,
+          "point": 1.256991196118733,
+          "scaledLower": "1256991196118733",
+          "scaledUpper": "1256991196118734",
+          "interval": [
+            1.256991196118733,
+            1.256991196118734
+          ]
+        },
+        {
+          "count": 2,
+          "point": 1.2796411905155871,
+          "scaledLower": "1279641190515587",
+          "scaledUpper": "1279641190515588",
+          "interval": [
+            1.279641190515587,
+            1.279641190515588
+          ]
+        }
+      ],
+      "contrast": 0.04409237764412732,
+      "certifiedMinimumPairGap": 0.021442383247272
+    },
+    {
+      "t": 0.99,
+      "tRational": [
+        99,
+        100
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 1.101186407472536,
+          "scaledLower": "1101186407472535",
+          "scaledUpper": "1101186407472536",
+          "interval": [
+            1.101186407472535,
+            1.101186407472536
+          ]
+        },
+        {
+          "count": 1,
+          "point": 1.103298308896398,
+          "scaledLower": "1103298308896398",
+          "scaledUpper": "1103298308896399",
+          "interval": [
+            1.103298308896398,
+            1.103298308896399
+          ]
+        },
+        {
+          "count": 2,
+          "point": 1.1055317741086155,
+          "scaledLower": "1105531774108615",
+          "scaledUpper": "1105531774108616",
+          "interval": [
+            1.105531774108615,
+            1.105531774108616
+          ]
+        }
+      ],
+      "contrast": 0.0043453666360795395,
+      "certifiedMinimumPairGap": 0.002111901423862
+    },
+    {
+      "t": 1,
+      "tRational": [
+        1,
+        1
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 1.0867930022774637,
+          "scaledLower": "1086793002277463",
+          "scaledUpper": "1086793002277464",
+          "interval": [
+            1.086793002277463,
+            1.086793002277464
+          ]
+        },
+        {
+          "count": 1,
+          "point": 1.086740034799208,
+          "scaledLower": "1086740034799208",
+          "scaledUpper": "1086740034799209",
+          "interval": [
+            1.086740034799208,
+            1.086740034799209
+          ]
+        },
+        {
+          "count": 2,
+          "point": 1.0866840178470978,
+          "scaledLower": "1086684017847097",
+          "scaledUpper": "1086684017847098",
+          "interval": [
+            1.086684017847097,
+            1.086684017847098
+          ]
+        }
+      ],
+      "contrast": 0.00010898443036588823,
+      "certifiedMinimumPairGap": 0.000052967478254
+    },
+    {
+      "t": 1.01,
+      "tRational": [
+        101,
+        100
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 1.0725202021212406,
+          "scaledLower": "1072520202121241",
+          "scaledUpper": "1072520202121242",
+          "interval": [
+            1.072520202121241,
+            1.072520202121242
+          ]
+        },
+        {
+          "count": 1,
+          "point": 1.0703095289151638,
+          "scaledLower": "1070309528915164",
+          "scaledUpper": "1070309528915165",
+          "interval": [
+            1.070309528915164,
+            1.070309528915165
+          ]
+        },
+        {
+          "count": 2,
+          "point": 1.067971608632662,
+          "scaledLower": "1067971608632662",
+          "scaledUpper": "1067971608632663",
+          "interval": [
+            1.067971608632662,
+            1.067971608632663
+          ]
+        }
+      ],
+      "contrast": 0.004548593488578501,
+      "certifiedMinimumPairGap": 0.002210673206076
+    },
+    {
+      "t": 1.1,
+      "tRational": [
+        11,
+        10
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 0.9498400922725838,
+          "scaledLower": "949840092272584",
+          "scaledUpper": "949840092272585",
+          "interval": [
+            0.949840092272584,
+            0.949840092272585
+          ]
+        },
+        {
+          "count": 1,
+          "point": 0.9289221616105114,
+          "scaledLower": "928922161610511",
+          "scaledUpper": "928922161610512",
+          "interval": [
+            0.928922161610511,
+            0.928922161610512
+          ]
+        },
+        {
+          "count": 2,
+          "point": 0.9068226371353427,
+          "scaledLower": "906822637135342",
+          "scaledUpper": "906822637135343",
+          "interval": [
+            0.906822637135342,
+            0.906822637135343
+          ]
+        }
+      ],
+      "contrast": 0.04301745513724109,
+      "certifiedMinimumPairGap": 0.020917930662072
+    },
+    {
+      "t": 1.25,
+      "tRational": [
+        5,
+        4
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 0.7697000902865659,
+          "scaledLower": "769700090286566",
+          "scaledUpper": "769700090286567",
+          "interval": [
+            0.769700090286566,
+            0.769700090286567
+          ]
+        },
+        {
+          "count": 1,
+          "point": 0.7229780050235523,
+          "scaledLower": "722978005023552",
+          "scaledUpper": "722978005023553",
+          "interval": [
+            0.722978005023552,
+            0.722978005023553
+          ]
+        },
+        {
+          "count": 2,
+          "point": 0.6738380706910421,
+          "scaledLower": "673838070691042",
+          "scaledUpper": "673838070691043",
+          "interval": [
+            0.673838070691042,
+            0.673838070691043
+          ]
+        }
+      ],
+      "contrast": 0.09586201959552387,
+      "certifiedMinimumPairGap": 0.046722085263013
+    },
+    {
+      "t": 1.5,
+      "tRational": [
+        3,
+        2
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 0.5334499475835217,
+          "scaledLower": "533449947583522",
+          "scaledUpper": "533449947583523",
+          "interval": [
+            0.533449947583522,
+            0.533449947583523
+          ]
+        },
+        {
+          "count": 1,
+          "point": 0.4637368905885657,
+          "scaledLower": "463736890588565",
+          "scaledUpper": "463736890588566",
+          "interval": [
+            0.463736890588565,
+            0.463736890588566
+          ]
+        },
+        {
+          "count": 2,
+          "point": 0.39123149669191903,
+          "scaledLower": "391231496691919",
+          "scaledUpper": "391231496691920",
+          "interval": [
+            0.391231496691919,
+            0.39123149669192
+          ]
+        }
+      ],
+      "contrast": 0.14221845089160268,
+      "certifiedMinimumPairGap": 0.069713056994956
+    },
+    {
+      "t": 2,
+      "tRational": [
+        2,
+        1
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 0.24382681677153678,
+          "scaledLower": "243826816771537",
+          "scaledUpper": "243826816771538",
+          "interval": [
+            0.243826816771537,
+            0.243826816771538
+          ]
+        },
+        {
+          "count": 1,
+          "point": 0.18170110816794993,
+          "scaledLower": "181701108167950",
+          "scaledUpper": "181701108167951",
+          "interval": [
+            0.18170110816795,
+            0.181701108167951
+          ]
+        },
+        {
+          "count": 2,
+          "point": 0.11839316982517205,
+          "scaledLower": "118393169825172",
+          "scaledUpper": "118393169825173",
+          "interval": [
+            0.118393169825172,
+            0.118393169825173
+          ]
+        }
+      ],
+      "contrast": 0.12543364694636472,
+      "certifiedMinimumPairGap": 0.062125708603586
+    },
+    {
+      "t": 3,
+      "tRational": [
+        3,
+        1
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 0.04389331683521976,
+          "scaledLower": "43893316835219",
+          "scaledUpper": "43893316835220",
+          "interval": [
+            0.043893316835219,
+            0.04389331683522
+          ]
+        },
+        {
+          "count": 1,
+          "point": 0.026414198921660373,
+          "scaledLower": "26414198921660",
+          "scaledUpper": "26414198921661",
+          "interval": [
+            0.02641419892166,
+            0.026414198921661
+          ]
+        },
+        {
+          "count": 2,
+          "point": 0.008883313318328402,
+          "scaledLower": "8883313318328",
+          "scaledUpper": "8883313318329",
+          "interval": [
+            0.008883313318328,
+            0.008883313318329
+          ]
+        }
+      ],
+      "contrast": 0.03501000351689136,
+      "certifiedMinimumPairGap": 0.017479117913558
+    },
+    {
+      "t": 4,
+      "tRational": [
+        4,
+        1
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 0.00702488031660801,
+          "scaledLower": "7024880316608",
+          "scaledUpper": "7024880316609",
+          "interval": [
+            0.007024880316608,
+            0.007024880316609
+          ]
+        },
+        {
+          "count": 1,
+          "point": 0.0038079853909676474,
+          "scaledLower": "3807985390967",
+          "scaledUpper": "3807985390968",
+          "interval": [
+            0.003807985390967,
+            0.003807985390968
+          ]
+        },
+        {
+          "count": 2,
+          "point": 0.0005898371377502508,
+          "scaledLower": "589837137750",
+          "scaledUpper": "589837137751",
+          "interval": [
+            0.00058983713775,
+            0.000589837137751
+          ]
+        }
+      ],
+      "contrast": 0.006435043178857759,
+      "certifiedMinimumPairGap": 0.00321689492564
+    },
+    {
+      "t": 8,
+      "tRational": [
+        8,
+        1
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 0.0000029096545775075656,
+          "scaledLower": "2909654577",
+          "scaledUpper": "2909654578",
+          "interval": [
+            0.000002909654577,
+            0.000002909654578
+          ]
+        },
+        {
+          "count": 1,
+          "point": 0.0000014584514800304445,
+          "scaledLower": "1458451480",
+          "scaledUpper": "1458451481",
+          "interval": [
+            0.00000145845148,
+            0.000001458451481
+          ]
+        },
+        {
+          "count": 2,
+          "point": 7.248258324468586e-9,
+          "scaledLower": "7248258",
+          "scaledUpper": "7248259",
+          "interval": [
+            7.248258e-9,
+            7.248259e-9
+          ]
+        }
+      ],
+      "contrast": 0.000002902406319183097,
+      "certifiedMinimumPairGap": 0.000001451203096
+    },
+    {
+      "t": 16,
+      "tRational": [
+        16,
+        1
+      ],
+      "values": [
+        {
+          "count": 0,
+          "point": 2.495175792081892e-13,
+          "scaledLower": "249",
+          "scaledUpper": "250",
+          "interval": [
+            2.49e-13,
+            2.5e-13
+          ]
+        },
+        {
+          "count": 1,
+          "point": 1.247590632355987e-13,
+          "scaledLower": "124",
+          "scaledUpper": "125",
+          "interval": [
+            1.24e-13,
+            1.25e-13
+          ]
+        },
+        {
+          "count": 2,
+          "point": 5.472630077725162e-19,
+          "scaledLower": "0",
+          "scaledUpper": "1",
+          "interval": [
+            0,
+            1e-15
+          ]
+        }
+      ],
+      "contrast": 2.4951703194518147e-13,
+      "certifiedMinimumPairGap": 1.23e-13
+    }
+  ],
+  "crossing": [
+    {
+      "t": 0.97,
+      "contrast": 0.01327538026565489,
+      "certifiedMinimumPairGap": 0.006452296082392,
+      "ringMinusTorus": -0.01327538026565489,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.971,
+      "contrast": 0.012828750314858972,
+      "certifiedMinimumPairGap": 0.006235196857805,
+      "ringMinusTorus": -0.012828750314858972,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.972,
+      "contrast": 0.012382097425167382,
+      "certifiedMinimumPairGap": 0.006018088717122,
+      "ringMinusTorus": -0.012382097425167382,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.973,
+      "contrast": 0.011935427777308716,
+      "certifiedMinimumPairGap": 0.005800974583787,
+      "ringMinusTorus": -0.011935427777308716,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.974,
+      "contrast": 0.01148874753110607,
+      "certifiedMinimumPairGap": 0.005583857371252,
+      "ringMinusTorus": -0.01148874753110607,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.975,
+      "contrast": 0.011042062825409982,
+      "certifiedMinimumPairGap": 0.005366739982937,
+      "ringMinusTorus": -0.011042062825409982,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.976,
+      "contrast": 0.010595379778035818,
+      "certifiedMinimumPairGap": 0.005149625312213,
+      "ringMinusTorus": -0.010595379778035818,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.977,
+      "contrast": 0.010148704485697824,
+      "certifiedMinimumPairGap": 0.004932516242375,
+      "ringMinusTorus": -0.010148704485697824,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.978,
+      "contrast": 0.009702043023953388,
+      "certifiedMinimumPairGap": 0.004715415646613,
+      "ringMinusTorus": -0.009702043023953388,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.979,
+      "contrast": 0.009255401447141098,
+      "certifiedMinimumPairGap": 0.00449832638799,
+      "ringMinusTorus": -0.009255401447141098,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.98,
+      "contrast": 0.008808785788318563,
+      "certifiedMinimumPairGap": 0.004281251319421,
+      "ringMinusTorus": -0.008808785788318563,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.981,
+      "contrast": 0.008362202059208679,
+      "certifiedMinimumPairGap": 0.004064193283643,
+      "ringMinusTorus": -0.008362202059208679,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.982,
+      "contrast": 0.00791565625014301,
+      "certifiedMinimumPairGap": 0.003847155113197,
+      "ringMinusTorus": -0.00791565625014301,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.983,
+      "contrast": 0.007469154330001837,
+      "certifiedMinimumPairGap": 0.003630139630405,
+      "ringMinusTorus": -0.007469154330001837,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.984,
+      "contrast": 0.007022702246163526,
+      "certifiedMinimumPairGap": 0.003413149647345,
+      "ringMinusTorus": -0.007022702246163526,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.985,
+      "contrast": 0.006576305924450576,
+      "certifiedMinimumPairGap": 0.003196187965831,
+      "ringMinusTorus": -0.006576305924450576,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.986,
+      "contrast": 0.006129971269076995,
+      "certifiedMinimumPairGap": 0.002979257377392,
+      "ringMinusTorus": -0.006129971269076995,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.987,
+      "contrast": 0.005683704162595005,
+      "certifiedMinimumPairGap": 0.002762360663253,
+      "ringMinusTorus": -0.005683704162595005,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.988,
+      "contrast": 0.005237510465847528,
+      "certifiedMinimumPairGap": 0.002545500594311,
+      "ringMinusTorus": -0.005237510465847528,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.989,
+      "contrast": 0.0047913960179171156,
+      "certifiedMinimumPairGap": 0.002328679931118,
+      "ringMinusTorus": -0.0047913960179171156,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.99,
+      "contrast": 0.0043453666360795395,
+      "certifiedMinimumPairGap": 0.002111901423862,
+      "ringMinusTorus": -0.0043453666360795395,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.991,
+      "contrast": 0.003899428115755166,
+      "certifiedMinimumPairGap": 0.001895167812344,
+      "ringMinusTorus": -0.003899428115755166,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.992,
+      "contrast": 0.0034535862304632126,
+      "certifiedMinimumPairGap": 0.001678481825967,
+      "ringMinusTorus": -0.0034535862304632126,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.993,
+      "contrast": 0.0030078467317773416,
+      "certifiedMinimumPairGap": 0.001461846183712,
+      "ringMinusTorus": -0.0030078467317773416,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.994,
+      "contrast": 0.0025622153492808053,
+      "certifiedMinimumPairGap": 0.001245263594124,
+      "ringMinusTorus": -0.0025622153492808053,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.995,
+      "contrast": 0.002116697790525146,
+      "certifiedMinimumPairGap": 0.001028736755291,
+      "ringMinusTorus": -0.002116697790525146,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.996,
+      "contrast": 0.0016712997409866759,
+      "certifiedMinimumPairGap": 0.000812268354832,
+      "ringMinusTorus": -0.0016712997409866759,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.997,
+      "contrast": 0.001226026864025176,
+      "certifiedMinimumPairGap": 0.000595861069879,
+      "ringMinusTorus": -0.001226026864025176,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.998,
+      "contrast": 0.0007808848008443725,
+      "certifiedMinimumPairGap": 0.00037951756706,
+      "ringMinusTorus": -0.0007808848008443725,
+      "certifiedSign": -1
+    },
+    {
+      "t": 0.999,
+      "contrast": 0.0003358791704546338,
+      "certifiedMinimumPairGap": 0.00016324050249,
+      "ringMinusTorus": -0.0003358791704546338,
+      "certifiedSign": -1
+    },
+    {
+      "t": 1,
+      "contrast": 0.00010898443036588823,
+      "certifiedMinimumPairGap": 0.000052967478254,
+      "ringMinusTorus": 0.00010898443036588823,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.001,
+      "contrast": 0.0005537004271103374,
+      "certifiedMinimumPairGap": 0.000269103740143,
+      "ringMinusTorus": 0.0005537004271103374,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.002,
+      "contrast": 0.000998263267574906,
+      "certifiedMinimumPairGap": 0.000485165658702,
+      "ringMinusTorus": 0.000998263267574906,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.003,
+      "contrast": 0.0014426674218990243,
+      "certifiedMinimumPairGap": 0.000701150620036,
+      "ringMinusTorus": 0.0014426674218990243,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.004,
+      "contrast": 0.0018869073825951155,
+      "certifiedMinimumPairGap": 0.000917056020833,
+      "ringMinusTorus": 0.0018869073825951155,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.005,
+      "contrast": 0.0023309776645814573,
+      "certifiedMinimumPairGap": 0.001132879268385,
+      "ringMinusTorus": 0.0023309776645814573,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.006,
+      "contrast": 0.002774872805219486,
+      "certifiedMinimumPairGap": 0.001348617780592,
+      "ringMinusTorus": 0.002774872805219486,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.007,
+      "contrast": 0.0032185873643397755,
+      "certifiedMinimumPairGap": 0.00156426898598,
+      "ringMinusTorus": 0.0032185873643397755,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.008,
+      "contrast": 0.0036621159242715695,
+      "certifiedMinimumPairGap": 0.00177983032371,
+      "ringMinusTorus": 0.0036621159242715695,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.009,
+      "contrast": 0.004105453089878308,
+      "certifiedMinimumPairGap": 0.001995299243587,
+      "ringMinusTorus": 0.004105453089878308,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.01,
+      "contrast": 0.004548593488578501,
+      "certifiedMinimumPairGap": 0.002210673206076,
+      "ringMinusTorus": 0.004548593488578501,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.011,
+      "contrast": 0.00499153177037992,
+      "certifiedMinimumPairGap": 0.002425949682305,
+      "ringMinusTorus": 0.00499153177037992,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.012,
+      "contrast": 0.005434262607898921,
+      "certifiedMinimumPairGap": 0.002641126154082,
+      "ringMinusTorus": 0.005434262607898921,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.013,
+      "contrast": 0.00587678069639308,
+      "certifiedMinimumPairGap": 0.002856200113897,
+      "ringMinusTorus": 0.00587678069639308,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.014,
+      "contrast": 0.006319080753780737,
+      "certifiedMinimumPairGap": 0.003071169064935,
+      "ringMinusTorus": 0.006319080753780737,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.015,
+      "contrast": 0.0067611575206665275,
+      "certifiedMinimumPairGap": 0.003286030521088,
+      "ringMinusTorus": 0.0067611575206665275,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.016,
+      "contrast": 0.007203005760365144,
+      "certifiedMinimumPairGap": 0.003500782006955,
+      "ringMinusTorus": 0.007203005760365144,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.017,
+      "contrast": 0.007644620258919543,
+      "certifiedMinimumPairGap": 0.003715421057854,
+      "ringMinusTorus": 0.007644620258919543,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.018,
+      "contrast": 0.008085995825130032,
+      "certifiedMinimumPairGap": 0.003929945219831,
+      "ringMinusTorus": 0.008085995825130032,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.019,
+      "contrast": 0.008527127290564263,
+      "certifiedMinimumPairGap": 0.004144352049666,
+      "ringMinusTorus": 0.008527127290564263,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.02,
+      "contrast": 0.008968009509583652,
+      "certifiedMinimumPairGap": 0.004358639114874,
+      "ringMinusTorus": 0.008968009509583652,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.021,
+      "contrast": 0.009408637359357375,
+      "certifiedMinimumPairGap": 0.004572803993722,
+      "ringMinusTorus": 0.009408637359357375,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.022,
+      "contrast": 0.009849005739885675,
+      "certifiedMinimumPairGap": 0.004786844275224,
+      "ringMinusTorus": 0.009849005739885675,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.023,
+      "contrast": 0.010289109574009414,
+      "certifiedMinimumPairGap": 0.005000757559151,
+      "ringMinusTorus": 0.010289109574009414,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.024,
+      "contrast": 0.010728943807430946,
+      "certifiedMinimumPairGap": 0.005214541456041,
+      "ringMinusTorus": 0.010728943807430946,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.025,
+      "contrast": 0.011168503408728991,
+      "certifiedMinimumPairGap": 0.005428193587194,
+      "ringMinusTorus": 0.011168503408728991,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.026,
+      "contrast": 0.011607783369368185,
+      "certifiedMinimumPairGap": 0.005641711584683,
+      "ringMinusTorus": 0.011607783369368185,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.027,
+      "contrast": 0.012046778703717287,
+      "certifiedMinimumPairGap": 0.005855093091356,
+      "ringMinusTorus": 0.012046778703717287,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.028,
+      "contrast": 0.012485484449060502,
+      "certifiedMinimumPairGap": 0.006068335760838,
+      "ringMinusTorus": 0.012485484449060502,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.029,
+      "contrast": 0.012923895665607255,
+      "certifiedMinimumPairGap": 0.006281437257539,
+      "ringMinusTorus": 0.012923895665607255,
+      "certifiedSign": 1
+    },
+    {
+      "t": 1.03,
+      "contrast": 0.013362007436504841,
+      "certifiedMinimumPairGap": 0.006494395256651,
+      "ringMinusTorus": 0.013362007436504841,
+      "certifiedSign": 1
+    }
+  ]
+}
