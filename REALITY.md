@@ -33,3 +33,9 @@ Current result: [Reality boundary experiments](research/010-reality-boundary.md)
 ## Underlying, observable and effective reality
 
 The underlying model specifies microscopic states and interactions. Observable reality is the output behavior under a specified intervention and measurement protocol. Effective reality is a predictive mathematical representation of that behavior, not necessarily the unique underlying model. [REALITY 008](research/014-reality-intervention.md) demonstrates a quadratic weak-perturbation signature of previously invisible hidden topology in three classical diffusion networks. Uniform and observed-only damping preserve equivalence; local hidden-node damping can break it, requiring new intervention access. Next: distinguishability with unknown parameters, optimal experiment design and external replication.
+
+## Intervention hierarchy: REALITY 009
+
+[Research record](research/015-reality-intervention-hierarchy.md). Two known cospectral hidden graphs remain exactly indistinguishable under single-site damping and anonymous subset ensembles of size up to three. Four-site ensemble responses differ; labelled calibrated two-site interventions already recover adjacency in this restricted graph family. Independent SciPy checks reproduce the numerical inverse result. This is a classical identifiability experiment based on established mathematics, not a claim of novel fundamental physics.
+
+Next gates: extend beyond strongly regular graphs and assess robust inference with fixed total measurement costs; separately investigate spectral dimension and reproduce the published curved-circuit and holographic models. Require literature review, falsifiable prediction and physical validation for a novelty claim.
