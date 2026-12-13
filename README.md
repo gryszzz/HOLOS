@@ -190,7 +190,7 @@ node theory/benchmark_v2.js > theory-results.json
 
 ## Independent validation and reproducibility
 
-The THEORY 002 result (51/64 retained) measures performance on a family-informed synthetic challenge, not generalization to previously unknown mechanisms. A reviewer reported substantial degradation under altered sensor saturation and sine frequency. Exact perturbation code was not supplied; those results are recorded as reviewer observations, not reproduced measurements.
+The THEORY 002 result (51/64 retained) measures performance on a family-informed synthetic challenge, not generalization to previously unknown mechanisms. A reviewer reported substantial degradation under altered sensor saturation and sine frequency. The reviewer supplied exact replacements, which reproduced retention of 3/8, 0/8 and 0/8 without changing the frozen engine. See [perturbation results](research/results/theory-perturbations-001.json).
 
 [Independent challenge protocol](theory/INDEPENDENT_CHALLENGE.md) · [Frozen baseline](theory/frozen-v2.json) · [Testing and reproduction](TESTING.md)
 
@@ -275,3 +275,5 @@ These are scientific foundations and replication targets, not claims of reproduc
 Independent replication, rigorous counterexamples, stronger controls and experimentally justified circuit designs are welcome. Include exact code version, parameters, units, seeds, raw observations, test conditions and known limitations.
 
 **The objective is not to assign a hidden structure to every observation. It is to determine what the evidence actually establishes.**
+
+The independent challenge harness now reports frozen V1/V2, linear and simpler model baselines, zero-predictor errors and signal size. Low-signal cases where zero passes are reported separately from informative retention; no independent score is yet available.
