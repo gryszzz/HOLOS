@@ -1,0 +1,444 @@
+{
+  "frozenCommit": "8e6344a9dacdac1cf65ab2d361dd3d8f4ce57740",
+  "method": "Exact reviewer-specified replacements in scratch copies of frozen benchmark function; no engine changes. JavaScript evaluation environment; not independent challenge.",
+  "variants": [
+    {
+      "id": "sqrt-sensor",
+      "family": "sensor",
+      "from": "v=v/(1+gamma*Math.abs(v))",
+      "to": "v=v/Math.sqrt(1+4*gamma*gamma*v*v)",
+      "summary": {
+        "type": "sensor",
+        "worlds": 8,
+        "baselineRetained": 0,
+        "baselineRMSE": 0.01037774473266393,
+        "retained": 3,
+        "devAccepted": 8,
+        "holdoutPassed": 4,
+        "linearPassed": 0,
+        "firstOrderPassed": 4,
+        "memoryRequired": 0,
+        "selectedRMSE": 0.0022800122979001747,
+        "linearRMSE": 0.01037774473266393,
+        "selectedLags": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "selectedDegrees": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "rows": [
+        {
+          "seed": 777933303,
+          "status": "retained-effective-model",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.0019000567897033062,
+            "max": 0.004447676917756965
+          },
+          "challenge": {
+            "rmse": 0.0015621904540668928,
+            "max": 0.0045486189721930664
+          }
+        },
+        {
+          "seed": 538582911,
+          "status": "rejected-heldout",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.0024259948251385333,
+            "max": 0.007796908400747829
+          },
+          "challenge": {
+            "rmse": 0.0030443807439436477,
+            "max": 0.007124835688648218
+          }
+        },
+        {
+          "seed": 299232519,
+          "status": "rejected-heldout",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.0026296889902128846,
+            "max": 0.008537669351907529
+          },
+          "challenge": {
+            "rmse": 0.0024310833312684655,
+            "max": 0.007631345240247972
+          }
+        },
+        {
+          "seed": 59882127,
+          "status": "rejected-heldout",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.0030518155541802055,
+            "max": 0.008118343690794644
+          },
+          "challenge": {
+            "rmse": 0.016419745814837277,
+            "max": 0.027339147931159546
+          }
+        },
+        {
+          "seed": 4115499031,
+          "status": "rejected-challenge",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.002071209808338733,
+            "max": 0.005812791720152744
+          },
+          "challenge": {
+            "rmse": 0.0031529112645264797,
+            "max": 0.008753861823865585
+          }
+        },
+        {
+          "seed": 3876148639,
+          "status": "retained-effective-model",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.001617358209326731,
+            "max": 0.004246021831301489
+          },
+          "challenge": {
+            "rmse": 0.002157468890532746,
+            "max": 0.005577799557091617
+          }
+        },
+        {
+          "seed": 3636798247,
+          "status": "retained-effective-model",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.0020385762083292903,
+            "max": 0.0043963036839239494
+          },
+          "challenge": {
+            "rmse": 0.0019561519254625444,
+            "max": 0.00568060950415307
+          }
+        },
+        {
+          "seed": 3397447855,
+          "status": "rejected-heldout",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.0025053979979717165,
+            "max": 0.007252186462669341
+          },
+          "challenge": {
+            "rmse": 0.0020509609426789988,
+            "max": 0.005107285878410722
+          }
+        }
+      ]
+    },
+    {
+      "id": "quadratic-sensor",
+      "family": "sensor",
+      "from": "v=v/(1+gamma*Math.abs(v))",
+      "to": "v=v/(1+2*gamma*v*v)",
+      "summary": {
+        "type": "sensor",
+        "worlds": 8,
+        "baselineRetained": 0,
+        "baselineRMSE": 0.014914665424897403,
+        "retained": 0,
+        "devAccepted": 0,
+        "holdoutPassed": 0,
+        "linearPassed": 0,
+        "firstOrderPassed": 0,
+        "memoryRequired": 0,
+        "selectedRMSE": 0.005286462975234459,
+        "linearRMSE": 0.014914665424897403,
+        "selectedLags": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "selectedDegrees": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "rows": [
+        {
+          "seed": 777933303,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.004303192148619922,
+            "max": 0.010565943254336171
+          },
+          "challenge": {
+            "rmse": 0.004594270627837257,
+            "max": 0.014091181834769864
+          }
+        },
+        {
+          "seed": 538582911,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.007103894845147286,
+            "max": 0.024721580028282134
+          },
+          "challenge": {
+            "rmse": 0.010052031119399164,
+            "max": 0.021218323825250907
+          }
+        },
+        {
+          "seed": 299232519,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.0048734433687192885,
+            "max": 0.012960183538637218
+          },
+          "challenge": {
+            "rmse": 0.005854764061912811,
+            "max": 0.016302144636040634
+          }
+        },
+        {
+          "seed": 59882127,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.00806837051329839,
+            "max": 0.021485405918145906
+          },
+          "challenge": {
+            "rmse": 0.009756796136054919,
+            "max": 0.02323161674543118
+          }
+        },
+        {
+          "seed": 4115499031,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.004326877154927332,
+            "max": 0.01176290262948898
+          },
+          "challenge": {
+            "rmse": 0.02825472853546717,
+            "max": 0.04953876428808801
+          }
+        },
+        {
+          "seed": 3876148639,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.0034983532717995187,
+            "max": 0.009314082805196106
+          },
+          "challenge": {
+            "rmse": 0.004472982409640293,
+            "max": 0.011433447550296474
+          }
+        },
+        {
+          "seed": 3636798247,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.005481333200379055,
+            "max": 0.013765403055244832
+          },
+          "challenge": {
+            "rmse": 0.005979347496576986,
+            "max": 0.012941470868602119
+          }
+        },
+        {
+          "seed": 3397447855,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.00463623929898487,
+            "max": 0.01028588291239639
+          },
+          "challenge": {
+            "rmse": 0.005232362231447786,
+            "max": 0.016974469097337522
+          }
+        }
+      ]
+    },
+    {
+      "id": "faster-sine",
+      "family": "nonpolynomial",
+      "from": "fx=4+2*r(),fu=2.5+r()",
+      "to": "fx=9+2*r(),fu=6+r()",
+      "summary": {
+        "type": "nonpolynomial",
+        "worlds": 8,
+        "baselineRetained": 0,
+        "baselineRMSE": 0.034155185393900854,
+        "retained": 0,
+        "devAccepted": 0,
+        "holdoutPassed": 0,
+        "linearPassed": 0,
+        "firstOrderPassed": 0,
+        "memoryRequired": 0,
+        "selectedRMSE": 0.034024320148075424,
+        "linearRMSE": 0.034155185393900854,
+        "selectedLags": [
+          2,
+          3,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3
+        ],
+        "selectedDegrees": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "rows": [
+        {
+          "seed": 2418464838,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.03284723860828142,
+            "max": 0.08798932444083701
+          },
+          "challenge": {
+            "rmse": 0.04583180632019808,
+            "max": 0.10091504955656011
+          }
+        },
+        {
+          "seed": 2179114446,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.03262589133942351,
+            "max": 0.09953139868392469
+          },
+          "challenge": {
+            "rmse": 0.040243196624807076,
+            "max": 0.0757530053861242
+          }
+        },
+        {
+          "seed": 1939764054,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.033848576991605296,
+            "max": 0.09476687882520032
+          },
+          "challenge": {
+            "rmse": 0.03991606017509186,
+            "max": 0.09016819925667874
+          }
+        },
+        {
+          "seed": 1700413662,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.032809287144206056,
+            "max": 0.0975248330945947
+          },
+          "challenge": {
+            "rmse": 0.10423713439704331,
+            "max": 0.16784438946540275
+          }
+        },
+        {
+          "seed": 1461063270,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.041765177090170955,
+            "max": 0.1062117588377724
+          },
+          "challenge": {
+            "rmse": 0.0724039221562712,
+            "max": 0.13115173336459063
+          }
+        },
+        {
+          "seed": 1221712878,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.032916874081982295,
+            "max": 0.09671393463499647
+          },
+          "challenge": {
+            "rmse": 0.057747374560023164,
+            "max": 0.1257050553217493
+          }
+        },
+        {
+          "seed": 982362486,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.027818707017180446,
+            "max": 0.09442010362833175
+          },
+          "challenge": {
+            "rmse": 0.05725374160634155,
+            "max": 0.12020791597872146
+          }
+        },
+        {
+          "seed": 743012094,
+          "status": "unresolved-development",
+          "baselineStatus": "unresolved-development",
+          "holdout": {
+            "rmse": 0.03756280891175345,
+            "max": 0.10422213041260689
+          },
+          "challenge": {
+            "rmse": 0.06022304628594606,
+            "max": 0.11716814768346329
+          }
+        }
+      ]
+    }
+  ]
+}
