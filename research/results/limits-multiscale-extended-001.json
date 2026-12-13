@@ -1,0 +1,402 @@
+{
+  "schema": "holos.limits.extended-scale-sweep.v1",
+  "sourceBlob": "4425bad57a82b7ed8138952285ddd02e15db7a52",
+  "scope": "Five additional rational times on the unchanged nine-site graph families. No continuous-scale global maximum claim.",
+  "walkOrder": 2048,
+  "internalScale": "1000000000000000000000000000000",
+  "outputScale": "1000000000000000",
+  "originalScales": [
+    0.01,
+    0.03,
+    0.1,
+    0.2,
+    0.3,
+    0.5,
+    0.75,
+    0.9,
+    0.99,
+    1,
+    1.01,
+    1.1,
+    1.25,
+    1.5,
+    2,
+    3,
+    4,
+    8,
+    16
+  ],
+  "dominantSampledScale": 1.5,
+  "checks": [
+    {
+      "t": 5,
+      "values": [
+        {
+          "count": 0,
+          "point": 0.001053481278841614,
+          "scaledLower": "1053481278841",
+          "scaledUpper": "1053481278842",
+          "interval": [
+            0.001053481278841,
+            0.001053481278842
+          ]
+        },
+        {
+          "count": 1,
+          "point": 0.0005451070843475098,
+          "scaledLower": "545107084347",
+          "scaledUpper": "545107084348",
+          "interval": [
+            0.000545107084347,
+            0.000545107084348
+          ]
+        },
+        {
+          "count": 2,
+          "point": 0.00003670825600193767,
+          "scaledLower": "36708256001",
+          "scaledUpper": "36708256002",
+          "interval": [
+            0.000036708256001,
+            0.000036708256002
+          ]
+        }
+      ],
+      "contrast": 0.0010167730228396764,
+      "pairwise": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "gapScaled": [
+            "508374194493",
+            "508374194495"
+          ],
+          "dominantLowerScaled": "69713056994956",
+          "strictDominance": true
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "gapScaled": [
+            "1016773022839",
+            "1016773022841"
+          ],
+          "dominantLowerScaled": "142218450891602",
+          "strictDominance": true
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "gapScaled": [
+            "508398828345",
+            "508398828347"
+          ],
+          "dominantLowerScaled": "72505393896645",
+          "strictDominance": true
+        }
+      ]
+    },
+    {
+      "t": 10,
+      "values": [
+        {
+          "count": 0,
+          "point": 5.233700811750597e-8,
+          "scaledLower": "52337008",
+          "scaledUpper": "52337009",
+          "interval": [
+            5.2337008e-8,
+            5.2337009e-8
+          ]
+        },
+        {
+          "count": 1,
+          "point": 2.61797332224498e-8,
+          "scaledLower": "26179733",
+          "scaledUpper": "26179734",
+          "interval": [
+            2.6179733e-8,
+            2.6179734e-8
+          ]
+        },
+        {
+          "count": 2,
+          "point": 2.2458295125212165e-11,
+          "scaledLower": "22458",
+          "scaledUpper": "22459",
+          "interval": [
+            2.2458e-11,
+            2.2459e-11
+          ]
+        }
+      ],
+      "contrast": 5.231454982238076e-8,
+      "pairwise": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "gapScaled": [
+            "26157274",
+            "26157276"
+          ],
+          "dominantLowerScaled": "69713056994956",
+          "strictDominance": true
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "gapScaled": [
+            "52314549",
+            "52314551"
+          ],
+          "dominantLowerScaled": "142218450891602",
+          "strictDominance": true
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "gapScaled": [
+            "26157274",
+            "26157276"
+          ],
+          "dominantLowerScaled": "72505393896645",
+          "strictDominance": true
+        }
+      ]
+    },
+    {
+      "t": 25,
+      "values": [
+        {
+          "count": 0,
+          "point": 2.005301062199645e-21,
+          "scaledLower": "0",
+          "scaledUpper": "1",
+          "interval": [
+            0,
+            1e-15
+          ]
+        },
+        {
+          "count": 1,
+          "point": 1.0026505319034137e-21,
+          "scaledLower": "0",
+          "scaledUpper": "1",
+          "interval": [
+            0,
+            1e-15
+          ]
+        },
+        {
+          "count": 2,
+          "point": 1.60718217708483e-30,
+          "scaledLower": "0",
+          "scaledUpper": "1",
+          "interval": [
+            0,
+            1e-15
+          ]
+        }
+      ],
+      "contrast": 2.005301060592463e-21,
+      "pairwise": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "gapScaled": [
+            "0",
+            "1"
+          ],
+          "dominantLowerScaled": "69713056994956",
+          "strictDominance": true
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "gapScaled": [
+            "0",
+            "1"
+          ],
+          "dominantLowerScaled": "142218450891602",
+          "strictDominance": true
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "gapScaled": [
+            "0",
+            "1"
+          ],
+          "dominantLowerScaled": "72505393896645",
+          "strictDominance": true
+        }
+      ]
+    },
+    {
+      "t": 50,
+      "values": [
+        {
+          "count": 0,
+          "point": 3.7925156694086136e-44,
+          "scaledLower": "0",
+          "scaledUpper": "1",
+          "interval": [
+            0,
+            1e-15
+          ]
+        },
+        {
+          "count": 1,
+          "point": 1.8962578347043068e-44,
+          "scaledLower": "0",
+          "scaledUpper": "1",
+          "interval": [
+            0,
+            1e-15
+          ]
+        },
+        {
+          "count": 2,
+          "point": 8.610115167797111e-63,
+          "scaledLower": "0",
+          "scaledUpper": "1",
+          "interval": [
+            0,
+            1e-15
+          ]
+        }
+      ],
+      "contrast": 3.7925156694086136e-44,
+      "pairwise": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "gapScaled": [
+            "0",
+            "1"
+          ],
+          "dominantLowerScaled": "69713056994956",
+          "strictDominance": true
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "gapScaled": [
+            "0",
+            "1"
+          ],
+          "dominantLowerScaled": "142218450891602",
+          "strictDominance": true
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "gapScaled": [
+            "0",
+            "1"
+          ],
+          "dominantLowerScaled": "72505393896645",
+          "strictDominance": true
+        }
+      ]
+    },
+    {
+      "t": 100,
+      "values": [
+        {
+          "count": 0,
+          "point": 6.782549751455463e-90,
+          "scaledLower": "0",
+          "scaledUpper": "1",
+          "interval": [
+            0,
+            1e-15
+          ]
+        },
+        {
+          "count": 1,
+          "point": 3.3912748757277315e-90,
+          "scaledLower": "0",
+          "scaledUpper": "1",
+          "interval": [
+            0,
+            1e-15
+          ]
+        },
+        {
+          "count": 2,
+          "point": 1.2355680533788309e-127,
+          "scaledLower": "0",
+          "scaledUpper": "1",
+          "interval": [
+            0,
+            1e-15
+          ]
+        }
+      ],
+      "contrast": 6.782549751455463e-90,
+      "pairwise": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "gapScaled": [
+            "0",
+            "1"
+          ],
+          "dominantLowerScaled": "69713056994956",
+          "strictDominance": true
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "gapScaled": [
+            "0",
+            "1"
+          ],
+          "dominantLowerScaled": "142218450891602",
+          "strictDominance": true
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "gapScaled": [
+            "0",
+            "1"
+          ],
+          "dominantLowerScaled": "72505393896645",
+          "strictDominance": true
+        }
+      ]
+    }
+  ]
+}
