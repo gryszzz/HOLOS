@@ -1,0 +1,15 @@
+# HOLOS visual system
+
+The root README uses static vector artwork for legibility, portability and precise data representation. All figures are editable SVGs; dark navy, teal and periwinkle distinguish the shared research architecture, with amber used for limitations or competing measurement conditions. The conceptual banner contains no node count or experimental metric.
+
+| Figure | Source / scope |
+|---|---|
+| [Banner](holos-banner.svg) | Conceptual contours; not a simulated geometry or data plot |
+| [Scientific workflow](discovery-pipeline.svg) | Common instrument and separate THEORY/GEOMETRY branches; conceptual architecture |
+| [Six divisions](research-divisions.svg) | Scientific responsibilities defined in [LAB](../../LAB.md) |
+| [Observability](observability-partitions.svg) | [Exact partitions](../../research/results/observability-001.json); schematic cell colors, exact counts |
+| [Membership](membership-uncertainty.svg) | [Two-block results](../../research/results/membership-001.json); worst-case diameters by schedule prefix |
+| [Spectral bounds](spectral-certificates.svg) | [Certificate verification](../../research/results/observability-certificates-001.json); all eight reductions |
+| [Theory validation](theory-validation.svg) | [Family-informed benchmark](../../research/results/theory-002.json) and [stress tests](../../research/results/theory-perturbations-001.json) |
+
+The older [hidden dimension](reality-dimension.svg) and [prediction](reality-predictions.svg) figures remain available as historical visuals. Do not equate a conceptual illustration with a measured physical result. All data figures describe specific archived numerical experiments, not independent unknown-law generalization. Recompute figure values from the corresponding archive when results change. SVGs include titles and descriptions; the surrounding Markdown gives the scientific interpretation and scope.
