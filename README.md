@@ -162,6 +162,19 @@ python experiments/reality_heat_bounds.py
 
 The original [browser workbench](docs/index.html) can be opened from a local checkout. It supports circuit dynamics, source localization and ideal circuit exports; browser end-to-end validation remains pending. GitHub's source viewer is not the running application.
 
+
+## HOLOS LAB v2 — Common instrument-driven laboratory
+
+[Unified laboratory](lab/README.md) · [Executable](lab/unified.js) · [Evidence](research/results/unified-001.json)
+
+The six divisions now share one calibrated multi-port investigation protocol for simulated acquisition or matching offline capture replay. The laboratory learns a reusable LTI step-response operator, computes observable response-signature distances, selects candidate interventions, checks reciprocity, freezes new delayed-pulse and frequency predictions, and invalidates runs when end-reference calibration checks fail. Across eight simulated fixtures, the active policy had 576/576 compatible pulse interval comparisons and 1.613 µV mean pulse prediction error, with 508 scalar readings per run. Active selection has not demonstrated a general efficiency advantage. This is conditional effective-model inference, not a unique reconstruction of geometry, a published holography replication, or physical hardware validation.
+
+```sh
+node lab/unified.js --simulate > evidence.json
+node lab/unified.js --plan > acquisition-plan.json
+node lab/unified.js --replay capture.json fixed > replay-evidence.json
+```
+
 ## Next frontiers
 
 The goal is a laboratory that can investigate a device without receiving its internal design, report independently supported mathematical properties, and identify the next experiment needed to resolve remaining ambiguity.
