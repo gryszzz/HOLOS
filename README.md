@@ -45,6 +45,10 @@ The [instrument layer](instrument/README.md) supplies controlled voltage stimuli
 
 ![Six integrated scientific research responsibilities](docs/visuals/research-divisions.svg)
 
+## Research manuscript
+
+[**Precision–cost tradeoffs in finite geometric observation models**](paper/manuscript.md) — frozen-scope draft for review. [Prior-work audit](paper/literature-audit.md) · [Artifact verification and limitations](paper/REPRODUCIBILITY.md) · [Clean-checkout workflow status](https://github.com/gryszzz/HOLOS/actions/workflows/paper-reproduce.yml).
+
 ## Research highlights
 
 ### 01 — Exact observability and minimal refinement
