@@ -26,3 +26,7 @@ The JSON record schema is holos.lab.v1. It includes observations with purpose ta
 
 ## Expansion contract
 Future backends should expose the same observation and budget interface; extend with port identifiers, drive waveforms, uncertainty/covariance, physical units, settling time and energy cost. Explicitly separate hypothesis scope, feasibility conditions and confidence. Preserve failed predictions, hold out new experiment types and reject unmodeled alternatives rather than force labels. Add process-isolated evaluator, independently implemented solver, artifact hashes, and instrument calibration before external blind tests. This pilot is not yet a production service or six autonomous agents.
+
+## Unfamiliar law challenges — REALITY 020–021
+
+[Research record](research/023-holos-law-challenge.md). Run `node experiments/holos_law_challenge_v2.js` for a 22-reading pilot with eight mechanism families, necessary-condition rejection of symmetric linear relaxation, discrete recurrence fitting, and frozen new-time forecasts. On 80 fresh simulator cases, 189/240 time predictions meet tolerance; the heuristic selective policy accepts only 73 and succeeds on 72. Wave and circulation forecasts remain difficult. This is effective recurrence inference, not microscopic law discovery. Multi-port access and physical instrumentation are pending.
