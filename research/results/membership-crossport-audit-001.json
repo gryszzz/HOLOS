@@ -1,0 +1,27 @@
+{
+  "schema": "holos.crossport.audit.v1",
+  "source": "membership-crossport-001.json",
+  "pairChecks": 153,
+  "crossBlockCellPerPair": {
+    "rational": "25/3904",
+    "countByTarget": [
+      12870,
+      25740,
+      12870
+    ]
+  },
+  "independenceNumber": 8,
+  "independentEightSets": 576,
+  "independentNineSets": 0,
+  "caroWeiSum": 8,
+  "edgeCount": 12,
+  "finalObservationCells": 10672,
+  "finalTargetBuckets": {
+    "0": 1012,
+    "1": 7780,
+    "2": 1880
+  },
+  "worldsWithIdentifiedCount": 97240,
+  "elevenQueryWorldsWithIdentifiedCount": 95512,
+  "scope": "Audit of existing exact-response archive and exhaustive independence check; not a new independent simulator."
+}
