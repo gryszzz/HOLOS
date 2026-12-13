@@ -5,7 +5,7 @@ const EPS=1e-8;
 function assert(x,msg){if(!x)throw Error(msg)}
 const finite=Number.isFinite;
 const clone=x=>JSON.parse(JSON.stringify(x));
-function uniquePorts(ports,known){assert(Array.isArray(ports)&&ports.length>0&&new Set(ports).size===ports.length&&ports.every(p=>known.includes(p)),"invalid ports")}
+function uniquePorts(ports,known){assert(Array.isArray(ports)&&ports.length>0&&new Set(ports).size===ports.length&&Array.from(ports).every(p=>typeof p==='string'&&known.includes(p)),"invalid ports")}
 function validate(q,known){
  assert(q&&["pulse","ac","reference"].includes(q.kind),"unknown experiment");
  uniquePorts(q.read,known);
@@ -55,7 +55,7 @@ function simulator(w,seed,{noise=2e-6}={}){
  return Object.freeze({kind:"simulation",ports:Object.freeze(w.ids.slice()),error:noise+EPS,acquire(q){validate(q,w.ids);return ideal(w,q).map(v=>{let p=params[v.port+":"+v.channel];return {...v,value:p.gain*v.value+p.offset+noise*(2*r()-1)}})}});
 }
 function session(backend,budget){
- assert(backend&&Array.isArray(backend.ports)&&backend.ports.length>0&&backend.ports.length<=LIMITS.maxPorts&&new Set(backend.ports).size===backend.ports.length&&finite(backend.error)&&backend.error>=0&&typeof backend.acquire==="function","invalid backend");
+ assert(backend&&Array.isArray(backend.ports)&&backend.ports.length>0&&backend.ports.length<=LIMITS.maxPorts&&new Set(backend.ports).size===backend.ports.length&&Array.from(backend.ports).every(p=>typeof p==="string"&&p.length>0)&&finite(backend.error)&&backend.error>=0&&typeof backend.acquire==="function","invalid backend");
  assert(Number.isSafeInteger(budget)&&budget>0,"invalid budget");
  let used=0,ledger=[],cal=new Map(),closed=false;
  const ports=Object.freeze(backend.ports.slice()),error=backend.error,kind=backend.kind;
