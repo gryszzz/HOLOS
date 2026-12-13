@@ -277,3 +277,7 @@ Independent replication, rigorous counterexamples, stronger controls and experim
 **The objective is not to assign a hidden structure to every observation. It is to determine what the evidence actually establishes.**
 
 The independent challenge harness now reports frozen V1/V2, linear and simpler model baselines, zero-predictor errors and signal size. Low-signal cases where zero passes are reported separately from informative retention; no independent score is yet available.
+
+## HOLOS IDENTIFIABILITY — conditional geometry
+
+[IDENTIFIABILITY 001–002](research/024-identifiability.md) separates predictive theory discovery from geometric bounds over compatible systems. In an eight-block ring/torus family, unprobed blocks remain invisible to observed ports; known block families and calibrated local resolvents give conditional global intrinsic spectral-dimension intervals. All 12,288 enumerated interval checks contain truth, but the four-reading separation-aware policy is equivalent to a fixed best-frequency distinct-port policy. Joint LP spectral-ratio bounds narrow all eight tested global-resolvent intervals by 11.1–74.6%, with all truths covered; many remain wide. Global and local measures are not interchangeable. Unknown-law independent scoring remains pending; the frozen THEORY engines have not been retuned.
