@@ -1,4 +1,4 @@
-// Follow-up pilot: degree and exact input-distance controls, sensor noise and component drift.
+// Follow-up pilot: exact port-distance controls, sensor noise, leakage mismatch and zero-input calibration.
 function run(){
  const rng=s=>()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return (s+.5)/4294967296};
  function graph(){let a=Array.from({length:29},()=>new Set());let edge=(i,j)=>{a[i].add(j);a[j].add(i)};for(let i=0;i<7;i++){edge(0,i+1);edge(i+1,1+(i+1)%7);[8+((i+6)%7)*3+2,8+i*3,9+i*3,10+i*3].forEach(j=>edge(i+1,j))}for(let i=0;i<21;i++)edge(8+i,8+(i+1)%21);return a}
@@ -17,17 +17,18 @@ function run(){
  let adj=net.map(s=>[...s]),resp=(a,b)=>response(adj,sensors,ports,a,b,beta),f0=resp(0,0),fa=resp(1,0),fb=resp(0,1),fab=resp(1,1),mix=Math.max(...fab.map((x,i)=>Math.abs(x-fa[i]-fb[i]+f0[i])));
  if(beta===0&&mix>1e-12)throw Error("linear superposition failed");
  let features=z=>resp(z.a,z.b),tr=train.map(features),te=test.map(features);
- let fine=response(adj,sensors,ports,.7,-.4,beta,.0125),coarse=response(adj,sensors,ports,.7,-.4,beta,.05),medium=resp(.7,-.4),err=(a,b)=>Math.max(...a.map((v,i)=>Math.abs(v-b[i])));row.methods[name]={mix,r2:{},driftR2:{},stepError:err(medium,fine),coarseStepError:err(coarse,medium)};let drift=test.map(z=>response(adj,sensors,ports,z.a,z.b,beta,.025,leak));
+ let fine=response(adj,sensors,ports,.7,-.4,beta,.0125),coarse=response(adj,sensors,ports,.7,-.4,beta,.05),medium=resp(.7,-.4),err=(a,b)=>Math.max(...a.map((v,i)=>Math.abs(v-b[i])));let fz=response(adj,sensors,ports,0,0,beta,.0125),f1=response(adj,sensors,ports,1,0,beta,.0125),f2=response(adj,sensors,ports,0,1,beta,.0125),f12=response(adj,sensors,ports,1,1,beta,.0125);let fineMix=Math.max(...f12.map((v,i)=>Math.abs(v-f1[i]-f2[i]+fz[i])));row.methods[name]={mix,fineMix,r2:{},driftR2:{},calibratedR2:{},stepError:err(medium,fine),coarseStepError:err(coarse,medium)};let drift=test.map(z=>response(adj,sensors,ports,z.a,z.b,beta,.025,leak)),zeroDrift=response(adj,sensors,ports,0,0,beta,.025,leak),calibrated=drift.map(x=>x.map((v,i)=>v-zeroDrift[i]+f0[i]));
  for(let noise of [0,0.0001,0.001]){
  let add=(x,z)=>x.map((v,i)=>v+noise*z.noise[i]),model=fit(tr.map((x,i)=>add(x,train[i])),train.map(z=>z.y)),err=te.reduce((s,x,i)=>s+(model(add(x,test[i]))-test[i].y)**2,0);
- row.methods[name].r2[noise]=1-err/den;row.methods[name].driftR2[noise]=1-drift.reduce((s,x,i)=>s+(model(add(x,test[i]))-test[i].y)**2,0)/den;
+ row.methods[name].r2[noise]=1-err/den;row.methods[name].driftR2[noise]=1-drift.reduce((s,x,i)=>s+(model(add(x,test[i]))-test[i].y)**2,0)/den;row.methods[name].calibratedR2[noise]=1-calibrated.reduce((s,x,i)=>s+(model(add(x,test[i]))-test[i].y)**2,0)/den;
  }
  }
  let direct=fit(train.map(z=>[z.a,z.b]),train.map(z=>z.y));row.raw_linear_r2=1-test.reduce((s,z)=>s+(direct([z.a,z.b])-z.y)**2,0)/den;
  cases.push(row)
  }
- let summary={};for(let k of Object.keys(cases[0].methods)){summary[k]={meanMix:cases.reduce((s,x)=>s+x.methods[k].mix,0)/cases.length,r2:{},driftR2:{},maxStepError:Math.max(...cases.map(x=>x.methods[k].stepError)),maxCoarseStepError:Math.max(...cases.map(x=>x.methods[k].coarseStepError))};for(let n of [0,.0001,.001]){summary[k].r2[n]=cases.reduce((s,x)=>s+x.methods[k].r2[n],0)/cases.length;summary[k].driftR2[n]=cases.reduce((s,x)=>s+x.methods[k].driftR2[n],0)/cases.length;}}
+ let summary={};for(let k of Object.keys(cases[0].methods)){summary[k]={meanMix:cases.reduce((s,x)=>s+x.methods[k].mix,0)/cases.length,r2:{},driftR2:{},calibratedR2:{},meanFineMix:cases.reduce((s,x)=>s+x.methods[k].fineMix,0)/cases.length,maxStepError:Math.max(...cases.map(x=>x.methods[k].stepError)),maxCoarseStepError:Math.max(...cases.map(x=>x.methods[k].coarseStepError))};for(let n of [0,.0001,.001]){summary[k].r2[n]=cases.reduce((s,x)=>s+x.methods[k].r2[n],0)/cases.length;summary[k].driftR2[n]=cases.reduce((s,x)=>s+x.methods[k].driftR2[n],0)/cases.length;summary[k].calibratedR2[n]=cases.reduce((s,x)=>s+x.methods[k].calibratedR2[n],0)/cases.length;}}
  return {nodes:29,edges:63,sensors:8,timeSamples:3,trainPerSeed:160,testPerSeed:240,summary,rawLinearR2:cases.reduce((s,x)=>s+x.raw_linear_r2,0)/cases.length,directProductR2:1,cases}
 }
+
 
 console.log(JSON.stringify(run(),null,2));
