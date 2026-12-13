@@ -34,3 +34,7 @@ Future backends should expose the same observation and budget interface; extend 
 ## Multi-port instrument interface
 
 [Instrument documentation](instrument/README.md). The new instrument layer extends the scalar oracle with voltage drives, multiple ports, timed pulses, complex frequency responses, affine calibration and explicit scalar cost. Offline capture replay runs the same fixed protocol and validates response identities. The generic instrument interface is implemented; device-specific live adapters, physical safety review and hardware calibration remain pending. The existing blind law-challenge scripts still use their earlier scalar oracle; full cross-division integration remains a next gate.
+
+## Unified instrument-driven protocol (v2)
+
+[Lab implementation and reproducible commands](lab/README.md). All six divisions now contribute to an ordered common instrument evidence record. The protocol supports calibrated multi-port step and AC observations, conditional LTI response prediction, response-signature pseudometrics, necessary-condition checks, a heuristic intervention selector, and replay with identical scientific events. Older scalar-oracle studies remain historical; no live adapter, general microscopic law inference or published holographic replication is implemented.
