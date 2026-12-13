@@ -1,0 +1,211 @@
+{
+  "schema": "holos.geometry-first.m3-pilot.v1",
+  "scope": "exact finite discrete candidate family; authored benchmark, no independent blind custody",
+  "worldCount": 8,
+  "menu": [
+    {
+      "id": "rootDistances",
+      "cost": 15
+    },
+    {
+      "id": "calibrateD",
+      "cost": 1
+    },
+    {
+      "id": "localMetric",
+      "cost": 30
+    }
+  ],
+  "initialSpectrumCost": "conditioned on supplied exact spectrum; acquisition cost not modeled",
+  "report": [
+    {
+      "spectrumQuarterUnits": [
+        [
+          0,
+          1
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          32,
+          9
+        ]
+      ],
+      "compatible": [
+        "rook/1/1",
+        "rook/2/4",
+        "shrikhande/1/1",
+        "shrikhande/2/4"
+      ],
+      "spectralOnly": {
+        "cost": null,
+        "reason": "unobservable_in_remaining_menu",
+        "witness": [
+          "rook/1/1",
+          "rook/2/4",
+          "shrikhande/1/1",
+          "shrikhande/2/4"
+        ]
+      },
+      "geometryPlan": {
+        "cost": 30,
+        "query": "localMetric",
+        "branches": {
+          "ell:1;neighborTriangles:2": {
+            "cost": 0,
+            "target": "rook/1"
+          },
+          "ell:2;neighborTriangles:2": {
+            "cost": 0,
+            "target": "rook/2"
+          },
+          "ell:1;neighborTriangles:0": {
+            "cost": 0,
+            "target": "shrikhande/1"
+          },
+          "ell:2;neighborTriangles:0": {
+            "cost": 0,
+            "target": "shrikhande/2"
+          }
+        }
+      },
+      "jointPlan": {
+        "cost": 30,
+        "query": "localMetric",
+        "branches": {
+          "ell:1;neighborTriangles:2": {
+            "cost": 0,
+            "target": "rook/1/1"
+          },
+          "ell:2;neighborTriangles:2": {
+            "cost": 0,
+            "target": "rook/2/4"
+          },
+          "ell:1;neighborTriangles:0": {
+            "cost": 0,
+            "target": "shrikhande/1/1"
+          },
+          "ell:2;neighborTriangles:0": {
+            "cost": 0,
+            "target": "shrikhande/2/4"
+          }
+        }
+      }
+    },
+    {
+      "spectrumQuarterUnits": [
+        [
+          0,
+          1
+        ],
+        [
+          64,
+          6
+        ],
+        [
+          128,
+          9
+        ]
+      ],
+      "compatible": [
+        "rook/1/4",
+        "shrikhande/1/4"
+      ],
+      "spectralOnly": {
+        "cost": null,
+        "reason": "unobservable_in_remaining_menu",
+        "witness": [
+          "rook/1/4",
+          "shrikhande/1/4"
+        ]
+      },
+      "geometryPlan": {
+        "cost": 30,
+        "query": "localMetric",
+        "branches": {
+          "ell:1;neighborTriangles:2": {
+            "cost": 0,
+            "target": "rook/1"
+          },
+          "ell:1;neighborTriangles:0": {
+            "cost": 0,
+            "target": "shrikhande/1"
+          }
+        }
+      },
+      "jointPlan": {
+        "cost": 30,
+        "query": "localMetric",
+        "branches": {
+          "ell:1;neighborTriangles:2": {
+            "cost": 0,
+            "target": "rook/1/4"
+          },
+          "ell:1;neighborTriangles:0": {
+            "cost": 0,
+            "target": "shrikhande/1/4"
+          }
+        }
+      }
+    },
+    {
+      "spectrumQuarterUnits": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "compatible": [
+        "rook/2/1",
+        "shrikhande/2/1"
+      ],
+      "spectralOnly": {
+        "cost": null,
+        "reason": "unobservable_in_remaining_menu",
+        "witness": [
+          "rook/2/1",
+          "shrikhande/2/1"
+        ]
+      },
+      "geometryPlan": {
+        "cost": 30,
+        "query": "localMetric",
+        "branches": {
+          "ell:2;neighborTriangles:2": {
+            "cost": 0,
+            "target": "rook/2"
+          },
+          "ell:2;neighborTriangles:0": {
+            "cost": 0,
+            "target": "shrikhande/2"
+          }
+        }
+      },
+      "jointPlan": {
+        "cost": 30,
+        "query": "localMetric",
+        "branches": {
+          "ell:2;neighborTriangles:2": {
+            "cost": 0,
+            "target": "rook/2/1"
+          },
+          "ell:2;neighborTriangles:0": {
+            "cost": 0,
+            "target": "shrikhande/2/1"
+          }
+        }
+      }
+    }
+  ],
+  "checks": "passed"
+}
