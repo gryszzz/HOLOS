@@ -65,10 +65,11 @@ function unified(api,capture){
   const aggregate=mode=>{let a=rows.map(r=>r[mode]);return{worlds:a.length,cost:a[0].cost,pulseTests:a.reduce((s,v)=>s+v.pulseTests,0),pulseViolations:a.reduce((s,v)=>s+v.pulseViolations,0),pulseMAE:a.reduce((s,v)=>s+v.pulseMAE,0)/a.length,memorylessMAE:a.reduce((s,v)=>s+v.memorylessMAE,0)/a.length,frequencyMAE:a.reduce((s,v)=>s+v.frequencyMAE,0)/a.length,nearestFrequencyMAE:a.reduce((s,v)=>s+v.nearestFrequencyMAE,0)/a.length,frequencyPassed:a.reduce((s,v)=>s+v.frequencyPassed,0),frequencyTests:a.reduce((s,v)=>s+v.frequencyTests,0)}};
   return{aggregate:{active:aggregate("active"),fixed:aggregate("fixed")},rows,negative:{directed:directed.summary,distorted:distorted.summary,drifted:drifted.summary,driftStatus:drifted.status},replayMatched:true,ledgerMutationTest:true,invalidRequestsRejected:4,example,capture:cap};
  }
- return {investigate,run};
+ function plan(){let w=api.fixture(9),b=api.simulator(w,8),r=investigate(api.session(b,2000),{policy:"fixed"});return{schema:"holos.plan.v1",units:"V,s,Hz",policy:"fixed",ports:b.ports,scalarCost:r.summary.cost,requests:r.instrument.ledger.map(x=>x.request),warning:"Abstract fixed acquisition plan; not a wiring diagram or authorization to energize equipment."}}
+ return {investigate,run,plan};
 }
 const instrument=require('../instrument/holos_instrument.js');
 const capture=require('../instrument/capture.js');
 const lab=unified(instrument,capture);
 module.exports=lab;
-if(require.main===module){const fs=require('node:fs');if(process.argv[2]==='--replay'){const b=capture.captureBackend(JSON.parse(fs.readFileSync(process.argv[3],'utf8')));const result=lab.investigate(instrument.session(b,2000),{policy:process.argv[4]||'active'});if(b.remainingRecords())throw Error('unused capture records');console.log(JSON.stringify(result,null,2));}else console.log(JSON.stringify(lab.run(),null,2));}
+if(require.main===module){const fs=require('node:fs');if(process.argv[2]==='--plan')console.log(JSON.stringify(lab.plan(),null,2));else if(process.argv[2]==='--simulate')console.log(JSON.stringify(lab.investigate(instrument.session(instrument.simulator(instrument.fixture(61001),71001),2000),{policy:process.argv[3]||'active'}),null,2));else if(process.argv[2]==='--replay'){const b=capture.captureBackend(JSON.parse(fs.readFileSync(process.argv[3],'utf8')));const result=lab.investigate(instrument.session(b,2000),{policy:process.argv[4]||'active'});if(b.remainingRecords())throw Error('unused capture records');console.log(JSON.stringify(result,null,2));}else console.log(JSON.stringify(lab.run(),null,2));}
