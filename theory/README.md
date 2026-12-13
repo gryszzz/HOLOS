@@ -49,3 +49,17 @@ Both engines fit 40 in-library cases under the stated tolerance; V2 retains 11 a
 
 ## Next research gates
 Continuous-time weak-form equation fitting, stronger standard state-space and nonlinear system-identification baselines, parameter uncertainty and rank conditioning, protected third-party challenge generators, more ports and waveform types, time-varying dynamics, independent numerical verification, and real calibrated acquisition. Holographic replication and geometric inference remain distinct research tasks. No paid compute or scheduled jobs.
+
+## Independent validation and reproducibility
+
+The THEORY 002 result (51/64 retained) measures performance on a family-informed synthetic challenge, not generalization to previously unknown mechanisms. A reviewer reported substantial degradation under altered sensor saturation and sine frequency. Exact perturbation code was not supplied; those results are recorded as reviewer observations, not reproduced measurements.
+
+[Independent challenge protocol](INDEPENDENT_CHALLENGE.md) · [Frozen baseline](frozen-v2.json) · [Testing and reproduction](../TESTING.md)
+
+The frozen engine has not been retuned. The independent benchmark is pending external custody and a preregistered data bank. Internal smoke tests are not an independent score. Nine archived research scripts have a bounded reproduction runner, and a manually dispatched CI workflow is available; automatic CI remains disabled to avoid recurring compute usage.
+
+```sh
+node tests/verify-frozen.js
+node tests/reproduce.js
+node theory/challenge.js --smoke
+```
