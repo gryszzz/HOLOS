@@ -34,3 +34,7 @@ See [observability report](research/025-observability-calculator.md). JS computa
 ### Observability follow-up
 
 Actual Node v22.16.0 `node --test tests/observability.test.js` passed all four tests with no failures. Three copied JS sources matched repository blob hashes; the replay input was a verified projection of the archived fields actually used. Full checkout was unavailable due to DNS; no CI run claimed. The updated tests include exact contraction-ratio checks and rejection of nonpositive shifts. [Evidence](research/results/observability-node-001.json).
+
+### Membership follow-up
+
+Actual Node v22.16.0 `node --test tests/observability.test.js` passed 5/5, including the 97,240-world membership enumeration and explicit coupling and tail-subtraction assertions. The four local JS files matched the repository blob hashes exactly; the original schedule replay uses the previously checked archive projection. This is a targeted local run, not CI or a full checkout. [Evidence](research/results/observability-node-002.json).
