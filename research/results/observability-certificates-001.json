@@ -1,0 +1,30 @@
+{
+  "schema": "holos.joint-certificate-verification.v1",
+  "source": "research/results/identifiability-002.json",
+  "cases": 8,
+  "endpoints": 16,
+  "dualWitnessEndpoints": 14,
+  "nonnegativeTrivialEndpoints": 2,
+  "allOriginalEndpointsVerified": true,
+  "widenedEndpoints": 0,
+  "tamperedEndpointRejected": true,
+  "sha256": "c642bee31889987d87c470e0b00d5d2a7341f413d06b316f261b1d783c223efb",
+  "artifact": "joint_certificates.json (separate downloadable file; reproducible with committed generator)",
+  "reductionPercent": {
+    "values": [
+      11.102294921874979,
+      12.303924560546797,
+      18.894386291503906,
+      25.722599029541026,
+      41.30859375,
+      60.546875,
+      74.5748519897461,
+      14.79701995849606
+    ],
+    "min": 11.102294921874979,
+    "median": 22.308492660522468,
+    "max": 74.5748519897461,
+    "mean": 32.40631818771361
+  },
+  "scope": "Conditional bound validity under recorded binary64 input values, positive normalized spectral measure on [0,12], and stated global measurement errors. Not optimality or physical validation."
+}
