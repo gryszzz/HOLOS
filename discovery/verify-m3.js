@@ -16,3 +16,5 @@ const misspec=require("./m0-misspecification.js").misspecification();
 assert.equal(JSON.stringify(misspec,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m0-misspecification-result.json"),"utf8"));console.log("byte-identical: m0-misspecification-result.json");
 
 for(const [name,result] of [["root-survey-result.json",require("./root-survey.js").surveyAudit()],["certainty-curve-result.json",require("./certainty-curve.js").certaintyAudit(require("./m0-misspecification-result.json"))],["symmetry-worked-result.json",require("./symmetry-worked.js").run()]]){assert.equal(JSON.stringify(result,null,2)+"\n",fs.readFileSync(path.join(__dirname,name),"utf8"),name);console.log("byte-identical: "+name)}
+
+const finite=require("./finite-equivalence.js").run();assert.equal(JSON.stringify(finite,null,2)+"\n",fs.readFileSync(path.join(__dirname,"finite-equivalence-result.json"),"utf8"));console.log("byte-identical: finite-equivalence-result.json");
