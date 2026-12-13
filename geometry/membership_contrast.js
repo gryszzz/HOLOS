@@ -1,7 +1,8 @@
 // Exact integer enclosures for finite-time spectral contrast.
-function contrast(requestedTimes){
+function contrast(requestedTimes, walkOrder=384){
  const assert=(v,m)=>{if(!v)throw Error(m)};
- const n=9,K=384,D=10n**30n,outScale=10n**15n;
+ assert(Number.isSafeInteger(walkOrder)&&walkOrder>=0,"invalid walk order");
+ const n=9,K=walkOrder,D=10n**30n,outScale=10n**15n;
  const ceil=(a,b)=>(a+b-1n)/b;
  const walks=[0,1].map(type=>{
   let v=Array(n).fill(0n);v[0]=1n;let w=[];
