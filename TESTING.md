@@ -14,3 +14,7 @@ The archived THEORY 002 and UNIFIED 001 results were reproduced exactly in the J
 The workflow is manually dispatched from Actions > Reproduce research results. No push, pull request or scheduled triggers, to avoid automatic usage; one bounded job with read-only repository permissions. Review account usage before running. Local commands are preferred. For automatic PR CI, opt in separately.
 
 The frozen THEORY v2 source remains unchanged, including its dense formatting. New verification and challenge code uses explicit named functions. Refactoring historical numerical code should occur on a separate version after these gates pass, with no numerical or scientific change bundled into formatting changes.
+
+## External review follow-up
+
+The reviewer reports that all four local Node 22 commands passed before the baseline-aware challenge revision, with 41,995 numeric fields compared and a maximum difference of about 7e-8 (within the 1e-6 tolerance). The earlier conversational report misstated the total as 40,995. Zero difference refers specifically to the original JavaScript evaluation environment, not a cross-runtime exact equality claim. The GitHub workflow remains unrun. The revised challenge smoke test additionally checks low-signal zero-predictor reporting and frozen V1/V2 comparison; its function bodies passed in the evaluation environment. The updated Node CLI has not yet been independently rerun.
