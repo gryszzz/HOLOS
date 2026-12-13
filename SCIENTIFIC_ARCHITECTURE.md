@@ -25,3 +25,7 @@ The immediate bridge is [REALITY 017](research/021-reality-local-observer.md): l
 ## Integrated laboratory prototype
 
 [LAB.md](LAB.md) documents the common oracle and evidence ledger. [REALITY 018–019](research/022-holos-blackbox.md) exercises all six division interfaces in a single executable pilot, with 18 observations per run and 60 fresh evaluation worlds per version. Refined held-out amplitude interpolation passes 117/120 versus 84/120 baseline on the second cohort. Weak nonlinear dynamics remain unresolved, GEOMETRY is conditional and local, and HOLOGRAPHY/MATTER remain access-limit/simulated-validation interfaces rather than completed research systems.
+
+## Instrument integration milestone
+
+[INSTRUMENT 001–002](instrument/README.md) implements a bounded multi-port acquisition API, ideal RC simulation, calibration intervals, offline capture replay, and negative-control tests for reciprocity and superposition. This is a shared observation foundation for the six divisions, not completion of their scientific objectives. Geometry inference, general law generation, cost-optimal experiment selection, published holographic replication and actual hardware tests remain open.
