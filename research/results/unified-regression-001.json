@@ -1,0 +1,49 @@
+{
+  "core": {
+    "coverage": 2304,
+    "total": 2304,
+    "invalidChecks": 42,
+    "failed": 0
+  },
+  "capture": {
+    "replayMatched": true,
+    "captureRejections": 5
+  },
+  "unifiedReplay": true,
+  "portCounts": [
+    {
+      "n": 1,
+      "p": 1,
+      "calibrated": true
+    },
+    {
+      "n": 5,
+      "p": 2,
+      "cost": 162,
+      "pulseViolations": 0,
+      "reciprocityViolations": 0
+    },
+    {
+      "n": 7,
+      "p": 3,
+      "cost": 312,
+      "pulseViolations": 0,
+      "reciprocityViolations": 0
+    },
+    {
+      "n": 12,
+      "p": 4,
+      "cost": 508,
+      "pulseViolations": 0,
+      "reciprocityViolations": 0
+    },
+    {
+      "n": 16,
+      "p": 8,
+      "cost": 1752,
+      "pulseViolations": 0,
+      "reciprocityViolations": 0
+    }
+  ],
+  "invalidPortRejections": 2
+}
