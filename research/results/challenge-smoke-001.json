@@ -1,0 +1,125 @@
+{
+  "result": {
+    "origin": "internal-smoke",
+    "custodian": "HOLOS developers (not independent)",
+    "independenceVerified": false,
+    "total": 1,
+    "retained": 1,
+    "statuses": {
+      "retained-effective-model": 1
+    },
+    "engineScalarBudget": 780,
+    "bankScalarCostPerCase": 980,
+    "cases": [
+      {
+        "id": "smoke-rc",
+        "status": "retained-effective-model",
+        "heldout": {
+          "rmse": 0.00014130531034440167,
+          "max": 0.00040929026237159286
+        },
+        "development": {
+          "rmse": 0.000123722851399358,
+          "max": 0.00037498818805824924
+        },
+        "challenge": {
+          "rmse": 0.00021502849724726843,
+          "max": 0.0005110408405780698
+        },
+        "model": {
+          "lag": 3,
+          "degree": 1,
+          "readoutTransform": 0,
+          "threshold": 0.015,
+          "terms": 18,
+          "equations": [
+            [
+              {
+                "term": "x0",
+                "coefficient": 0.5984858113936938
+              },
+              {
+                "term": "u0",
+                "coefficient": 0.2857606970829659
+              },
+              {
+                "term": "x1",
+                "coefficient": 0.5946708781131673
+              },
+              {
+                "term": "u1",
+                "coefficient": 0.01644467943325596
+              },
+              {
+                "term": "x0[k-1]",
+                "coefficient": -0.05109729598847505
+              },
+              {
+                "term": "u0[k-1]",
+                "coefficient": -0.1030331514009402
+              },
+              {
+                "term": "x1[k-1]",
+                "coefficient": -0.2685379225716791
+              },
+              {
+                "term": "u1[k-1]",
+                "coefficient": -0.1551514568973395
+              },
+              {
+                "term": "x1[k-2]",
+                "coefficient": 0.016666683839612277
+              },
+              {
+                "term": "u1[k-2]",
+                "coefficient": 0.03807998634373245
+              }
+            ],
+            [
+              {
+                "term": "x0",
+                "coefficient": 0.2511119518071127
+              },
+              {
+                "term": "u0",
+                "coefficient": 0.01644237772346115
+              },
+              {
+                "term": "x1",
+                "coefficient": 0.7735546841819186
+              },
+              {
+                "term": "u1",
+                "coefficient": 0.27579436873622426
+              },
+              {
+                "term": "x0[k-1]",
+                "coefficient": -0.05328680019031623
+              },
+              {
+                "term": "u0[k-1]",
+                "coefficient": -0.06565827622366724
+              },
+              {
+                "term": "x1[k-1]",
+                "coefficient": -0.08498514760578338
+              },
+              {
+                "term": "u1[k-1]",
+                "coefficient": -0.1438448088870593
+              }
+            ]
+          ],
+          "development": {
+            "rmse": 0.000123722851399358,
+            "max": 0.00037498818805824924
+          },
+          "score": 0.0005737228513993581
+        },
+        "cost": 780
+      }
+    ]
+  },
+  "rejections": 4,
+  "planRequests": 34
+}
