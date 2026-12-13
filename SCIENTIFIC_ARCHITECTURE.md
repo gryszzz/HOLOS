@@ -33,3 +33,7 @@ The immediate bridge is [REALITY 017](research/021-reality-local-observer.md): l
 ## Common instrument integration completed for the v2 pilot
 
 [Unified laboratory](lab/README.md) connects all six division responsibilities to one observation/budget/calibration interface. Its simulator and offline capture replay share the same investigator. Geometry is restricted to observable response signatures; Physics is conditional LTI step-response prediction; Holography is boundary transfer inference rather than replicated published physics. Physical validation, independent solver checks, nonlinear model generation and true acquisition-cost optimization remain open.
+
+## THEORY 001–002 milestone
+
+[HOLOS THEORY](theory/README.md) adds sparse equation candidates, memory-order comparisons, withheld trajectory validation and competing-model challenge selection through the common instrument session. The expanded candidate grammar improves retention in the authored fresh simulator suite, with explicit out-of-family and calibration rejection. The two-port restriction, finite grammar, empirical tolerance and lack of independent challenge custody limit scientific claims. Continuous-time laws, hidden geometry reconstruction and published holographic replication remain separate open gates.
