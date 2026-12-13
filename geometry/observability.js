@@ -82,7 +82,7 @@ function observability(){
     const scale=1000000n;
     assert(low>0n,"separation not established");
     const lo=(low*scale)/denominator,hi=(high*scale+denominator-1n)/denominator;
-    return {s:sNumerator/sDenominator,sRational:[sNumerator,sDenominator],walkOrder:K,lower:Number(lo)/1e6,upper:Number(hi)/1e6,positive:lo>0n,decay:{numerator:String(decayNumerator),denominator:String(decayDenominator),approximate:Number(decayNumerator)/Number(decayDenominator),strictlyBelowOne:decayNumerator<decayDenominator,method:"Both graphs are 4-regular: maximum absolute row sum is 4, and the all-ones vector is an eigenvector with eigenvalue 4."},method:"BigInt closed-walk counts and geometric tail; exact integer comparisons"};
+    return {s:sNumerator/sDenominator,sRational:[sNumerator,sDenominator],hubCoupling:{numerator:"1",denominator:String(N)},signCheck:{finiteSumExceedsTail:delta>tailNumerator,method:"lower numerator = sNumerator * (finiteSumDifferenceNumerator - tailNumerator); common positive denominator"},walkOrder:K,lower:Number(lo)/1e6,upper:Number(hi)/1e6,positive:lo>0n,decay:{numerator:String(decayNumerator),denominator:String(decayDenominator),approximate:Number(decayNumerator)/Number(decayDenominator),strictlyBelowOne:decayNumerator<decayDenominator,method:"Both graphs are 4-regular: maximum absolute row sum is 4, and the all-ones vector is an eigenvector with eigenvalue 4."},method:"BigInt closed-walk counts and geometric tail; exact integer comparisons"};
   }
   function run(){
     const worlds=Array.from({length:256},(_,id)=>({id,bits:Array.from({length:8},(_,i)=>(id>>i)&1)}));
