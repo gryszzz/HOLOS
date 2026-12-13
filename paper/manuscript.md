@@ -97,11 +97,11 @@ $$
 
 The positive weights force the mixed value strictly between the homogeneous values unless all three coincide. Certified opposite signs of $d_{RR}-d_{TT}$ at the endpoints 0.999754985868 and 0.999754985869 prove by continuity the existence of a common crossing $t_*$ strictly inside this interval. This certified sign-changing crossing is an exact noninjectivity certificate on the target domain. A root persists under sufficiently small continuous perturbations preserving the endpoint signs, and the common coincidence follows whenever the additive two-component construction is preserved. Neither uniqueness nor transversality is claimed. Uniform rescaling of the combinatorial Laplacian gives $d_{cL}(t)=d_L(ct)$ for $c>0$, so the crossing time rescales inversely; its proximity to unity has no established invariant significance. At $t=1.5$ the certified ordering is RR > RT > TT and each target is identified by an exact measurement.
 
-![Target partitions and sampled scale contrast](figures/scale-partitions.svg)
+![Intrinsic 18-vertex graph: target partitions and sampled spectral contrast](figures/scale-partitions.svg)
 
-*Figure 2. Target partition at the certified crossing, the separating scale and their joint exact observation, with sampled spectral contrast. The crossing is not simply a small rounded gap. The joint partition is no finer than the discrete partition at the separating scale. Late-time numerical contrast below the enclosure grid is illustrative, not certified nonzero.*
+*Figure 2. Intrinsic 18-vertex disjoint-union graph (not the hub-coupled observation graph): target partition at the certified crossing, the separating scale and their joint exact observation, with sampled spectral contrast. The crossing is not simply a small rounded gap. The joint partition is no finer than the discrete partition at the separating scale. Late-time numerical contrast below the enclosure grid is illustrative, not certified nonzero.*
 
-At small times the dimension vanishes since the trace is smooth and positive at zero. At late times the normalized heat trace tends to the zero-eigenvalue multiplicity divided by graph size; its derivative decays exponentially, and the dimension again vanishes. A finite-time dimension is not a topological invariant or a claim about continuum geometry.
+At small times the intrinsic spectral dimension vanishes since its heat trace is smooth and positive at zero. At late times the vertex-count-normalized intrinsic heat trace tends to the zero-eigenvalue multiplicity divided by graph size; its derivative decays exponentially, and the dimension again vanishes. A finite-time dimension is not a topological invariant or a claim about continuum geometry.
 
 ### Bounded-error dominance on the declared candidate set
 
