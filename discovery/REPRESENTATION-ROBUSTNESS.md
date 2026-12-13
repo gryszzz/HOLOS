@@ -29,6 +29,13 @@ For a single fixed interval width W, the conditional singleton probability is ma
 
 ## 4. Numerical check
 
+| Quantity | Peak location |
+|---|---:|
+| Conditional fixed-width interval | h/W = 1.0 |
+| Population average, predicted and observed tested grid | h/mean(W) = 1.356719696 |
+
+The population maximum is the maximum among tested spacings, not a certified continuous optimum.
+
 A separate authored seed (79341721), 24,000 truths, ten spacings and independent random phase per trial test the conditional formula, averaging predictions over the actual compatible widths. The maximum among tested spacings occurs at 1/8 (70.476% predicted, 70.246% observed). Mean compatible width is 0.092133991; both tested population-curve peaks occur at h/mean(W)=1.356719696, not 1.0. The latter value applies only to the conditional fixed-width curve. The reported population maximum is over the tested discrete spacings, not a continuous optimum. The seven finer levels each reuse 24,000 trials (168,000 trial-level evaluations, not independent trials); observed singleton rates fall at every finer level. The continuous population peak is not localized by this spacing sweep. This is a conditional Monte Carlo check of an exact identity, not an independently preregistered discovery or external replication. The original anchored grid is a different design; the additional archive includes an anchored comparison.
 
 | Spacing | Predicted singleton | Observed singleton | Observed empty | Truth within 0.02 of a compatible grid point |

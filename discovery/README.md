@@ -95,3 +95,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Channel audit and active selection](M31-CHANNEL-LIMITS.md) separates certified aliases from other nonrejections, repeats matched calibration on 4,800 fresh trials, and tests restricted, separating and overlapping menus. The first permits an exact channel-insufficiency certificate; the second rejects the outside law in one selected read; the third does not justify an impossibility claim. Process separation, not custody; the extension itself uses in-process authored replay.
+
+
+[Shuffled regime decisions](M31-REGIME-DECISIONS.md): 600 fresh authored cases test exact channel-equivalence certificates, guaranteed and probabilistic selection, and threshold-based abstention against a separate integration implementation. Compare random positive/eligible, fixed-first and old guaranteed-only policies at a common cost cap. Wrong unique-law claims and realized zero-elimination reads are explicitly retained. No independent custody or multi-step optimality.
