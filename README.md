@@ -45,6 +45,12 @@ The [instrument layer](instrument/README.md) supplies controlled voltage stimuli
 
 ![Six integrated scientific research responsibilities](docs/visuals/research-divisions.svg)
 
+## Citation and research identity
+
+Project maintainer: Anthony Gryszkin — [ORCID 0009-0000-5010-0219](https://orcid.org/0009-0000-5010-0219).
+
+For software citations, use [CITATION.cff](CITATION.cff) or GitHub's **Cite this repository** option, specifying the exact commit or release used. [Zenodo release metadata](.zenodo.json) is prepared for future archival. No archival DOI or publication status is asserted here. Manuscript authorship, the final version and publication metadata remain subject to author confirmation.
+
 ## Research manuscript
 
 [**Certified Spectral Blindness and Precision–Cost Tradeoffs in Finite Geometric Observation Models**](paper/manuscript.md) — frozen-scope draft for review. [Prior-work audit](paper/literature-audit.md) · [Artifact verification and limitations](paper/REPRODUCIBILITY.md) · [Clean-checkout workflow status](https://github.com/gryszzz/HOLOS/actions/workflows/paper-reproduce.yml).

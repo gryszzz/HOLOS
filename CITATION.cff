@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite HOLOS and the specific version or commit used."
+title: "HOLOS: Computational research on geometry, observable systems and the limits of inference"
+type: software
+authors:
+  - family-names: Gryszkin
+    given-names: Anthony
+    orcid: "https://orcid.org/0009-0000-5010-0219"
+repository-code: "https://github.com/gryszzz/HOLOS"
+url: "https://github.com/gryszzz/HOLOS"
+license: MIT
+keywords:
+  - observability
+  - identifiability
+  - graph diffusion
+  - spectral dimension
+  - exact arithmetic
+  - reproducible research

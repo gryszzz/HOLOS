@@ -1,0 +1,27 @@
+{
+  "title": "HOLOS: Computational research on geometry, observable systems and the limits of inference",
+  "upload_type": "software",
+  "description": "Open-source computational research software for finite geometric observation models, spectral analysis, adaptive measurements, and reproducible exact-arithmetic certificates. The repository contains research code, mathematical documentation and archived computational evidence. Results are limited to their declared mathematical models; no peer-review or physical-validation claim is made.",
+  "creators": [
+    {
+      "name": "Gryszkin, Anthony",
+      "orcid": "0009-0000-5010-0219"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "observability",
+    "identifiability",
+    "graph diffusion",
+    "spectral dimension",
+    "exact arithmetic",
+    "reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/gryszzz/HOLOS",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
