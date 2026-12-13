@@ -38,3 +38,7 @@ Future backends should expose the same observation and budget interface; extend 
 ## Unified instrument-driven protocol (v2)
 
 [Lab implementation and reproducible commands](lab/README.md). All six divisions now contribute to an ordered common instrument evidence record. The protocol supports calibrated multi-port step and AC observations, conditional LTI response prediction, response-signature pseudometrics, necessary-condition checks, a heuristic intervention selector, and replay with identical scientific events. Older scalar-oracle studies remain historical; no live adapter, general microscopic law inference or published holographic replication is implemented.
+
+## HOLOS THEORY integration
+
+[Theory documentation](theory/README.md). A bounded symbolic recurrence grammar now learns effective equations from the calibrated two-port instrument session. Fixed trajectory holdouts, a distinguishing pulse challenge and calibration rechecks are required before retention. The expanded grammar retains 51/64 fresh synthetic cases versus 40/64 original at identical total reading budgets. Exact capture replay is supported. This is discrete-time effective-law inference, not general continuous-time law discovery or microscopic state identification.
