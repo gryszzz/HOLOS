@@ -1,0 +1,166 @@
+{
+  "schema": "holos.limits.v1",
+  "scope": "Existing exact 9/9 forward model and archived tree, absolute bounded additive error per scalar, strict half-gap guarantee; type-only capacity examples independent of geometry.",
+  "generalCrossMargin": {
+    "rational": "110716875/1079254588984",
+    "value": 0.00010258642968034801
+  },
+  "diagonalMargin": {
+    "rational": "592950375/539627294492",
+    "value": 0.0010988146467983942
+  },
+  "policyCrossMargin": {
+    "rational": "2471911425/1079254588984",
+    "value": 0.0022903876900139328
+  },
+  "policyMargin": {
+    "rational": "592950375/539627294492",
+    "value": 0.0010988146467983942
+  },
+  "ratio": 10.71111111111111,
+  "queryMargins": [
+    {
+      "pair": "0,1",
+      "margin": {
+        "rational": "2471911425/1079254588984",
+        "value": 0.0022903876900139328
+      }
+    },
+    {
+      "pair": "2,3",
+      "margin": {
+        "rational": "2471911425/1079254588984",
+        "value": 0.0022903876900139328
+      }
+    },
+    {
+      "pair": "4,5",
+      "margin": {
+        "rational": "2471911425/1079254588984",
+        "value": 0.0022903876900139328
+      }
+    },
+    {
+      "pair": "6,7",
+      "margin": {
+        "rational": "2471911425/1079254588984",
+        "value": 0.0022903876900139328
+      }
+    }
+  ],
+  "leaves": 34,
+  "depth": 6,
+  "worlds": 97240,
+  "toleranceExamples": [
+    {
+      "sizes": [
+        9,
+        9
+      ],
+      "thresholds": [
+        {
+          "diameter": 0,
+          "delta": 9,
+          "threshold": 10
+        },
+        {
+          "diameter": 1,
+          "delta": 18,
+          "threshold": 1
+        },
+        {
+          "diameter": 2,
+          "delta": null,
+          "threshold": 0
+        }
+      ]
+    },
+    {
+      "sizes": [
+        5,
+        6,
+        7
+      ],
+      "thresholds": [
+        {
+          "diameter": 0,
+          "delta": 4,
+          "threshold": 15
+        },
+        {
+          "diameter": 1,
+          "delta": 11,
+          "threshold": 8
+        },
+        {
+          "diameter": 2,
+          "delta": 18,
+          "threshold": 1
+        },
+        {
+          "diameter": 3,
+          "delta": null,
+          "threshold": 0
+        }
+      ]
+    },
+    {
+      "sizes": [
+        4,
+        6,
+        8
+      ],
+      "thresholds": [
+        {
+          "diameter": 0,
+          "delta": 2,
+          "threshold": 17
+        },
+        {
+          "diameter": 1,
+          "delta": 10,
+          "threshold": 9
+        },
+        {
+          "diameter": 2,
+          "delta": 18,
+          "threshold": 1
+        },
+        {
+          "diameter": 3,
+          "delta": null,
+          "threshold": 0
+        }
+      ]
+    },
+    {
+      "sizes": [
+        3,
+        6,
+        9
+      ],
+      "thresholds": [
+        {
+          "diameter": 0,
+          "delta": 0,
+          "threshold": null
+        },
+        {
+          "diameter": 1,
+          "delta": 9,
+          "threshold": 10
+        },
+        {
+          "diameter": 2,
+          "delta": 18,
+          "threshold": 1
+        },
+        {
+          "diameter": 3,
+          "delta": null,
+          "threshold": 0
+        }
+      ]
+    }
+  ]
+}
