@@ -1,5 +1,9 @@
 # M3.1 — Structural inference versus candidate elimination
 
+## Abstract
+
+Given an explicitly engineered synthetic refutation instrument sensitive to the specified adjacent alternatives, HOLOS refutes all 42 incorrect historical unique-law claims through 63 selectively assigned per-case null tests. It retains 21 audited and 80 unaudited correct claims. This establishes conditional audit machinery, not discovery of a useful instrument without knowing alternatives. Zero false rejection is a construction property of valid bounded noise and exact in-grammar shared predictions, not a robustness claim.
+
 ## Historical outcome denominators
 
 The 600-case objective-agreement test is implementation verification, not structural correctness. Replay all original policies over the same generator truths and potential outcomes, including non-measurement cases. The following outcome categories are exhaustive; rejection is not lumped into ambiguity.
@@ -49,3 +53,8 @@ Replay the original utility policy's 143 unique-law outputs, including 42 wrong 
 The generator and alternatives are authored and known to repository developers; no independent custody or unknown-family generalization. Loss, design distribution, instrument, threshold and alternatives determine the result. A shared-prediction test cannot reject a law that is genuinely aliased across the enlarged channel. No claim that a catch-all inadequate hypothesis automatically supplies informative likelihoods, nor that better elimination necessarily makes wrong claims in every model.
 
 Run `node discovery/m31-structural-audit.js`. [Evidence](m31-structural-result.json).
+
+
+## Extended audit
+
+[Structural robustness](M31-STRUCTURAL-ROBUSTNESS.md) reports precision and commitment, penalty sensitivity from 0–100, cost–value Pareto points, selective audit accounting, prior rejection decomposition and fresh false-rejection-eligible controls. This supplements, rather than rewrites, the historical archive.

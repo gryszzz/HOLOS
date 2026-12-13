@@ -101,3 +101,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Structural objective audit](M31-STRUCTURAL-OBJECTIVE.md): replay historical denominators, score expected truth-aware loss with a privileged oracle, then compare null-test-aware and pure elimination objectives on an explicitly augmented synthetic measurement channel. Distinguish objective effects from added access, and report loss sensitivity and follow-up singleton audits. No independently held truth or general null-test guarantee.
+
+
+[Structural robustness](M31-STRUCTURAL-ROBUSTNESS.md): extended penalty sweep, precision/commitment denominators, per-case selective audit, finite Pareto comparison and false-rejection-eligible statistical/noise-mismatch controls. The conditional audit uses an engineered alternative-sensitive instrument; discovering such instruments without prior alternative knowledge remains open.

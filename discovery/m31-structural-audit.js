@@ -1,10 +1,10 @@
 "use strict";
-function audit(createCases,chooseRegime,reference,investigate,oldChoose,generate){
+function audit(createCases,chooseRegime,reference,investigate,oldChoose,generate,penaltyGrid=[1,3,10]){
  const {rows}=createCases(),same=(a,b)=>a.length===b.length&&a.every((v,i)=>v===b[i]),dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),round=x=>Number(x.toFixed(9)),assert=(x,m)=>{if(!x)throw Error(m)};
  const init=()=>({cases:0,correctUnique:0,wrongUnique:0,correctReject:0,falseReject:0,ambiguous:0,reads:0,cost:0,zeroEliminationReads:0,eliminations:0,inGrammar:0,outside:0,nullReads:0,informativeNullReads:0,expectedTruthValue:0,oracleRegret:0,oracleOptimal:0});
  const names=["utility","randomPositive","randomEligible","fixedFirst","oldGuaranteed"];
  const original=Object.fromEntries(names.map(k=>[k,init()]));
- const penalties=[1,3,10],weights=[0,.25,.5,.75,1],augmented=Object.fromEntries([...weights.map(x=>"lambda"+x),"randomEligible","fixedFirst"].map(k=>[k,init()]));
+ const penalties=penaltyGrid,weights=[0,.25,.5,.75,1],augmented=Object.fromEntries([...weights.map(x=>"lambda"+x),"randomEligible","fixedFirst"].map(k=>[k,init()]));
  const originalOracle=Object.fromEntries(penalties.map(k=>[k,init()])),originalSensitivity=Object.fromEntries(penalties.map(k=>[k,{policyValue:0,oracleValue:0,regret:0,optimal:0}]));
  const follow={cases:0,initialCorrect:0,initialWrong:0,selected:0,wrongRefuted:0,correctRetained:0,wrongRemaining:0,falseReject:0,controlSelected:0,measureCost:0};
  const nullControls={cases:0,zeroSensitivity:0,positiveSensitivity:0,sharedPrediction:0};
