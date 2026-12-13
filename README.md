@@ -34,6 +34,12 @@ A biased cubic nonlinear network approximated the product of two analog inputs u
 
 Fresh tests with degree- and exact port-distance-matched controls show a topology-dependent nonlinear feature advantage at low noise; all tested models fail at higher noise. Idealized zero-input calibration recovers much of the performance lost to simulated leakage drift. Independent verification and physical implementation remain open.
 
+### N1 nonlinear cell
+
+[Hardware research and bench gates](hardware/n1/README.md) · [Numerical validation](hardware/n1/validate.py) · [Behavioral SPICE model](hardware/n1/two_cell.cir)
+
+The ideal active RC model has been translated into physical units and cross-checked with DOP853 and Radau across 12 input configurations. The netlist remains untested in SPICE; no component-level schematic or physical device exists.
+
 ## Enter the laboratory
 
 [Visual workbench source](docs/index.html) · [Learning curriculum](CURRICULUM.md) · [Experiment record](research/001-workbench-and-reservoir.md)
