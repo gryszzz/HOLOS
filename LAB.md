@@ -1,0 +1,28 @@
+# HOLOS LAB v1 — Unified black-box research environment
+
+## Run
+Requires Node.js (no packages).
+```sh
+node experiments/holos_blackbox.js > lab-v1.json
+node experiments/holos_blackbox_v2.js > lab-v2.json
+```
+Each command runs the simulated blind pilot and outputs JSON. [Research report](research/022-holos-blackbox.md). No service, deployment, external instrument or background job is needed.
+
+## Interfaces
+The reference implementation uses functions within a dependency-free JavaScript executable. The world generator creates a weighted graph and a hidden dynamics/readout law. The oracle exposes only measure(amplitude,time) and remaining(). The investigator receives the oracle, not the graph, seed, law label or ground truth. The evaluator sees truth after the investigation and produces paired results. This is an interface-level separation, not a security boundary or independent double-blind study.
+
+Each measurement resets the system to a localized impulse and returns amplitude, normalized time, scalar readout, known absolute error bound and unit cost. A finite action allowlist and total budget are enforced. Both reference protocols use 18 scalar readings. This budget does not equal measured acquisition time, power or hardware cost.
+
+The JSON record schema is holos.lab.v1. It includes observations with purpose tags, cross-division events, empirical predictions frozen before validation readings, conditional local dimension intervals, explicit unresolved properties and simulator evaluation. The evaluator attaches hidden labels; these are not available to the investigator during the run.
+
+| Division | Pilot responsibility | Implemented scope |
+|---|---|---|
+| PHYSICS | Amplitude scaling hypotheses, empirical predictions | Finite tests of linear scaling and odd polynomial/readout models |
+| GEOMETRY | Local diffusion dimension interval | Conditional on linear symmetric diffusion and readout; global unresolved |
+| OBSERVER | Distinguish detected differences from undetermined mechanisms | Exact bounded-error scaling contrast; no general identifiability solver |
+| DISCOVERY | Choose the next observation | Two-branch heuristic; same total budget as fixed order |
+| HOLOGRAPHY | Record limits of restricted access | Access limitation record only; published replication outstanding |
+| MATTER | Compare frozen predictions with fresh simulated observations | Simulated validation, no hardware driver or physical measurement |
+
+## Expansion contract
+Future backends should expose the same observation and budget interface; extend with port identifiers, drive waveforms, uncertainty/covariance, physical units, settling time and energy cost. Explicitly separate hypothesis scope, feasibility conditions and confidence. Preserve failed predictions, hold out new experiment types and reject unmodeled alternatives rather than force labels. Add process-isolated evaluator, independently implemented solver, artifact hashes, and instrument calibration before external blind tests. This pilot is not yet a production service or six autonomous agents.
