@@ -63,7 +63,9 @@ The proof uses observation locality and an exact resolvent-separation certificat
 
 For two equal nine-site blocks and exact type-only diagonal measurements, unknown physical membership increases the guaranteed count-identification budget from two distinct sites to ten. Relabeling blocks does not change the target uncertainty.
 
-Even complete local observation leaves homogeneous memberships ambiguous. The total torus count is nevertheless fixed. Intrinsic spectral dimension at the chosen diffusion time is almost degenerate across the three type counts, and is a secondary numerical check—not evidence of a robust dimensional contrast.
+![Three geometric target cells remain identifiable despite thousands of indistinguishable homogeneous memberships](docs/visuals/target-partitions.svg)
+
+Even complete local observation leaves homogeneous memberships ambiguous. The full observation partition strictly refines the three-cell target partition; the count and the chosen intrinsic dimension induce the same target partition. The total torus count is nevertheless fixed. Intrinsic spectral dimension at the chosen diffusion time is almost degenerate across the three type counts, and is a secondary numerical check—not evidence of a robust dimensional contrast.
 
 [Membership theorem and adversarial argument](research/026-membership.md) · [Enumerator](geometry/membership.js) · [Results](research/results/membership-001.json)
 
@@ -165,6 +167,8 @@ node tests/verify-frozen.js
 node tests/reproduce.js
 node theory/challenge.js --smoke
 ```
+
+The expanded observability suite passed all five tests on Node.js 22 in a targeted local run with Git blob-verified sources and the checked refinement-input projection. [Execution evidence](research/results/observability-node-002.json).
 
 The historical nine-archive regression runner uses an absolute numeric tolerance of $10^{-6}$. A manual reproduction workflow is available; automatic and scheduled jobs are disabled. The independent evaluation remains pending, and the status of each local execution is documented rather than inferred from the existence of a workflow.
 
