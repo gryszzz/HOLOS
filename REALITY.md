@@ -67,3 +67,7 @@ See [SCIENTIFIC_ARCHITECTURE.md](SCIENTIFIC_ARCHITECTURE.md) for the integrated 
 ## REALITY 020–021 — Unfamiliar physical laws
 
 [Research record](research/023-holos-law-challenge.md). Under a specified calibrated collocated linear relaxation model, finite-decrement, scaling and log-convexity inequalities give falsification witnesses. 021 rejects 55/60 out-of-class simulator cases, misses five directed circulation cases, and retains all 20 diffusion/leakage cases. Frozen time forecasts meet tolerance on 189/240 observations; selective heuristic passes 72/73 accepted forecasts with low coverage. No unique governing law or physical validation established.
+
+## THEORY 001–002 — Effective equation generation
+
+[Research record](theory/README.md). Separate hidden generator and instrument-only investigator; sparse polynomial, sinusoidal and transformed-readout recurrences; 780-reading budget; whole-trajectory holdouts and a distinguishing intervention. V2 retains 51/64 fresh authored cases versus V1 40/64. The time-switching family remains unresolved. Memory requirements are conditional on the tested grammar, not evidence of a unique hidden ontology. [Integration replay](research/results/theory-integration-001.json).
