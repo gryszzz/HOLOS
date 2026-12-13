@@ -239,3 +239,13 @@ These are scientific starting points, not claims of replication or endorsement.
 Independent reproduction, critical feedback, better controls and experimentally justified circuit designs are welcome. Include the exact code version, parameters, measurement units, random seeds, baselines, raw data and known limitations in any proposed research result. For an unfamiliar dataset, describe its provenance and how the test split was protected. A negative finding is useful evidence.
 
 **Design the structure. Simulate the physics. Measure the result. Keep the evidence.**
+
+## Unified HOLOS black-box laboratory
+
+[Laboratory interface and quickstart](LAB.md) · [Six scientific divisions](SCIENTIFIC_ARCHITECTURE.md) · [REALITY 018–019 evaluation](research/022-holos-blackbox.md)
+
+```sh
+node experiments/holos_blackbox_v2.js > lab-v2.json
+```
+
+The reference pilot separates a hidden simulated world, measurement-only oracle, bounded investigator and evaluator. It exchanges observation, hypothesis, prediction and validation records across all six division interfaces. Under the same 18-reading budget, a refined empirical predictor passed 117/120 held-out amplitude-interpolation checks versus 84/120 baseline on 60 fresh worlds. It does not uniquely identify governing laws, reconstruct global geometry, reproduce holographic physics or validate physical hardware.
