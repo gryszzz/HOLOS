@@ -43,3 +43,7 @@ Next gates: extend beyond strongly regular graphs and assess robust inference wi
 ## Central question: the discoverable structure of a reality
 
 What relationship links an underlying physical model, an observer's available experiments and the laws that can be inferred? Define exact equivalence by equality of observation probability laws under the allowed protocols; distinguish structural identifiability from finite-noise discrimination. [REALITY 010](research/016-reality-information-cost.md) derives the ideal Gaussian measurement-count scaling epsilon^-4 for the earlier quadratic hidden-geometry response, and compares fixed-budget channel choices. This is established statistical mathematics applied to our model, not a universal physical law. Next: calibration-aware protocol optimization, spectral dimension and independent physical replication.
+
+## Observer calibration — REALITY 011–012
+
+[Research record](research/017-reality-calibration.md). Repeated single-channel observations with an unknown persistent offset saturate at 50.54% expected binary accuracy for the specified weak hidden-geometry signal. A reference sharing the offset raises predicted accuracy to 98.54% with 1024 total scalar samples. Residual differential drift restores an accuracy ceiling; the modeled 95% target requires residual offset SD below 8.29e-7. This is a conditional Gaussian estimation result, not a physical instrument measurement or general law. Next: independent RC simulation, hardware calibration and spectral dimension.
