@@ -185,6 +185,18 @@ HOLOS has two earlier ideal circuit families: LC resonant lattices and nonlinear
 
 The proposed physical milestone is a calibrated, switchable RC network connected through a defined measurement interface. The investigator receives only allowed stimuli, readouts, uncertainty and acquisition costs. An independent evaluator knows the device topology and compares frozen predictions against actual readings. No physical measurements, measured energy savings or hardware speedups have been established.
 
+
+### Implemented instrument layer — INSTRUMENT 001–002
+
+[Instrument interface and verification](instrument/README.md) · [Core](instrument/holos_instrument.js) · [Capture/replay](instrument/capture.js)
+
+The dependency-free instrument prototype supports timed multi-port voltage stimuli, complex AC sweeps, two-point per-channel calibration, interval-valued observations and bounded acquisition budgets. Eight simulated RC fixtures passed 2,304 calibrated nonreference voltage enclosure checks and 256 frozen pulse-superposition comparisons. Deliberate asymmetric and nonlinear-readout controls expose 34 reciprocity and 14 superposition violations respectively. An offline capture format supports the same analysis of externally collected readings. No live hardware driver, physical measurement, calibrated hardware uncertainty or general law discovery has yet been demonstrated.
+
+```sh
+node instrument/holos_instrument.js > instrument-001.json
+node instrument/capture.js --plan > plan.json
+```
+
 ## Research discipline
 
 - Specify the model, access protocol, uncertainty, budget and success criteria before interpreting a result.
