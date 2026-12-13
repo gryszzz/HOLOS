@@ -55,3 +55,7 @@ What relationship links an underlying physical model, an observer's available ex
 ## Label-free spectral inference — REALITY 014
 
 [Research record](research/019-reality-spectrum.md). Bound scale-dependent spectral dimension from 18 idealized noisy normalized resolvent readings with no candidate geometry labels. All 30 test intervals enclosed their true value under the assumed bounded-error model; several remain wide. The anisotropic torus shows a resolved scale-dependent change at low noise. Next: active measurement design, robust joint bounds, nonperiodic tests and real boundary acquisition.
+
+## Active discovery and observation design — REALITY 015–016
+
+[Research record](research/020-reality-active-discovery.md). The active engine chooses resolvent queries from competing spectral witnesses. Six-example comparison gives modest improvement at low noise and regression at high noise. A second method bounds spectral dimension directly using log-convex heat traces, with substantially narrower intervals at the same scalar observation count, conditional on stronger/different measurement access. Next: physically justified local observation, randomized blind holdout and cost-aware acquisition. No physical validation or novelty claim.
