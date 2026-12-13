@@ -21,3 +21,7 @@ Evidence ladder: derivation -> numerical check -> blind/held-out evaluation -> i
 [REALITY research history](REALITY.md). GEOMETRY, OBSERVER and DISCOVERY have numerical prototypes. PHYSICS has earlier restricted model-discrimination pilots, not general law inference. HOLOGRAPHY awaits replication of the published data and nonlinear model. MATTER has ideal circuit mappings and solver checks, not bench validation. No paid compute or unattended research jobs are introduced here.
 
 The immediate bridge is [REALITY 017](research/021-reality-local-observer.md): local measurements do not automatically constrain global dimensionality. Then construct a common black-box simulator API, hidden ground-truth generator and evaluator, implement blind competing-law prediction, and compare fixed-budget observation policies. No claim that these are six completed software packages.
+
+## Integrated laboratory prototype
+
+[LAB.md](LAB.md) documents the common oracle and evidence ledger. [REALITY 018–019](research/022-holos-blackbox.md) exercises all six division interfaces in a single executable pilot, with 18 observations per run and 60 fresh evaluation worlds per version. Refined held-out amplitude interpolation passes 117/120 versus 84/120 baseline on the second cohort. Weak nonlinear dynamics remain unresolved, GEOMETRY is conditional and local, and HOLOGRAPHY/MATTER remain access-limit/simulated-validation interfaces rather than completed research systems.
