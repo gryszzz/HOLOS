@@ -1,0 +1,44 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const calc = require('../geometry/observability.js');
+const replay = require('../geometry/refinement.js');
+
+test('generic partition and refinement', () => {
+  const worlds = [
+    {id: 'a', p: 0, q: 0}, {id: 'b', p: 0, q: 1},
+    {id: 'c', p: 1, q: 0}, {id: 'd', p: 1, q: 1}
+  ];
+  const signature = (w,m) => String(w[m]);
+  const r = calc.refinement(worlds, ['p','q','p'], signature);
+  assert.deepEqual(r.map(v=>v.cellCount), [1,2,4,4]);
+  assert.deepEqual(r.map(v=>v.largestCell), [4,2,1,1]);
+  assert.throws(()=>calc.partition([worlds[0],worlds[0]],[],signature));
+  assert.throws(()=>calc.partition(worlds,['p'],w=>w.p));
+});
+
+test('known eight-block family: hub degeneracy and minimal refinement', () => {
+  const r = calc.run();
+  assert(r.certificates.every(c=>c.positive));
+  assert.equal(r.schedules.fixed[1].largestCell,256);
+  assert.equal(r.schedules.fixed[5].cellCount,16);
+  assert.equal(r.schedules.full[9].cellCount,256);
+  assert.equal(r.subsetChecks.length,256);
+  assert.equal(r.minimum.nontrivialSplit,1);
+  assert.equal(r.minimum.fullAssignment,8);
+  assert.equal(r.repeated.cellCount,2);
+});
+
+test('bounded error uses compatible sets rather than overlapping equivalence cells', () => {
+  const worlds = [0,1,2].map(id=>({id}));
+  const a = calc.compatible(worlds,[{interaction:'x',value:.5,error:.6}],w=>w.id);
+  const b = calc.compatible(worlds,[{interaction:'x',value:1.5,error:.6}],w=>w.id);
+  assert.deepEqual(a,[0,1]);
+  assert.deepEqual(b,[1,2]);
+  assert.throws(()=>calc.compatible(worlds,[{interaction:'x',value:0,error:-1}],w=>w.id));
+});
+
+test('original fixed and separation-aware schedules reproduce archived widths', () => {
+  const r = replay();
+  assert.equal(r.results.length,8);
+  assert(r.results.every(r=>r.stages.every(s=>s.coverage===256)));
+});
