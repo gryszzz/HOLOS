@@ -8,3 +8,6 @@ for(const [name,result] of cases){assert.equal(JSON.stringify(result,null,2)+"\n
 const q=require("./quotient.js");
 const extra=[["quotient-result.json",q.quotientAudit(require("./m3-pilot.js"),q.quotient)],["primitive-cost-result.json",require("./primitive-cost.js").primitiveAudit(require("./m3-pilot.js"))],["m0-calibration-result.json",require("./m0-calibration.js").calibration()]];
 for(const [name,result] of extra){assert.equal(JSON.stringify(result,null,2)+"\n",fs.readFileSync(path.join(__dirname,name),"utf8"),name);console.log("byte-identical: "+name)}
+
+const local=require("./label-invariant-primitive.js").labelInvariantAudit(require("./m3-pilot.js"));
+assert.equal(JSON.stringify(local,null,2)+"\n",fs.readFileSync(path.join(__dirname,"label-invariant-primitive-result.json"),"utf8"));console.log("byte-identical: label-invariant-primitive-result.json");

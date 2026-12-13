@@ -1,0 +1,203 @@
+{
+  "schema": "holos.label-invariant-primitive.v1",
+  "scope": "Exact same root-local distance oracle and arbitrary unknown candidate relabeling as original bundle; root and handle order chosen without hidden geometry access. Minimax optimal only for the post-survey 15-pair neighborhood menu. No global all-pairs optimum claim.",
+  "localTemplates": {
+    "rook": 10,
+    "shrikhande": 60
+  },
+  "localCandidatePairs": 15,
+  "localMinimax": 5,
+  "nonterminalSubproblems": 20791,
+  "informativeSplits": 206865,
+  "localDepthHistogram": {
+    "3": 7,
+    "4": 21,
+    "5": 42
+  },
+  "policy": {
+    "pair": [
+      0,
+      1
+    ],
+    "edge": {
+      "pair": [
+        0,
+        2
+      ],
+      "edge": {
+        "pair": [
+          1,
+          2
+        ],
+        "edge": {
+          "target": "rook"
+        },
+        "nonedge": {
+          "target": "shrikhande"
+        }
+      },
+      "nonedge": {
+        "pair": [
+          0,
+          3
+        ],
+        "edge": {
+          "pair": [
+            1,
+            3
+          ],
+          "edge": {
+            "target": "rook"
+          },
+          "nonedge": {
+            "target": "shrikhande"
+          }
+        },
+        "nonedge": {
+          "pair": [
+            0,
+            4
+          ],
+          "edge": {
+            "pair": [
+              1,
+              4
+            ],
+            "edge": {
+              "target": "rook"
+            },
+            "nonedge": {
+              "target": "shrikhande"
+            }
+          },
+          "nonedge": {
+            "pair": [
+              1,
+              5
+            ],
+            "edge": {
+              "target": "rook"
+            },
+            "nonedge": {
+              "target": "shrikhande"
+            }
+          }
+        }
+      }
+    },
+    "nonedge": {
+      "pair": [
+        0,
+        2
+      ],
+      "edge": {
+        "pair": [
+          0,
+          3
+        ],
+        "edge": {
+          "pair": [
+            2,
+            3
+          ],
+          "edge": {
+            "target": "rook"
+          },
+          "nonedge": {
+            "target": "shrikhande"
+          }
+        },
+        "nonedge": {
+          "pair": [
+            0,
+            4
+          ],
+          "edge": {
+            "pair": [
+              2,
+              4
+            ],
+            "edge": {
+              "target": "rook"
+            },
+            "nonedge": {
+              "target": "shrikhande"
+            }
+          },
+          "nonedge": {
+            "pair": [
+              2,
+              5
+            ],
+            "edge": {
+              "target": "rook"
+            },
+            "nonedge": {
+              "target": "shrikhande"
+            }
+          }
+        }
+      },
+      "nonedge": {
+        "pair": [
+          0,
+          3
+        ],
+        "edge": {
+          "pair": [
+            0,
+            4
+          ],
+          "edge": {
+            "pair": [
+              3,
+              4
+            ],
+            "edge": {
+              "target": "rook"
+            },
+            "nonedge": {
+              "target": "shrikhande"
+            }
+          },
+          "nonedge": {
+            "pair": [
+              3,
+              5
+            ],
+            "edge": {
+              "target": "rook"
+            },
+            "nonedge": {
+              "target": "shrikhande"
+            }
+          }
+        },
+        "nonedge": {
+          "pair": [
+            4,
+            5
+          ],
+          "edge": {
+            "target": "rook"
+          },
+          "nonedge": {
+            "target": "shrikhande"
+          }
+        }
+      }
+    }
+  },
+  "fullProtocol": {
+    "originalBundle": 30,
+    "rootSurvey": 15,
+    "adaptiveNeighborhood": 5,
+    "worstCase": 20,
+    "readReduction": 10,
+    "earlyRootSurvey": 14,
+    "earlyRootWorstCase": 19,
+    "earlyRootReason": "six near and nine far vertices; after 14 readings both shells occur and the last shell is forced"
+  },
+  "replaysAcrossRootsScalesAndLocalOrders": 46080,
+  "checks": "passed"
+}

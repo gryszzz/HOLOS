@@ -1,9 +1,12 @@
 name: Geometry-first discovery reproduction
 on:
   workflow_dispatch:
+  # Normal path-filtered code-change verification, not workflow self-edit dispatch.
+  # Manual workflow_dispatch remains available; no schedule or write-back.
   push:
     branches: [main]
     paths:
+      - 'discovery/**'
       - '.github/workflows/discovery-reproduce.yml'
 permissions:
   contents: read
