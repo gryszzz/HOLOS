@@ -1,0 +1,44 @@
+{
+  "schema": "holos.observability.node-test.v2",
+  "runtime": "v22.16.0",
+  "command": "node --test tests/observability.test.js",
+  "tests": 5,
+  "pass": 5,
+  "fail": 0,
+  "skipped": 0,
+  "durationMs": 4115.213007,
+  "scope": "Executed actual Node test runner on targeted local source copies verified against exact GitHub Git blob hashes; the replay archive uses the same checked projection from observability-node-001. Not a full repository checkout or CI execution.",
+  "sourceBlobs": {
+    "geometry/observability.js": "9c4c8d4e8559d24fb466b9226aaaeee62c92321b",
+    "geometry/membership.js": "92094a4dc9db70aa1eab59b119c0d638b16aca45",
+    "geometry/refinement.js": "7da6359916c11af95d3b528e5fc8a668ce0f1303",
+    "tests/observability.test.js": "ee3b49f1a36270980bf33a8cfe35d4e5111918ff"
+  },
+  "results": [
+    {
+      "name": "generic partition and refinement",
+      "pass": true,
+      "durationMs": 2.588261
+    },
+    {
+      "name": "known eight-block family: hub degeneracy and minimal refinement",
+      "pass": true,
+      "durationMs": 427.667857
+    },
+    {
+      "name": "bounded error uses compatible sets rather than overlapping equivalence cells",
+      "pass": true,
+      "durationMs": 0.47569
+    },
+    {
+      "name": "original fixed and separation-aware schedules reproduce archived widths",
+      "pass": true,
+      "durationMs": 180.618373
+    },
+    {
+      "name": "unknown membership separates descriptive labels from physical site uncertainty",
+      "pass": true,
+      "durationMs": 3374.63941
+    }
+  ]
+}
