@@ -25,3 +25,7 @@ Current result: [Reality boundary experiments](research/010-reality-boundary.md)
 4. Hidden physical laws — distinguish competing dynamical explanations and recognize equivalence.
 5. Holographic relationships — reproduce published boundary correlations before extensions.
 6. Novel physical predictions — a literature-checked prediction that survives independent numerical and physical verification.
+
+## Recoverable geometry versus hidden equivalence
+
+[REALITY 006–007](research/013-reality-observation-and-equivalence.md) compares fixed-budget timing strategies and constructs three distinct hidden graph structures with the same exact observable diffusion law. Improved timing narrows intervals modestly but cannot overcome observational equivalence. Next: determine which additional interventions can break equivalence, and quantify spectral dimension and curvature ambiguity separately.
