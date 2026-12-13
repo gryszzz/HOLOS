@@ -4,12 +4,12 @@
 
 The historical THEORY 002 result, 51/64, is a **family-informed synthetic benchmark**. Its extra sinusoidal and sensor terms were developed after seeing earlier simulator families. It must not be represented as an unknown-law generalization score.
 
-A reviewer reported that changing sensor saturation to square-root or quadratic forms reduced retention from 6/8 to 3/8 and 0/8, respectively, and faster sine dynamics reduced 5/8 to 0/8. These are reviewer-reported scratch-copy observations; exact modified equations and source were not supplied. They are not reproduced measurements in this repository.
+A reviewer reported that changing sensor saturation to square-root or quadratic forms reduced retention from 6/8 to 3/8 and 0/8, respectively, and faster sine dynamics reduced 5/8 to 0/8. The reviewer subsequently supplied exact source replacements. All three reported retention counts were reproduced in scratch copies of the benchmark function, without modifying the frozen sources. See [perturbation results](../research/results/theory-perturbations-001.json). This is a developer reproduction, not independent mechanism generation.
 
 | Evidence | Result | Scope |
 |---|---|---|
 | THEORY 002 | 51/64 retained | Known-family benchmark, fresh parameters |
-| Reviewer perturbations | See above | Reported stress tests, not reproduced here |
+| Reviewer perturbations | 3/8, 0/8, 0/8 | Reproduced on frozen engine with specified substitutions |
 | Challenge harness smoke test | 1/1 RC case | Internal interface check only |
 | Independent mechanism challenge | Pending | No independently curated dataset received |
 
@@ -55,3 +55,9 @@ The runner verifies the pinned source blobs and compares the bank bytes to the p
 
 ## Open limitations
 No independent challenge custodian or dataset is presently available. The benchmark score remains pending. Current models use two ports, fixed timing and finite grammars; predictive uncertainty and continuous-time law discovery are unfinished. This protocol is not an adversarial security sandbox, a physical hardware interlock, or proof of scientific novelty.
+
+## Baseline-aware reporting (before independent bank collection)
+
+Both frozen V1 and V2 now run on identical bank records, with 780 accessed readings per engine; the bank contains 980 readings per case. Each engine may select a different final challenge. Report original retention counts for both engines, all status counts (V2), and common fixed-holdout scores for the selected models, their fitted linear, first-order and simple baselines, and a constant zero predictor. On the fixed holdout, exclude time zero, matching the original scoring: 144 corrected voltage components per case. Report peak absolute signal and RMS signal in volts; these also equal the zero predictor's maximum error and RMSE. For calibration-valid cases, zero passes when max absolute error is <= 0.006 V. An informative case here means only that zero fails that fixed-holdout criterion, not that the mechanism is identifiable or that a good model is scientifically novel. Report all valid cases and this subset separately, including retained cases in each, and keep invalid cases in the total count. No change to the frozen engine, its tolerance, library or acceptance rule. No new independent score exists.
+
+[Baseline smoke verification](../research/results/challenge-baselines-001.json): ordinary RC case has peak 244.1 mV; zero fails. A synthetic 1%-scaled signal case has peak 2.44 mV, zero passes, and both V1 and V2 retain it. The revised summary correctly counts zero informative cases for that control. Four malformed-bank rejections still pass. This is an interface smoke check, not a meaningful generalization benchmark. The engine and comparison functions were executed in the JavaScript evaluation environment; Node CLI and CI execution of this revision remain pending.
