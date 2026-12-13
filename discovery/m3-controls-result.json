@@ -1,0 +1,360 @@
+{
+  "schema": "holos.m3.controls.v1",
+  "finiteDiffusionOnly": {
+    "menu": [
+      {
+        "id": "spectralMoment1",
+        "cost": 1
+      },
+      {
+        "id": "spectralMoment2",
+        "cost": 1
+      },
+      {
+        "id": "spectralMoment3",
+        "cost": 1
+      }
+    ],
+    "worlds": 8,
+    "jointIdentified": 0,
+    "finiteScaleIdentified": 4,
+    "controls": [
+      {
+        "spectrumQuarterUnits": [
+          [
+            0,
+            1
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            32,
+            9
+          ]
+        ],
+        "compatible": [
+          "rook/1/1",
+          "rook/2/4",
+          "shrikhande/1/1",
+          "shrikhande/2/4"
+        ],
+        "joint": {
+          "cost": null,
+          "reason": "unobservable_in_remaining_menu",
+          "witness": [
+            "rook/1/1",
+            "rook/2/4",
+            "shrikhande/1/1",
+            "shrikhande/2/4"
+          ]
+        },
+        "scale": {
+          "cost": null,
+          "reason": "unobservable_in_remaining_menu",
+          "witness": [
+            "rook/1/1",
+            "rook/2/4",
+            "shrikhande/1/1",
+            "shrikhande/2/4"
+          ]
+        },
+        "scaleInterpretation": "ambiguous even on finite parameter support"
+      },
+      {
+        "spectrumQuarterUnits": [
+          [
+            0,
+            1
+          ],
+          [
+            64,
+            6
+          ],
+          [
+            128,
+            9
+          ]
+        ],
+        "compatible": [
+          "rook/1/4",
+          "shrikhande/1/4"
+        ],
+        "joint": {
+          "cost": null,
+          "reason": "unobservable_in_remaining_menu",
+          "witness": [
+            "rook/1/4",
+            "shrikhande/1/4"
+          ]
+        },
+        "scale": {
+          "cost": 0,
+          "target": 1
+        },
+        "scaleInterpretation": "fixed by finite parameter support; not absolute-scale information in diffusion"
+      },
+      {
+        "spectrumQuarterUnits": [
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "compatible": [
+          "rook/2/1",
+          "shrikhande/2/1"
+        ],
+        "joint": {
+          "cost": null,
+          "reason": "unobservable_in_remaining_menu",
+          "witness": [
+            "rook/2/1",
+            "shrikhande/2/1"
+          ]
+        },
+        "scale": {
+          "cost": 0,
+          "target": 2
+        },
+        "scaleInterpretation": "fixed by finite parameter support; not absolute-scale information in diffusion"
+      }
+    ]
+  },
+  "continuousScale": {
+    "proof": "For any positive real lambda, (ell,D) -> (lambda*ell,lambda^2*D) leaves Q=(D/ell^2)L unchanged for each fixed labelled graph, so all observations depending only on Q are invariant. Global spectral data also agrees between these two graph types. Labelled heat kernels need not agree across graph types.",
+    "rates": 5,
+    "positiveRationalLengthsPerRate": 7,
+    "graphParameterWitnesses": 70,
+    "generatorEntryComparisons": 17920,
+    "identifiedAbsoluteScale": 0,
+    "witnessSets": [
+      {
+        "rate": "1/4",
+        "status": "continuum_unidentified",
+        "compatibleSet": {
+          "graphTypes": [
+            "rook",
+            "shrikhande"
+          ],
+          "ellDomain": "all positive real lengths",
+          "diffusivityRelation": "D = (1/4) * ell^2"
+        },
+        "witnesses": [
+          {
+            "ell": "1/13",
+            "D": "1/676"
+          },
+          {
+            "ell": "2/7",
+            "D": "4/196"
+          },
+          {
+            "ell": "1/1",
+            "D": "1/4"
+          },
+          {
+            "ell": "13/10",
+            "D": "169/400"
+          },
+          {
+            "ell": "2/1",
+            "D": "4/4"
+          },
+          {
+            "ell": "101/37",
+            "D": "10201/5476"
+          },
+          {
+            "ell": "53/2",
+            "D": "2809/16"
+          }
+        ],
+        "recommendation": "Obtain an absolute distance with known hop count (e.g. a known adjacent pair), or independently calibrate D. Additional topology-sensitive data is needed for graph type."
+      },
+      {
+        "rate": "1/1",
+        "status": "continuum_unidentified",
+        "compatibleSet": {
+          "graphTypes": [
+            "rook",
+            "shrikhande"
+          ],
+          "ellDomain": "all positive real lengths",
+          "diffusivityRelation": "D = (1/1) * ell^2"
+        },
+        "witnesses": [
+          {
+            "ell": "1/13",
+            "D": "1/169"
+          },
+          {
+            "ell": "2/7",
+            "D": "4/49"
+          },
+          {
+            "ell": "1/1",
+            "D": "1/1"
+          },
+          {
+            "ell": "13/10",
+            "D": "169/100"
+          },
+          {
+            "ell": "2/1",
+            "D": "4/1"
+          },
+          {
+            "ell": "101/37",
+            "D": "10201/1369"
+          },
+          {
+            "ell": "53/2",
+            "D": "2809/4"
+          }
+        ],
+        "recommendation": "Obtain an absolute distance with known hop count (e.g. a known adjacent pair), or independently calibrate D. Additional topology-sensitive data is needed for graph type."
+      },
+      {
+        "rate": "4/1",
+        "status": "continuum_unidentified",
+        "compatibleSet": {
+          "graphTypes": [
+            "rook",
+            "shrikhande"
+          ],
+          "ellDomain": "all positive real lengths",
+          "diffusivityRelation": "D = (4/1) * ell^2"
+        },
+        "witnesses": [
+          {
+            "ell": "1/13",
+            "D": "4/169"
+          },
+          {
+            "ell": "2/7",
+            "D": "16/49"
+          },
+          {
+            "ell": "1/1",
+            "D": "4/1"
+          },
+          {
+            "ell": "13/10",
+            "D": "676/100"
+          },
+          {
+            "ell": "2/1",
+            "D": "16/1"
+          },
+          {
+            "ell": "101/37",
+            "D": "40804/1369"
+          },
+          {
+            "ell": "53/2",
+            "D": "11236/4"
+          }
+        ],
+        "recommendation": "Obtain an absolute distance with known hop count (e.g. a known adjacent pair), or independently calibrate D. Additional topology-sensitive data is needed for graph type."
+      },
+      {
+        "rate": "7/11",
+        "status": "continuum_unidentified",
+        "compatibleSet": {
+          "graphTypes": [
+            "rook",
+            "shrikhande"
+          ],
+          "ellDomain": "all positive real lengths",
+          "diffusivityRelation": "D = (7/11) * ell^2"
+        },
+        "witnesses": [
+          {
+            "ell": "1/13",
+            "D": "7/1859"
+          },
+          {
+            "ell": "2/7",
+            "D": "28/539"
+          },
+          {
+            "ell": "1/1",
+            "D": "7/11"
+          },
+          {
+            "ell": "13/10",
+            "D": "1183/1100"
+          },
+          {
+            "ell": "2/1",
+            "D": "28/11"
+          },
+          {
+            "ell": "101/37",
+            "D": "71407/15059"
+          },
+          {
+            "ell": "53/2",
+            "D": "19663/44"
+          }
+        ],
+        "recommendation": "Obtain an absolute distance with known hop count (e.g. a known adjacent pair), or independently calibrate D. Additional topology-sensitive data is needed for graph type."
+      },
+      {
+        "rate": "19/3",
+        "status": "continuum_unidentified",
+        "compatibleSet": {
+          "graphTypes": [
+            "rook",
+            "shrikhande"
+          ],
+          "ellDomain": "all positive real lengths",
+          "diffusivityRelation": "D = (19/3) * ell^2"
+        },
+        "witnesses": [
+          {
+            "ell": "1/13",
+            "D": "19/507"
+          },
+          {
+            "ell": "2/7",
+            "D": "76/147"
+          },
+          {
+            "ell": "1/1",
+            "D": "19/3"
+          },
+          {
+            "ell": "13/10",
+            "D": "3211/300"
+          },
+          {
+            "ell": "2/1",
+            "D": "76/3"
+          },
+          {
+            "ell": "101/37",
+            "D": "193819/4107"
+          },
+          {
+            "ell": "53/2",
+            "D": "53371/12"
+          }
+        ],
+        "recommendation": "Obtain an absolute distance with known hop count (e.g. a known adjacent pair), or independently calibrate D. Additional topology-sensitive data is needed for graph type."
+      }
+    ],
+    "scope": "Analytic continuous set; exact rational regression witnesses are not a numerical continuous-parameter estimator. No scale-sensitive physical readout or calibrated diffusivity is admitted."
+  },
+  "checks": "passed"
+}

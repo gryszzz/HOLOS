@@ -1,0 +1,326 @@
+{
+  "schema": "holos.m3.independent-scorer.v1",
+  "scope": "separately implemented scorer; not external replication; verifies archived evidence against reconstructed mathematical model",
+  "graphs": {
+    "rook": {
+      "spectrum": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "triangles": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "rootCost": 15,
+      "localCost": 30
+    },
+    "shrikhande": {
+      "spectrum": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "triangles": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rootCost": 15,
+      "localCost": 30
+    }
+  },
+  "classes": [
+    {
+      "spectrumQuarterUnits": [
+        [
+          0,
+          1
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          32,
+          9
+        ]
+      ],
+      "worlds": 4,
+      "fixedSubsets": [
+        {
+          "queries": [],
+          "cost": 0,
+          "identifies": false
+        },
+        {
+          "queries": [
+            "rootDistances"
+          ],
+          "cost": 15,
+          "identifies": false
+        },
+        {
+          "queries": [
+            "calibrateD"
+          ],
+          "cost": 1,
+          "identifies": false
+        },
+        {
+          "queries": [
+            "rootDistances",
+            "calibrateD"
+          ],
+          "cost": 16,
+          "identifies": false
+        },
+        {
+          "queries": [
+            "localMetric"
+          ],
+          "cost": 30,
+          "identifies": true
+        },
+        {
+          "queries": [
+            "rootDistances",
+            "localMetric"
+          ],
+          "cost": 45,
+          "identifies": true
+        },
+        {
+          "queries": [
+            "calibrateD",
+            "localMetric"
+          ],
+          "cost": 31,
+          "identifies": true
+        },
+        {
+          "queries": [
+            "rootDistances",
+            "calibrateD",
+            "localMetric"
+          ],
+          "cost": 46,
+          "identifies": true
+        }
+      ],
+      "minimumFixedCost": 30,
+      "adaptiveLowerBound": 30,
+      "adaptiveAchievableCost": 30
+    },
+    {
+      "spectrumQuarterUnits": [
+        [
+          0,
+          1
+        ],
+        [
+          64,
+          6
+        ],
+        [
+          128,
+          9
+        ]
+      ],
+      "worlds": 2,
+      "fixedSubsets": [
+        {
+          "queries": [],
+          "cost": 0,
+          "identifies": false
+        },
+        {
+          "queries": [
+            "rootDistances"
+          ],
+          "cost": 15,
+          "identifies": false
+        },
+        {
+          "queries": [
+            "calibrateD"
+          ],
+          "cost": 1,
+          "identifies": false
+        },
+        {
+          "queries": [
+            "rootDistances",
+            "calibrateD"
+          ],
+          "cost": 16,
+          "identifies": false
+        },
+        {
+          "queries": [
+            "localMetric"
+          ],
+          "cost": 30,
+          "identifies": true
+        },
+        {
+          "queries": [
+            "rootDistances",
+            "localMetric"
+          ],
+          "cost": 45,
+          "identifies": true
+        },
+        {
+          "queries": [
+            "calibrateD",
+            "localMetric"
+          ],
+          "cost": 31,
+          "identifies": true
+        },
+        {
+          "queries": [
+            "rootDistances",
+            "calibrateD",
+            "localMetric"
+          ],
+          "cost": 46,
+          "identifies": true
+        }
+      ],
+      "minimumFixedCost": 30,
+      "adaptiveLowerBound": 30,
+      "adaptiveAchievableCost": 30
+    },
+    {
+      "spectrumQuarterUnits": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "worlds": 2,
+      "fixedSubsets": [
+        {
+          "queries": [],
+          "cost": 0,
+          "identifies": false
+        },
+        {
+          "queries": [
+            "rootDistances"
+          ],
+          "cost": 15,
+          "identifies": false
+        },
+        {
+          "queries": [
+            "calibrateD"
+          ],
+          "cost": 1,
+          "identifies": false
+        },
+        {
+          "queries": [
+            "rootDistances",
+            "calibrateD"
+          ],
+          "cost": 16,
+          "identifies": false
+        },
+        {
+          "queries": [
+            "localMetric"
+          ],
+          "cost": 30,
+          "identifies": true
+        },
+        {
+          "queries": [
+            "rootDistances",
+            "localMetric"
+          ],
+          "cost": 45,
+          "identifies": true
+        },
+        {
+          "queries": [
+            "calibrateD",
+            "localMetric"
+          ],
+          "cost": 31,
+          "identifies": true
+        },
+        {
+          "queries": [
+            "rootDistances",
+            "calibrateD",
+            "localMetric"
+          ],
+          "cost": 46,
+          "identifies": true
+        }
+      ],
+      "minimumFixedCost": 30,
+      "adaptiveLowerBound": 30,
+      "adaptiveAchievableCost": 30
+    }
+  ],
+  "subsetChecks": 24,
+  "worldTwinChecks": 8,
+  "checks": "passed"
+}
