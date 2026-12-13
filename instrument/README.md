@@ -79,3 +79,7 @@ Example full synthetic capture and plan: [instrument-002.json](../research/resul
 5. Integrate with geometry and theory inference, explicitly carrying identifiability assumptions and realistic acquisition cost.
 
 No new physical law or experimental hardware validation is claimed.
+
+## Unified laboratory and reference verification
+
+[HOLOS LAB v2](../lab/README.md) uses this instrument interface. Reference requests also accept zero volts for end-of-run verification; initial calibration still uses endpoints. Verification checks -0.5, 0, +0.5 across DC/I/Q, invalidating a run if the stationary affine model fails those tests. This is not a guarantee against all drift or a physical interlock. Session requests and returned observations are copied to protect archived evidence from caller mutation. AC sweep helper requires strictly positive normalization voltage.
