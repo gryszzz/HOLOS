@@ -29,3 +29,7 @@ The immediate bridge is [REALITY 017](research/021-reality-local-observer.md): l
 ## Instrument integration milestone
 
 [INSTRUMENT 001–002](instrument/README.md) implements a bounded multi-port acquisition API, ideal RC simulation, calibration intervals, offline capture replay, and negative-control tests for reciprocity and superposition. This is a shared observation foundation for the six divisions, not completion of their scientific objectives. Geometry inference, general law generation, cost-optimal experiment selection, published holographic replication and actual hardware tests remain open.
+
+## Common instrument integration completed for the v2 pilot
+
+[Unified laboratory](lab/README.md) connects all six division responsibilities to one observation/budget/calibration interface. Its simulator and offline capture replay share the same investigator. Geometry is restricted to observable response signatures; Physics is conditional LTI step-response prediction; Holography is boundary transfer inference rather than replicated published physics. Physical validation, independent solver checks, nonlinear model generation and true acquisition-cost optimization remain open.
