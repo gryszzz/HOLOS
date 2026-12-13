@@ -1,1 +1,44 @@
-# hyperbolic-simulation-engine
+# Hyperbolic Simulation Engine
+
+An independent, reproducible research project exploring how negatively curved network geometry changes physical and computational dynamics.
+
+## Experiment 001 — Geometry and RC diffusion
+
+Requires Python 3; no third-party dependencies.
+
+```sh
+python experiment.py
+python experiment.py --radius 4 --steps 20
+```
+
+The code constructs finite triangular tilings {3,6} (Euclidean) and {3,7} (hyperbolic), with graph-distance rings around a central vertex. It simulates a unit initial voltage at the center, equal unit resistors on edges and unit capacitances at vertices, with no external leakage.
+
+The discrete evolution is V(t+dt) = V(t) - dt L V(t), where L is the unweighted graph Laplacian. The explicit step dt=0.1 is shared between the networks. The self-checks verify shell sizes, interior degrees, adjacency symmetry, graph distances, nonnegative voltages, and conservation of total charge.
+
+| Radius | Euclidean nodes | Hyperbolic nodes |
+| --- | ---: | ---: |
+| 0 | 1 | 1 |
+| 1 | 7 | 8 |
+| 2 | 19 | 29 |
+| 3 | 37 | 85 |
+| 4 | 61 | 232 |
+
+At radius 3 and t=1 (10 steps), the outer ring contains 37.1104% of total charge in the Euclidean graph and 56.7447% in the hyperbolic graph. These are model results, not measurements or evidence of a computational advantage.
+
+## Scope and limitations
+
+The comparison fixes graph radius and per-edge coupling, not node count, edge count, degree, physical wiring cost or total capacitance. The model is diffusive, not a reproduction of the published resonant circuit or wave-propagation measurements. It does not test whether physical spacetime is holographic. The lattice currently has combinatorial connectivity, not metric coordinates.
+
+## Research roadmap
+
+1. Establish structural and numerical tests, including time-step convergence.
+2. Implement Poincare disk coordinates and reproduce published lattice spectral results, including their boundary conditions.
+3. Benchmark matched-node, matched-edge-budget and alternative topology controls; publish negative as well as positive results.
+4. Investigate signal processing, acoustic synthesis and boundary inverse problems with application-specific metrics.
+5. Design and calibrate a low-voltage physical circuit only after the digital model is validated.
+
+No scheduled CI jobs or paid infrastructure are required for the first experiment.
+
+## Starting reference
+
+Lenggenhager et al., *Simulating hyperbolic space on a circuit board*, Nature Communications 13, 4373 (2022). https://doi.org/10.1038/s41467-022-32042-4
