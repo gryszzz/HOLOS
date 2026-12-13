@@ -59,3 +59,7 @@ What relationship links an underlying physical model, an observer's available ex
 ## Active discovery and observation design — REALITY 015–016
 
 [Research record](research/020-reality-active-discovery.md). The active engine chooses resolvent queries from competing spectral witnesses. Six-example comparison gives modest improvement at low noise and regression at high noise. A second method bounds spectral dimension directly using log-convex heat traces, with substantially narrower intervals at the same scalar observation count, conditional on stronger/different measurement access. Next: physically justified local observation, randomized blind holdout and cost-aware acquisition. No physical validation or novelty claim.
+
+## Six-capability research architecture
+
+See [SCIENTIFIC_ARCHITECTURE.md](SCIENTIFIC_ARCHITECTURE.md) for the integrated GEOMETRY, PHYSICS, OBSERVER, DISCOVERY, HOLOGRAPHY and MATTER roadmap. [REALITY 017](research/021-reality-local-observer.md) shows that local dimension bounds can exclude the true global dimension in heterogeneous graphs. Uniformly sampled ports improve point estimates but conservative sparse-sampling intervals are wide. Next: shared blind benchmark interface, law discrimination, independent solver and published-model replication.
