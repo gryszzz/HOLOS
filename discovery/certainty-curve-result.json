@@ -122,6 +122,14 @@
     }
   ],
   "peakStep": 0.125,
+  "peakDiagnostics": {
+    "meanWidth": 0.092133991,
+    "predictedPeakHOverMeanWidth": 1.356719696,
+    "observedPeakHOverMeanWidth": 1.356719696,
+    "finerLevels": 7,
+    "trialsPerFinerLevel": 24000,
+    "finerTrialLevelEvaluations": 168000
+  },
   "priorRun": {
     "trials": 12000,
     "thresholdChanges": 8058,

@@ -4,7 +4,7 @@
 
 ## Abstract
 
-Restricting a continuous compatible set to a discrete hypothesis support can yield either no compatible candidates or exactly one candidate despite a nonempty continuum of admissible parameters. In an authored metric-scale experiment, all 12,000 continuous truth values are compatible with the stated bounded-error observations, yet a spacing-1/4 grid gives 7,576 empty fits and 4,424 singleton fits. Refinement to 1/8 increases singleton frequency before finer grids reduce it. A random-phase lattice-count model predicts this behavior; a separate 24,000-trial seed tests the analytical prediction. These are model-specific demonstrations of representation failure, not a claim of priority over established inverse-problem or discretization literature.
+Restricting a continuous compatible set to a discrete hypothesis support can yield either no compatible candidates or exactly one candidate despite a nonempty continuum of admissible parameters. In an authored metric-scale experiment, all 12,000 continuous truth values are compatible with the stated bounded-error observations, yet a spacing-1/4 grid gives 7,576 empty fits and 4,424 singleton fits. Refinement to 1/8 increases singleton frequency before finer grids reduce it. Applying the classical uniformly shifted lattice count to inverse inference predicts this behavior for this interval model (not a general unimodality theorem); a separate 24,000-trial seed tests the analytical prediction. These are model-specific demonstrations of representation failure, not a claim of priority over established inverse-problem or discretization literature.
 
 ## 1. Definition and scope
 
@@ -18,7 +18,7 @@ Truth ell is uniform on [1,3]. For hop counts k=1,2,3, observations y_k=k*ell+e_
 
 In the original fixed-seed 12,000 trials, bounded-error truth retention is 100%, and the nominal 90% Bayesian credible interval covers 90.3083%. At grid spacing 1/4, empty fits are 63.13% and singleton fits 36.87%. At spacing 1/8, the singleton rate increases to 71.625%, with empty fits falling to 26.642%. Across seven nested spacings, **8,058/12,000 (67.15%)** trials change the reported threshold category (above ell=2, not above, unresolved, or empty) at least once. This includes changes out of the empty category, not necessarily reversals of a binary claim. Observations and the continuous reference model are held fixed.
 
-## 3. Analytical prediction
+## 3. Analytical prediction — application of a standard lattice-count identity
 
 Let I be a compatible interval of width W>0 and let a lattice have spacing h>0 and independent uniform phase modulo h. Write W/h=m+u, with integer m=floor(W/h) and 0<=u<1. Except for measure-zero endpoints, the number of lattice points in I is m with probability 1-u and m+1 with probability u. Hence
 
@@ -29,7 +29,7 @@ For fixed W, singleton probability is maximal at h=W, tending to zero as h tends
 
 ## 4. Numerical check
 
-A separate authored seed (79341721), 24,000 truths, ten spacings and independent random phase per trial test the conditional formula, averaging predictions over the actual compatible widths. The maximum among tested spacings occurs at 1/8 (70.476% predicted, 70.246% observed). This is a conditional Monte Carlo check of an exact identity, not an independently preregistered discovery or external replication. The original anchored grid is a different design; the additional archive includes an anchored comparison.
+A separate authored seed (79341721), 24,000 truths, ten spacings and independent random phase per trial test the conditional formula, averaging predictions over the actual compatible widths. The maximum among tested spacings occurs at 1/8 (70.476% predicted, 70.246% observed). Mean compatible width is 0.092133991; both tested peaks occur at h/mean(W)=1.356719696. The seven finer levels each reuse 24,000 trials (168,000 trial-level evaluations, not independent trials); observed singleton rates fall at every finer level. The continuous population peak is not localized by this spacing sweep. This is a conditional Monte Carlo check of an exact identity, not an independently preregistered discovery or external replication. The original anchored grid is a different design; the additional archive includes an anchored comparison.
 
 | Spacing | Predicted singleton | Observed singleton | Observed empty | Truth within 0.02 of a compatible grid point |
 |---|---:|---:|---:|---:|
@@ -57,6 +57,10 @@ Exact membership of an absolutely continuous truth in any fixed countable grid h
 | Assumed error bound halved | 12.19% | 10.79% |
 
 Same-support likelihood misspecification yields conservative overcoverage in this test, at a cost in interval efficiency. Restricting Bayesian prior support can exclude truth while the data-only set is unchanged. Wrong noise support can exclude truth in both tracks. These are diagnostics, not a per-case oracle for whether uncertainty is calibrated. If a prior is declared a hard physical constraint, the set-membership interpretation must change.
+
+## Related work (initial positioning, not a completed priority audit)
+
+Kaipio and Somersalo, [Statistical inverse problems: Discretization, model reduction and inverse crimes](https://doi.org/10.1016/j.cam.2005.09.027) (2007), address reconstruction errors from discretization and approximation-error modeling. Lassas, Saksman and Siltanen, [Discretization-invariant Bayesian inversion and Besov space priors](https://doi.org/10.3934/ipi.2009.3.87) (2009), develop priors and reconstructions consistent with continuum limits. Stuart, [Inverse problems: A Bayesian perspective](https://doi.org/10.1017/S0962492910000061) (2010), reviews function-space Bayesian regularization. These are antecedents for representation-aware inference, not evidence that HOLOS originated lattice counting or discretization artifacts. The specific empirical diagnostic here is the temporary rise in singleton fits under discrete support restriction; whether this behavior has already been reported requires further targeted literature review.
 
 ## 6. Operational consequences
 

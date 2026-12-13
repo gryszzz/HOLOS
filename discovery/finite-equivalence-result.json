@@ -1036,6 +1036,220 @@
         }
       ]
     },
+    "strictSuperset": {
+      "stage": "spectrum",
+      "worlds": 8,
+      "orderedDistinctPairs": 56,
+      "tp": 16,
+      "fp": 8,
+      "fn": 0,
+      "tn": 32,
+      "precision": 0.666666667,
+      "recall": 1,
+      "truthRetained": 8,
+      "exactSets": 0,
+      "falseIdentification": 0,
+      "falseAmbiguity": 8,
+      "empty": 0,
+      "missedAlternatives": 0,
+      "cases": [
+        {
+          "id": "rook/1/1",
+          "truthCardinality": 4,
+          "predictedCardinality": 5,
+          "truthRetained": true,
+          "exactSet": false,
+          "falseIdentification": false,
+          "falseAmbiguity": true,
+          "empty": false,
+          "missedAlternatives": 0
+        },
+        {
+          "id": "rook/1/4",
+          "truthCardinality": 2,
+          "predictedCardinality": 3,
+          "truthRetained": true,
+          "exactSet": false,
+          "falseIdentification": false,
+          "falseAmbiguity": true,
+          "empty": false,
+          "missedAlternatives": 0
+        },
+        {
+          "id": "rook/2/1",
+          "truthCardinality": 2,
+          "predictedCardinality": 3,
+          "truthRetained": true,
+          "exactSet": false,
+          "falseIdentification": false,
+          "falseAmbiguity": true,
+          "empty": false,
+          "missedAlternatives": 0
+        },
+        {
+          "id": "rook/2/4",
+          "truthCardinality": 4,
+          "predictedCardinality": 5,
+          "truthRetained": true,
+          "exactSet": false,
+          "falseIdentification": false,
+          "falseAmbiguity": true,
+          "empty": false,
+          "missedAlternatives": 0
+        },
+        {
+          "id": "shrikhande/1/1",
+          "truthCardinality": 4,
+          "predictedCardinality": 5,
+          "truthRetained": true,
+          "exactSet": false,
+          "falseIdentification": false,
+          "falseAmbiguity": true,
+          "empty": false,
+          "missedAlternatives": 0
+        },
+        {
+          "id": "shrikhande/1/4",
+          "truthCardinality": 2,
+          "predictedCardinality": 3,
+          "truthRetained": true,
+          "exactSet": false,
+          "falseIdentification": false,
+          "falseAmbiguity": true,
+          "empty": false,
+          "missedAlternatives": 0
+        },
+        {
+          "id": "shrikhande/2/1",
+          "truthCardinality": 2,
+          "predictedCardinality": 3,
+          "truthRetained": true,
+          "exactSet": false,
+          "falseIdentification": false,
+          "falseAmbiguity": true,
+          "empty": false,
+          "missedAlternatives": 0
+        },
+        {
+          "id": "shrikhande/2/4",
+          "truthCardinality": 4,
+          "predictedCardinality": 5,
+          "truthRetained": true,
+          "exactSet": false,
+          "falseIdentification": false,
+          "falseAmbiguity": true,
+          "empty": false,
+          "missedAlternatives": 0
+        }
+      ]
+    },
+    "strictNonSingletonSubset": {
+      "stage": "spectrum",
+      "worlds": 8,
+      "orderedDistinctPairs": 56,
+      "tp": 12,
+      "fp": 0,
+      "fn": 4,
+      "tn": 40,
+      "precision": 1,
+      "recall": 0.75,
+      "truthRetained": 8,
+      "exactSets": 4,
+      "falseIdentification": 0,
+      "falseAmbiguity": 0,
+      "empty": 0,
+      "missedAlternatives": 4,
+      "cases": [
+        {
+          "id": "rook/1/1",
+          "truthCardinality": 4,
+          "predictedCardinality": 3,
+          "truthRetained": true,
+          "exactSet": false,
+          "falseIdentification": false,
+          "falseAmbiguity": false,
+          "empty": false,
+          "missedAlternatives": 1
+        },
+        {
+          "id": "rook/1/4",
+          "truthCardinality": 2,
+          "predictedCardinality": 2,
+          "truthRetained": true,
+          "exactSet": true,
+          "falseIdentification": false,
+          "falseAmbiguity": false,
+          "empty": false,
+          "missedAlternatives": 0
+        },
+        {
+          "id": "rook/2/1",
+          "truthCardinality": 2,
+          "predictedCardinality": 2,
+          "truthRetained": true,
+          "exactSet": true,
+          "falseIdentification": false,
+          "falseAmbiguity": false,
+          "empty": false,
+          "missedAlternatives": 0
+        },
+        {
+          "id": "rook/2/4",
+          "truthCardinality": 4,
+          "predictedCardinality": 3,
+          "truthRetained": true,
+          "exactSet": false,
+          "falseIdentification": false,
+          "falseAmbiguity": false,
+          "empty": false,
+          "missedAlternatives": 1
+        },
+        {
+          "id": "shrikhande/1/1",
+          "truthCardinality": 4,
+          "predictedCardinality": 3,
+          "truthRetained": true,
+          "exactSet": false,
+          "falseIdentification": false,
+          "falseAmbiguity": false,
+          "empty": false,
+          "missedAlternatives": 1
+        },
+        {
+          "id": "shrikhande/1/4",
+          "truthCardinality": 2,
+          "predictedCardinality": 2,
+          "truthRetained": true,
+          "exactSet": true,
+          "falseIdentification": false,
+          "falseAmbiguity": false,
+          "empty": false,
+          "missedAlternatives": 0
+        },
+        {
+          "id": "shrikhande/2/1",
+          "truthCardinality": 2,
+          "predictedCardinality": 2,
+          "truthRetained": true,
+          "exactSet": true,
+          "falseIdentification": false,
+          "falseAmbiguity": false,
+          "empty": false,
+          "missedAlternatives": 0
+        },
+        {
+          "id": "shrikhande/2/4",
+          "truthCardinality": 4,
+          "predictedCardinality": 3,
+          "truthRetained": true,
+          "exactSet": false,
+          "falseIdentification": false,
+          "falseAmbiguity": false,
+          "empty": false,
+          "missedAlternatives": 1
+        }
+      ]
+    },
     "malformedRejected": true
   },
   "scaleAblation": {

@@ -57,6 +57,10 @@ function finiteAudit(pilot,referenceLedger,scoreFinite){
  const spec=outputs[0].claims,local=outputs[2].claims;
  const forced=scoreFinite(ledger,"spectrum",spec.map(c=>({id:c.id,compatible:[c.id],identified:true})));
  const inflated=scoreFinite(ledger,"spectrum+local",local.map(c=>({id:c.id,compatible:ledger.worlds.map(w=>w.id),identified:false})));
+ const strictSuper=scoreFinite(ledger,"spectrum",spec.map(c=>({...c,compatible:[...c.compatible,ledger.worlds.find(w=>!c.compatible.includes(w.id)).id]})));
+ const strictSub=scoreFinite(ledger,"spectrum",spec.map(c=>({...c,compatible:c.compatible.length===4?c.compatible.filter(x=>x!==c.compatible.find(v=>v!==c.id)):c.compatible})));
+ assert(strictSuper.fp===8&&strictSuper.fn===0&&strictSuper.falseAmbiguity===8&&strictSuper.truthRetained===8,"partial superset control");
+ assert(strictSub.fn===4&&strictSub.fp===0&&strictSub.falseIdentification===0&&strictSub.truthRetained===8&&strictSub.exactSets===4,"partial subset control");
  const reject=scoreFinite(ledger,"spectrum",spec.map(c=>({id:c.id,compatible:[],identified:false})));
  assert(forced.falseIdentification===8&&forced.recall===0&&forced.precision===null&&forced.fn===16,"missed ambiguity control");
  assert(inflated.falseAmbiguity===8&&inflated.precision===0&&inflated.fp===56&&inflated.recall===null,"spurious ambiguity control");
@@ -67,7 +71,7 @@ function finiteAudit(pilot,referenceLedger,scoreFinite){
  // Scale identifiability must be compared across distinct model supports.
  const finiteScaleSingletons=ledger.worlds.filter(w=>{const group=ledger.stages[0].classes.find(c=>c.includes(w.id));return new Set(group.map(id=>ledger.worlds.find(v=>v.id===id).ell)).size===1;}).length;
  assert(finiteScaleSingletons===4,"scale ablation");
- return {schema:"holos.finite-equivalence-scorer.v1",scope:"Authored finite-model reference ledger, no independent custody. Scores observational equivalence, not global physical symmetry. Ordered distinct world pairs; no diagonal self-pair inflation. Undefined precision/recall is null.",ledger,outputs,controls:{forcedSingleton:forced,inflatedSet:inflated,emptySet:reject,malformedRejected},scaleAblation:{finiteScaleSingletons,continuousScaleSingletons:0,reason:"Under the positive continuous scale model every rate fiber contains (lambda*ell,lambda^2*D) for all lambda>0. Finite support is not invariant under this action."},checks:"passed"};
+ return {schema:"holos.finite-equivalence-scorer.v1",scope:"Authored finite-model reference ledger, no independent custody. Scores observational equivalence, not global physical symmetry. Ordered distinct world pairs; no diagonal self-pair inflation. Undefined precision/recall is null.",ledger,outputs,controls:{forcedSingleton:forced,inflatedSet:inflated,emptySet:reject,strictSuperset:strictSuper,strictNonSingletonSubset:strictSub,malformedRejected},scaleAblation:{finiteScaleSingletons,continuousScaleSingletons:0,reason:"Under the positive continuous scale model every rate fiber contains (lambda*ell,lambda^2*D) for all lambda>0. Finite support is not invariant under this action."},checks:"passed"};
 }
 function run(){return finiteAudit(require("./m3-pilot.js"),referenceLedger,scoreFinite);}
 if(require.main===module)console.log(JSON.stringify(run(),null,2));
