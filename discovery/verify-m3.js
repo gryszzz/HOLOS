@@ -11,3 +11,6 @@ for(const [name,result] of extra){assert.equal(JSON.stringify(result,null,2)+"\n
 
 const local=require("./label-invariant-primitive.js").labelInvariantAudit(require("./m3-pilot.js"));
 assert.equal(JSON.stringify(local,null,2)+"\n",fs.readFileSync(path.join(__dirname,"label-invariant-primitive-result.json"),"utf8"));console.log("byte-identical: label-invariant-primitive-result.json");
+
+const misspec=require("./m0-misspecification.js").misspecification();
+assert.equal(JSON.stringify(misspec,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m0-misspecification-result.json"),"utf8"));console.log("byte-identical: m0-misspecification-result.json");
