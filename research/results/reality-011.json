@@ -1,0 +1,462 @@
+{
+  "sigma": 0.00001,
+  "tau": 0.0001,
+  "records": [
+    {
+      "e": 0.03,
+      "channel": {
+        "s": 0.1,
+        "i": 4,
+        "j": 4,
+        "delta": -3.943238930697967e-8
+      },
+      "ceiling": 0.5000786572649751,
+      "rows": [
+        {
+          "N": 1,
+          "single": 0.5000782669065454,
+          "paired": 0.5000782669065454,
+          "signalCount": 1,
+          "referenceCount": 0,
+          "ideal": 0.5007865673193624
+        },
+        {
+          "N": 2,
+          "single": 0.5000784613574776,
+          "paired": 0.500557569274703,
+          "signalCount": 1,
+          "referenceCount": 1,
+          "ideal": 0.5011123731666123
+        },
+        {
+          "N": 16,
+          "single": 0.5000786326962601,
+          "paired": 0.501573622048535,
+          "signalCount": 8,
+          "referenceCount": 8,
+          "ideal": 0.5031462358012883
+        },
+        {
+          "N": 100,
+          "single": 0.5000786533324328,
+          "paired": 0.503932967761508,
+          "signalCount": 50,
+          "referenceCount": 50,
+          "ideal": 0.5078651545170507
+        },
+        {
+          "N": 512,
+          "single": 0.5000786564968541,
+          "paired": 0.5088983305134155,
+          "signalCount": 256,
+          "referenceCount": 256,
+          "ideal": 0.5177920382500887
+        },
+        {
+          "N": 1024,
+          "single": 0.5000786568809115,
+          "paired": 0.5125830277080949,
+          "signalCount": 512,
+          "referenceCount": 512,
+          "ideal": 0.5251533780305073
+        },
+        {
+          "N": 4096,
+          "single": 0.5000786571689584,
+          "paired": 0.5251534086944178,
+          "signalCount": 2048,
+          "referenceCount": 2048,
+          "ideal": 0.5502067616956023
+        },
+        {
+          "N": 16384,
+          "single": 0.5000786572409706,
+          "paired": 0.5502067769362877,
+          "signalCount": 8192,
+          "referenceCount": 8192,
+          "ideal": 0.5996213578597844
+        }
+      ]
+    },
+    {
+      "e": 0.1,
+      "channel": {
+        "s": 0.1,
+        "i": 4,
+        "j": 4,
+        "delta": -3.954898936366294e-7
+      },
+      "ceiling": 0.5007888931637212,
+      "rows": [
+        {
+          "N": 1,
+          "single": 0.5007849780452371,
+          "paired": 0.5007849780452371,
+          "signalCount": 1,
+          "referenceCount": 0,
+          "ideal": 0.5078884084187874
+        },
+        {
+          "N": 2,
+          "single": 0.5007869283001452,
+          "paired": 0.5055919888941294,
+          "signalCount": 1,
+          "referenceCount": 1,
+          "ideal": 0.5111551614259547
+        },
+        {
+          "N": 16,
+          "single": 0.5007886467506284,
+          "paired": 0.5157786371929196,
+          "signalCount": 8,
+          "referenceCount": 8,
+          "ideal": 0.5315227230219575
+        },
+        {
+          "N": 100,
+          "single": 0.5007888537221046,
+          "paired": 0.5393822595465062,
+          "signalCount": 50,
+          "referenceCount": 50,
+          "ideal": 0.5783776692471632
+        },
+        {
+          "N": 512,
+          "single": 0.5007888854598159,
+          "paired": 0.5885143371547392,
+          "signalCount": 256,
+          "referenceCount": 256,
+          "ideal": 0.6727233487986318
+        },
+        {
+          "N": 1024,
+          "single": 0.5007888893117405,
+          "paired": 0.6241479950245314,
+          "signalCount": 512,
+          "referenceCount": 512,
+          "ideal": 0.7365626545232509
+        },
+        {
+          "N": 4096,
+          "single": 0.5007888922007206,
+          "paired": 0.7365629067698498,
+          "signalCount": 2048,
+          "referenceCount": 2048,
+          "ideal": 0.8971659790620797
+        },
+        {
+          "N": 16384,
+          "single": 0.5007888929229707,
+          "paired": 0.8971660482370005,
+          "signalCount": 8192,
+          "referenceCount": 8192,
+          "ideal": 0.9943152803305083
+        }
+      ]
+    },
+    {
+      "e": 0.3,
+      "channel": {
+        "s": 0.1,
+        "i": 4,
+        "j": 4,
+        "delta": -0.000002726329381008823
+      },
+      "ceiling": 0.505438102137719,
+      "rows": [
+        {
+          "N": 1,
+          "single": 0.5054111155572805,
+          "paired": 0.5054111155572805,
+          "signalCount": 1,
+          "referenceCount": 0,
+          "ideal": 0.5542144790942629
+        },
+        {
+          "N": 2,
+          "single": 0.5054245585024036,
+          "paired": 0.5384898574491233,
+          "signalCount": 1,
+          "referenceCount": 1,
+          "ideal": 0.5764345848115945
+        },
+        {
+          "N": 16,
+          "single": 0.505436403633843,
+          "paired": 0.6074649688446256,
+          "signalCount": 8,
+          "referenceCount": 8,
+          "ideal": 0.7072146950135555
+        },
+        {
+          "N": 100,
+          "single": 0.5054378302701141,
+          "paired": 0.7522593078727883,
+          "signalCount": 50,
+          "referenceCount": 50,
+          "ideal": 0.9135846353586309
+        },
+        {
+          "N": 512,
+          "single": 0.5054380490353729,
+          "paired": 0.9384947547758306,
+          "signalCount": 256,
+          "referenceCount": 256,
+          "ideal": 0.9989804228662684
+        },
+        {
+          "N": 1024,
+          "single": 0.5054380755863512,
+          "paired": 0.9854110857771446,
+          "signalCount": 512,
+          "referenceCount": 512,
+          "ideal": 0.9999935547972132
+        },
+        {
+          "N": 4096,
+          "single": 0.5054380954998408,
+          "paired": 0.9999935549540847,
+          "signalCount": 2048,
+          "referenceCount": 2048,
+          "ideal": 1
+        },
+        {
+          "N": 16384,
+          "single": 0.5054381004782469,
+          "paired": 1,
+          "signalCount": 8192,
+          "referenceCount": 8192,
+          "ideal": 1
+        }
+      ]
+    },
+    {
+      "e": 1,
+      "channel": {
+        "s": 0.1,
+        "i": 4,
+        "j": 4,
+        "delta": -0.000014672797268897107
+      },
+      "ceiling": 0.5292418325119475,
+      "rows": [
+        {
+          "N": 1,
+          "single": 0.5290969695179181,
+          "paired": 0.5290969695179181,
+          "signalCount": 1,
+          "referenceCount": 0,
+          "ideal": 0.7684159447779908
+        },
+        {
+          "N": 2,
+          "single": 0.5291691312302648,
+          "paired": 0.6984858538331802,
+          "signalCount": 1,
+          "referenceCount": 1,
+          "ideal": 0.8502539925613359
+        },
+        {
+          "N": 16,
+          "single": 0.5292327151141928,
+          "paired": 0.9289122471146007,
+          "signalCount": 8,
+          "referenceCount": 8,
+          "ideal": 0.9983298241261999
+        },
+        {
+          "N": 100,
+          "single": 0.5292403731550193,
+          "paired": 0.9998779227169622,
+          "signalCount": 50,
+          "referenceCount": 50,
+          "ideal": 0.9999999999998894
+        },
+        {
+          "N": 512,
+          "single": 0.5292415474641265,
+          "paired": 1,
+          "signalCount": 256,
+          "referenceCount": 256,
+          "ideal": 1
+        },
+        {
+          "N": 1024,
+          "single": 0.5292416899869952,
+          "paired": 1,
+          "signalCount": 512,
+          "referenceCount": 512,
+          "ideal": 1
+        },
+        {
+          "N": 4096,
+          "single": 0.5292417968805139,
+          "paired": 1,
+          "signalCount": 2048,
+          "referenceCount": 2048,
+          "ideal": 1
+        },
+        {
+          "N": 16384,
+          "single": 0.5292418236040768,
+          "paired": 1,
+          "signalCount": 8192,
+          "referenceCount": 8192,
+          "ideal": 1
+        }
+      ]
+    },
+    {
+      "e": 3,
+      "channel": {
+        "s": 0.1,
+        "i": 4,
+        "j": 4,
+        "delta": -0.00003781742789993083
+      },
+      "ceiling": 0.5749877262659322,
+      "rows": [
+        {
+          "N": 1,
+          "single": 0.5746199587159335,
+          "paired": 0.5746199587159335,
+          "signalCount": 1,
+          "referenceCount": 0,
+          "ideal": 0.9706793093177284
+        },
+        {
+          "N": 2,
+          "single": 0.574803164491944,
+          "paired": 0.9099373721383082,
+          "signalCount": 1,
+          "referenceCount": 1,
+          "ideal": 0.9962534041254969
+        },
+        {
+          "N": 16,
+          "single": 0.5749645813162978,
+          "paired": 0.999922476155481,
+          "signalCount": 8,
+          "referenceCount": 8,
+          "ideal": 0.9999999999999802
+        },
+        {
+          "N": 100,
+          "single": 0.5749840216334289,
+          "paired": 1,
+          "signalCount": 50,
+          "referenceCount": 50,
+          "ideal": 1
+        },
+        {
+          "N": 512,
+          "single": 0.5749870026617502,
+          "paired": 1,
+          "signalCount": 256,
+          "referenceCount": 256,
+          "ideal": 1
+        },
+        {
+          "N": 1024,
+          "single": 0.5749873644612229,
+          "paired": 1,
+          "signalCount": 512,
+          "referenceCount": 512,
+          "ideal": 1
+        },
+        {
+          "N": 4096,
+          "single": 0.5749876358142643,
+          "paired": 1,
+          "signalCount": 2048,
+          "referenceCount": 2048,
+          "ideal": 1
+        },
+        {
+          "N": 16384,
+          "single": 0.5749877036529847,
+          "paired": 1,
+          "signalCount": 8192,
+          "referenceCount": 8192,
+          "ideal": 1
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "N": 100,
+      "mode": "repeat",
+      "signalCount": 100,
+      "referenceCount": 0,
+      "expected": 0.5054378302701141,
+      "observed": 0.50616,
+      "trials": 50000
+    },
+    {
+      "N": 100,
+      "mode": "reference",
+      "signalCount": 50,
+      "referenceCount": 50,
+      "expected": 0.7522593078727883,
+      "observed": 0.7512,
+      "trials": 50000
+    },
+    {
+      "N": 512,
+      "mode": "repeat",
+      "signalCount": 512,
+      "referenceCount": 0,
+      "expected": 0.5054380490353729,
+      "observed": 0.50618,
+      "trials": 50000
+    },
+    {
+      "N": 512,
+      "mode": "reference",
+      "signalCount": 256,
+      "referenceCount": 256,
+      "expected": 0.9384947547758306,
+      "observed": 0.93724,
+      "trials": 50000
+    },
+    {
+      "N": 1024,
+      "mode": "repeat",
+      "signalCount": 1024,
+      "referenceCount": 0,
+      "expected": 0.5054380755863512,
+      "observed": 0.50382,
+      "trials": 50000
+    },
+    {
+      "N": 1024,
+      "mode": "reference",
+      "signalCount": 512,
+      "referenceCount": 512,
+      "expected": 0.9854110857771446,
+      "observed": 0.9852,
+      "trials": 50000
+    },
+    {
+      "N": 4096,
+      "mode": "repeat",
+      "signalCount": 4096,
+      "referenceCount": 0,
+      "expected": 0.5054380954998408,
+      "observed": 0.50586,
+      "trials": 50000
+    },
+    {
+      "N": 4096,
+      "mode": "reference",
+      "signalCount": 2048,
+      "referenceCount": 2048,
+      "expected": 0.9999935549540847,
+      "observed": 1,
+      "trials": 50000
+    }
+  ],
+  "residual": 6.907187343109132e-16,
+  "model": "common additive Gaussian offset shared across signal and reference within a run; independent read noise"
+}
