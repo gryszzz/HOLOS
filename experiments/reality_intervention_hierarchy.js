@@ -28,9 +28,9 @@ function run(){
  // For exact paired templates, classify pair adjacency under unknown damping gain +/-2%, independent noise.
  // Calibration is measured single-node response under same gain; invert scalar rank-one formula.
  const rng=s=>()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return(s+.5)/4294967296};
- let noiseTests=[];for(let sd of [1e-7,1e-6,1e-5,1e-4]){let r=rng(5401),correct=0,uncal=0,total=0;function normal(){return Math.sqrt(-2*Math.log(r()))*Math.cos(2*Math.PI*r())}
- for(let k=0;k<2;k++)for(let T of subsets(2)){let truth=As[k][T[0]][T[1]],e=1+.04*(r()-.5),G=Gs[k][2],v=G[0][2],a=G[2][2],single=G[0][0]-response(k,[0],e,2)+sd*normal(),est=Math.max(.5,Math.min(1.5,single/(v*v-single*a))),y=response(k,T,e,2)+sd*normal();let edgeT=[0,1],nonT=[0,2];let pred=z=>+(Math.abs(y-response(k,edgeT,z,2))<Math.abs(y-response(k,nonT,z,2)));correct+=+(pred(est)===truth);uncal+=+(pred(1)===truth);total++}
- noiseTests.push({sd,total,correct,uncalibratedCorrect:uncal})}
+ let noiseTests=[];for(let reps of [1,4,16])for(let sd of [1e-7,1e-6,1e-5,1e-4]){let r=rng(5401),correct=0,uncal=0,total=0;function normal(){return Math.sqrt(-2*Math.log(r()))*Math.cos(2*Math.PI*r())}
+ for(let k=0;k<2;k++)for(let T of subsets(2)){let truth=As[k][T[0]][T[1]],e=1+.04*(r()-.5),G=Gs[k][2],v=G[0][2],a=G[2][2],single=G[0][0]-response(k,[0],e,2)+sd*normal()/Math.sqrt(reps),est=Math.max(.5,Math.min(1.5,single/(v*v-single*a))),y=response(k,T,e,2)+sd*normal();let edgeT=[0,1],nonT=[0,6];if(!As[k][edgeT[0]][edgeT[1]]||As[k][nonT[0]][nonT[1]])throw Error('template labels');let pred=z=>+(Math.abs(y-response(k,edgeT,z,2))<Math.abs(y-response(k,nonT,z,2)));correct+=+(pred(est)===truth);uncal+=+(pred(1)===truth);total++}
+ noiseTests.push({reps,sd,total,correct,uncalibratedCorrect:uncal})}
  if(base>1e-12||diag>1e-12||cross>1e-12||directError>1e-12||distributions.slice(0,3).some(d=>d.maxSortedDiff>1e-12)||distributions[3].maxSortedDiff<1e-7)throw Error("validation");
  return {names,nodes:18,hidden:16,observed:2,svals,eps,base,diag,cross,directError,distributions,pairTypes,comparisons,noiseTests};
 }
