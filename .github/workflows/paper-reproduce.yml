@@ -1,0 +1,49 @@
+name: Paper artifact reproduction
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/paper-reproduce.yml'
+      - 'paper/**'
+      - 'geometry/**'
+      - 'tests/reproduce-paper.js'
+      - 'tests/audit-paper.js'
+      - 'research/results/limits*.json'
+permissions:
+  contents: read
+concurrency:
+  group: holos-paper-reproduce
+  cancel-in-progress: true
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/reproduce-paper.js
+      - run: node --test tests/observability.test.js
+      - run: node tests/verify-frozen.js
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --prefix /tmp/holos-audit --no-save --package-lock=false markdown-it@14.1.0 playwright@1.55.0
+      - run: /tmp/holos-audit/node_modules/.bin/playwright install --with-deps chromium
+      - run: AUDIT_DEPS=/tmp/holos-audit AUDIT_OUT=/tmp/holos-audit-output node tests/audit-paper.js
+      - if: always()
+        run: |
+          if test -f /tmp/holos-audit-output/audit.json; then
+            cat /tmp/holos-audit-output/audit.json
+          fi
