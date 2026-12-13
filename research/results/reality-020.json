@@ -1,0 +1,4875 @@
+{
+  "schema": "holos.lab.law-challenge.v1",
+  "budget": 22,
+  "err": 0.00002,
+  "solver": 1.3721796698895616e-8,
+  "summary": [
+    {
+      "type": "diffusion",
+      "worlds": 10,
+      "passiveRejected": 0,
+      "scalingRejected": 0,
+      "predictions": 50,
+      "passed": 50,
+      "baselinePassed": 10,
+      "timePredictions": 30,
+      "timePassed": 30,
+      "timeBaselinePassed": 0,
+      "timeMAE": 0.0012125040744822041,
+      "timeBaselineMAE": 0.027959310058149826
+    },
+    {
+      "type": "leakage",
+      "worlds": 10,
+      "passiveRejected": 0,
+      "scalingRejected": 0,
+      "predictions": 50,
+      "passed": 50,
+      "baselinePassed": 10,
+      "timePredictions": 30,
+      "timePassed": 30,
+      "timeBaselinePassed": 0,
+      "timeMAE": 0.0005554671634610393,
+      "timeBaselineMAE": 0.02745349692783057
+    },
+    {
+      "type": "wave",
+      "worlds": 10,
+      "passiveRejected": 10,
+      "scalingRejected": 0,
+      "predictions": 50,
+      "passed": 10,
+      "baselinePassed": 12,
+      "timePredictions": 30,
+      "timePassed": 0,
+      "timeBaselinePassed": 2,
+      "timeMAE": 0.07061364504244624,
+      "timeBaselineMAE": 0.2970236538526557
+    },
+    {
+      "type": "circulation",
+      "worlds": 10,
+      "passiveRejected": 10,
+      "scalingRejected": 0,
+      "predictions": 50,
+      "passed": 20,
+      "baselinePassed": 20,
+      "timePredictions": 30,
+      "timePassed": 10,
+      "timeBaselinePassed": 10,
+      "timeMAE": 0.09312148922378384,
+      "timeBaselineMAE": 0.030611715005335473
+    },
+    {
+      "type": "cubic",
+      "worlds": 10,
+      "passiveRejected": 10,
+      "scalingRejected": 10,
+      "predictions": 30,
+      "passed": 30,
+      "baselinePassed": 2,
+      "timePredictions": 30,
+      "timePassed": 30,
+      "timeBaselinePassed": 2,
+      "timeMAE": 0.0018413487350291903,
+      "timeBaselineMAE": 0.02339883422256746
+    },
+    {
+      "type": "sensor",
+      "worlds": 10,
+      "passiveRejected": 10,
+      "scalingRejected": 10,
+      "predictions": 30,
+      "passed": 30,
+      "baselinePassed": 0,
+      "timePredictions": 30,
+      "timePassed": 30,
+      "timeBaselinePassed": 0,
+      "timeMAE": 0.0016466673170114335,
+      "timeBaselineMAE": 0.025682950549912816
+    },
+    {
+      "type": "asymmetric",
+      "worlds": 10,
+      "passiveRejected": 10,
+      "scalingRejected": 10,
+      "predictions": 30,
+      "passed": 30,
+      "baselinePassed": 1,
+      "timePredictions": 30,
+      "timePassed": 30,
+      "timeBaselinePassed": 1,
+      "timeMAE": 0.0013642801588844959,
+      "timeBaselineMAE": 0.02414630541592658
+    },
+    {
+      "type": "memory",
+      "worlds": 10,
+      "passiveRejected": 10,
+      "scalingRejected": 0,
+      "predictions": 50,
+      "passed": 46,
+      "baselinePassed": 10,
+      "timePredictions": 30,
+      "timePassed": 26,
+      "timeBaselinePassed": 0,
+      "timeMAE": 0.003309476449406169,
+      "timeBaselineMAE": 0.05412546444035503
+    }
+  ],
+  "rows": [
+    {
+      "id": 0,
+      "type": "diffusion",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0013871556666921747,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.20261964471646127,
+          "observed": 0.20289870075473282,
+          "error": 0.00027905603827155234,
+          "baselineError": 0.01462207141796995,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.18990244100750434,
+          "observed": 0.19074075108530608,
+          "error": 0.000838310077801746,
+          "baselineError": 0.026780021087396688,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1687776487205155,
+          "observed": 0.17170820556271907,
+          "error": 0.0029305568422035577,
+          "baselineError": 0.0458125666099837,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.432836572618636,
+          "observed": 0.43284199657743394,
+          "error": 0.000005423958797934336,
+          "baselineError": 0.000005423958797934336,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.2848536615112565,
+          "observed": 0.28611787706540687,
+          "error": 0.0012642155541503497,
+          "baselineError": 0.04016328119364726,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "type": "leakage",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0011114007015288335,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.08708347882662237,
+          "observed": 0.08729591037933965,
+          "error": 0.00021243155271727376,
+          "baselineError": 0.01650198813948034,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.07347355267414761,
+          "observed": 0.07408341610449654,
+          "error": 0.0006098634303489253,
+          "baselineError": 0.02971448241432345,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.0528044129897184,
+          "observed": 0.05444184623894773,
+          "error": 0.0016374332492293323,
+          "baselineError": 0.049356052279872255,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.28439603795772694,
+          "observed": 0.2843842427438779,
+          "error": 0.000011795213849030706,
+          "baselineError": 0.000011795213849030706,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.11021032901122141,
+          "observed": 0.11113647269491302,
+          "error": 0.0009261436836916076,
+          "baselineError": 0.044560375083316964,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "wave",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.047643579482481796,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.46353074253115534,
+          "observed": 0.44098774539699753,
+          "error": 0.022542997134157805,
+          "baselineError": 0.2654041965535183,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.5460243127988983,
+          "observed": 0.49582640162942326,
+          "error": 0.05019791116947503,
+          "baselineError": 0.320242852785944,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.14254347002229667,
+          "observed": 0.12202676119781071,
+          "error": 0.02051670882448596,
+          "baselineError": 0.05355678764566853,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": -1.1635036364487692,
+          "observed": -1.1635126508352656,
+          "error": 0.000009014386496364324,
+          "baselineError": 0.000009014386496364324,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.8190364691983474,
+          "observed": 0.743715549083025,
+          "error": 0.07532092011532243,
+          "baselineError": 0.4803402258178061,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "circulation",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0016174901054155939,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.027373250261253694,
+          "observed": 0.023034944548973268,
+          "error": 0.004338305712280426,
+          "baselineError": 0.00928880108209706,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.06125129039061215,
+          "observed": 0.03711045286022336,
+          "error": 0.024140837530388787,
+          "baselineError": 0.023364309393347153,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.3253763918576697,
+          "observed": 0.07290501342059634,
+          "error": 0.25247137843707335,
+          "baselineError": 0.05915886995372013,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.03584574005500707,
+          "observed": 0.03583950649586565,
+          "error": 0.000006233559141421985,
+          "baselineError": 0.000006233559141421985,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.09187693558591822,
+          "observed": 0.055706224029945066,
+          "error": 0.03617071155597316,
+          "baselineError": 0.035087008829630756,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "cubic",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.001018401095739252,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.21157210857659853,
+          "observed": 0.21188992806954451,
+          "error": 0.00031781949294598655,
+          "baselineError": 0.015125277384881869,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.19827910806836346,
+          "observed": 0.19927033760265278,
+          "error": 0.0009912295342893174,
+          "baselineError": 0.027744867851773602,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1758437407590646,
+          "observed": 0.17927658171567218,
+          "error": 0.0034328409566075913,
+          "baselineError": 0.047738623738754205,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "sensor",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.00043441108704889153,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.22496035288904606,
+          "observed": 0.22516792212035966,
+          "error": 0.00020756923131359795,
+          "baselineError": 0.018201455731176097,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.20957603823692314,
+          "observed": 0.21025098758326227,
+          "error": 0.0006749493463391321,
+          "baselineError": 0.033118390268273484,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.18498710495139792,
+          "observed": 0.18730903555600464,
+          "error": 0.0023219306046067256,
+          "baselineError": 0.05606034229553111,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "asymmetric",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.001163788661240811,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.13423052992577886,
+          "observed": 0.13458485155176006,
+          "error": 0.0003543216259812021,
+          "baselineError": 0.010014013736934946,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.1249715227409842,
+          "observed": 0.12603883568705762,
+          "error": 0.0010673129460734149,
+          "baselineError": 0.018560029601637384,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.10881437585553036,
+          "observed": 0.11206542954588546,
+          "error": 0.0032510536903550963,
+          "baselineError": 0.03253343574280955,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "memory",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0017882222760653432,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.12175288113110255,
+          "observed": -0.12118087234453201,
+          "error": 0.0005720087865705437,
+          "baselineError": 0.03170374529123715,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.14582885433600012,
+          "observed": -0.14352433608364462,
+          "error": 0.002304518252355503,
+          "baselineError": 0.05404720903034976,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.17223478510568968,
+          "observed": -0.16124485383689321,
+          "error": 0.010989931268796466,
+          "baselineError": 0.07176772678359836,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.09550765888613427,
+          "observed": 0.09549254863640784,
+          "error": 0.000015110249726432712,
+          "baselineError": 0.000015110249726432712,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.2187432815040002,
+          "observed": -0.21528756698297313,
+          "error": 0.0034557145210270535,
+          "baselineError": 0.08107187640303085,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "diffusion",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0009268197841908743,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.20323206338992333,
+          "observed": 0.2034356858733564,
+          "error": 0.000203622483433058,
+          "baselineError": 0.012315594105714284,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.192419898180291,
+          "observed": 0.19307507379263555,
+          "error": 0.000655175612344544,
+          "baselineError": 0.02267620618643512,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.17407821924543376,
+          "observed": 0.1764714649795149,
+          "error": 0.0023932457340811453,
+          "baselineError": 0.03927981499955577,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.4126264942528559,
+          "observed": 0.41265416483048256,
+          "error": 0.000027670577626648374,
+          "baselineError": 0.000027670577626648374,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.2886298472704365,
+          "observed": 0.2896161459321679,
+          "error": 0.0009862986617313885,
+          "baselineError": 0.03401077403643815,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "leakage",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0005671739637601869,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.07302648331982367,
+          "observed": 0.07310165343651207,
+          "error": 0.00007517011668839446,
+          "baselineError": 0.012142840030828106,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.06280556279136289,
+          "observed": 0.06307351371501649,
+          "error": 0.00026795092365360096,
+          "baselineError": 0.022170979752323683,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.04676405641216778,
+          "observed": 0.04754847433830367,
+          "error": 0.0007844179261358927,
+          "baselineError": 0.0376960191290365,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.2151431673211948,
+          "observed": 0.21511361872617543,
+          "error": 0.00002954859501935747,
+          "baselineError": 0.00002954859501935747,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.09420834418704432,
+          "observed": 0.09457840391646008,
+          "error": 0.00037005972941575593,
+          "baselineError": 0.03328833628455016,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "wave",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.1259382757448234,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.12052306273595914,
+          "observed": 0.14547120652530546,
+          "error": 0.024948143789346316,
+          "baselineError": 0.271873661232905,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.20557669637443207,
+          "observed": -0.09776662146175093,
+          "error": 0.10781007491268114,
+          "baselineError": 0.5151114892199614,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.25446269374585306,
+          "observed": -0.0742782714030229,
+          "error": 0.18018442234283016,
+          "baselineError": 0.49162313916123335,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": -0.6169522688774107,
+          "observed": -0.6169790366450758,
+          "error": 0.000026767767665081266,
+          "baselineError": 0.000026767767665081266,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.3083650445616481,
+          "observed": -0.14661720074796983,
+          "error": 0.16174784381367827,
+          "baselineError": 0.7726345023852854,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "circulation",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0012778979445655803,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.027251037306538686,
+          "observed": 0.023039808648669547,
+          "error": 0.0042112286578691385,
+          "baselineError": 0.009290876339100368,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.060678015026462404,
+          "observed": 0.03712599980831356,
+          "error": 0.023552015218148842,
+          "baselineError": 0.02337706749874438,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.31919077184352895,
+          "observed": 0.07290878325352035,
+          "error": 0.2462819885900086,
+          "baselineError": 0.05915985094395117,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.03584464127120856,
+          "observed": 0.0358606543308968,
+          "error": 0.00001601305968824268,
+          "baselineError": 0.00001601305968824268,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.0910170225396936,
+          "observed": 0.0556863292578476,
+          "error": 0.035330693281846,
+          "baselineError": 0.03506293079349383,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "cubic",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0013349548810445144,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.167588362224445,
+          "observed": 0.16806387468403133,
+          "error": 0.0004755124595863247,
+          "baselineError": 0.009808916233206844,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.1582054406625427,
+          "observed": 0.15959678904267574,
+          "error": 0.0013913483801330506,
+          "baselineError": 0.018276001874562436,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.14135946799261062,
+          "observed": 0.14562068609349582,
+          "error": 0.0042612181008852,
+          "baselineError": 0.032252104823742356,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "sensor",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.001678899687521218,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.19572471598728952,
+          "observed": 0.19675860329918957,
+          "error": 0.0010338873119000447,
+          "baselineError": 0.010291432349308433,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.18506397080459022,
+          "observed": 0.1878081225187799,
+          "error": 0.00274415171418968,
+          "baselineError": 0.019241913129718097,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.16550000505755708,
+          "observed": 0.17296583061905446,
+          "error": 0.007465825561497386,
+          "baselineError": 0.03408420502944354,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "asymmetric",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0012924108383229882,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.14420890749818308,
+          "observed": 0.1445726048936668,
+          "error": 0.00036369739548372526,
+          "baselineError": 0.01199021016731755,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.13347178007003677,
+          "observed": 0.13455710617096203,
+          "error": 0.0010853261009252657,
+          "baselineError": 0.02200570889002232,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1152649058407806,
+          "observed": 0.11881857597089,
+          "error": 0.0035536701301094042,
+          "baselineError": 0.03774423909009435,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "memory",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0005684538743531836,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.12072910072740867,
+          "observed": -0.12049801501579535,
+          "error": 0.00023108571161331581,
+          "baselineError": 0.03409711439315624,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.14557462085072936,
+          "observed": -0.14465019824825878,
+          "error": 0.0009244226024705815,
+          "baselineError": 0.05824929762561967,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.16814345361800612,
+          "observed": -0.1638508823606821,
+          "error": 0.004292571257324018,
+          "baselineError": 0.07744998173804299,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.10721336775721198,
+          "observed": 0.107220504126315,
+          "error": 0.0000071363691030168486,
+          "baselineError": 0.0000071363691030168486,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.21836193127609405,
+          "observed": -0.21697957542412716,
+          "error": 0.0013823558519668877,
+          "baselineError": 0.0873782244901685,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "diffusion",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0006967903159032784,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.18688432484453296,
+          "observed": 0.18706468896872666,
+          "error": 0.0001803641241936993,
+          "baselineError": 0.010812243960051288,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.17745966979843192,
+          "observed": 0.17802643112408365,
+          "error": 0.0005667613256517268,
+          "baselineError": 0.019850501804694304,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.16165470195267123,
+          "observed": 0.16360456641334156,
+          "error": 0.0019498644606703308,
+          "baselineError": 0.03427236651543639,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.37546897720562966,
+          "observed": 0.3754788944020863,
+          "error": 0.000009917196456654676,
+          "baselineError": 0.000009917196456654676,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.2661895046976479,
+          "observed": 0.2669999667351075,
+          "error": 0.0008104620374596028,
+          "baselineError": 0.029815432658059415,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "leakage",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0010548079489567513,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.0816825203638011,
+          "observed": 0.08183465296839731,
+          "error": 0.00015213260459621958,
+          "baselineError": 0.014416730546645593,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.06955172147210231,
+          "observed": 0.06999193817123013,
+          "error": 0.00044021669912781836,
+          "baselineError": 0.026259445343812776,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.05068436318778097,
+          "observed": 0.05197400246435042,
+          "error": 0.00128963927656945,
+          "baselineError": 0.04427738105069249,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.249843766826839,
+          "observed": 0.24979646485064952,
+          "error": 0.00004730197618948995,
+          "baselineError": 0.00004730197618948995,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.10432758220815347,
+          "observed": 0.10501282540654797,
+          "error": 0.0006852431983944973,
+          "baselineError": 0.03936424986601639,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "type": "wave",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.037060665933082715,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.0365656024199667,
+          "observed": 0.06150134165857216,
+          "error": 0.02493573923860546,
+          "baselineError": 0.3345417354208341,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.29030983715798686,
+          "observed": -0.22183427231399727,
+          "error": 0.06847556484398959,
+          "baselineError": 0.6178773493934036,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.1943396952260132,
+          "observed": -0.16100165981119674,
+          "error": 0.03333803541481645,
+          "baselineError": 0.5570447368906031,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": -0.4402121791893657,
+          "observed": -0.44021670033820115,
+          "error": 0.0000045211488354235385,
+          "baselineError": 0.0000045211488354235385,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.4354647557369803,
+          "observed": -0.3327618922205722,
+          "error": 0.10270286351640812,
+          "baselineError": 0.9268265078396816,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "type": "circulation",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0018699285873230616,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.027467538429724235,
+          "observed": 0.023044672748365826,
+          "error": 0.004422865681358409,
+          "baselineError": 0.009292951596103676,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.061659825274777424,
+          "observed": 0.03714154675640376,
+          "error": 0.024518278518373668,
+          "baselineError": 0.023389825604141608,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.32961359140236074,
+          "observed": 0.07291255308644436,
+          "error": 0.2567010383159164,
+          "baselineError": 0.05916083193418221,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.03584354248741004,
+          "observed": 0.03584180216592795,
+          "error": 0.0000017403214820910229,
+          "baselineError": 0.0000017403214820910229,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.09248973791216614,
+          "observed": 0.055706434485750134,
+          "error": 0.036783303426416,
+          "baselineError": 0.03507885275735691,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "type": "cubic",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0012786848400316575,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.17019578752829706,
+          "observed": 0.17058414143495082,
+          "error": 0.00038835390665376,
+          "baselineError": 0.01104565414682368,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.1602963709643045,
+          "observed": 0.16147827011846405,
+          "error": 0.0011818991541595603,
+          "baselineError": 0.02015152546331045,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1433612533005641,
+          "observed": 0.14736457157378255,
+          "error": 0.004003318273218454,
+          "baselineError": 0.03426522400799195,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "type": "sensor",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.002290054327265617,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.18872383770228823,
+          "observed": 0.1889155786392626,
+          "error": 0.00019174093697435501,
+          "baselineError": 0.013258152730006023,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.17741705449010783,
+          "observed": 0.1780895930621023,
+          "error": 0.0006725385719944799,
+          "baselineError": 0.024084138307166297,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1588444260100741,
+          "observed": 0.1613801000726002,
+          "error": 0.002535674062526111,
+          "baselineError": 0.04079363129666841,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "type": "asymmetric",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0010089619309178455,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.1533659045583027,
+          "observed": 0.15360867850098062,
+          "error": 0.00024277394267790964,
+          "baselineError": 0.010307720359275102,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.14418788710630934,
+          "observed": 0.14494745961916145,
+          "error": 0.000759572512852108,
+          "baselineError": 0.018968939241094274,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.12846172012980692,
+          "observed": 0.13103321244494529,
+          "error": 0.0025714923151383684,
+          "baselineError": 0.032883186415310434,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "type": "memory",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0009197392453949571,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.13500855395416636,
+          "observed": -0.1346421219254981,
+          "error": 0.0003664320286682621,
+          "baselineError": 0.03453190520857151,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.15998297269253342,
+          "observed": -0.15852472453275168,
+          "error": 0.0014582481597817387,
+          "baselineError": 0.05841450781582509,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.1827840984358381,
+          "observed": -0.17603406865131133,
+          "error": 0.006750029784526768,
+          "baselineError": 0.07592385193438474,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.10442030199629423,
+          "observed": 0.10440968498422674,
+          "error": 0.000010617012067490328,
+          "baselineError": 0.000010617012067490328,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.23997445903880013,
+          "observed": -0.23783458004509925,
+          "error": 0.0021398789937008833,
+          "baselineError": 0.08766925496970937,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "type": "diffusion",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.001882586700551525,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.2243689857787376,
+          "observed": 0.2247092540324072,
+          "error": 0.00034026825366961777,
+          "baselineError": 0.014451191996203566,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.21147563052224033,
+          "observed": 0.21250906791509933,
+          "error": 0.0010334373928589935,
+          "baselineError": 0.026651378113511454,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.18937803156736782,
+          "observed": 0.19298020273888206,
+          "error": 0.0036021711715142346,
+          "baselineError": 0.04618024328972872,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.46220701674170955,
+          "observed": 0.46223918055699603,
+          "error": 0.000032163815286478936,
+          "baselineError": 0.000032163815286478936,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.3172134457833605,
+          "observed": 0.31878070672739867,
+          "error": 0.0015672609440381402,
+          "baselineError": 0.03995996231551752,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "type": "leakage",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0007560695296478653,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.07823754209349454,
+          "observed": 0.07836806251728926,
+          "error": 0.00013052042379471662,
+          "baselineError": 0.01309518948243693,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.0671787581089535,
+          "observed": 0.0675531785987181,
+          "error": 0.0003744204897645903,
+          "baselineError": 0.023910073401008092,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.0498324623572317,
+          "observed": 0.05085444392042898,
+          "error": 0.0010219815631972856,
+          "baselineError": 0.040608808079297204,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.23236476055909028,
+          "observed": 0.23233970520173042,
+          "error": 0.000025055357359859975,
+          "baselineError": 0.000025055357359859975,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.10076813716343025,
+          "observed": 0.10131147085354707,
+          "error": 0.0005433336901168179,
+          "baselineError": 0.035883407146042226,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "type": "wave",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.014145945881933353,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.42495456038402,
+          "observed": -0.38094174576110434,
+          "error": 0.044012814622915675,
+          "baselineError": 0.38691171450938117,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.43960637228053917,
+          "observed": -0.3614096570897177,
+          "error": 0.0781967151908215,
+          "baselineError": 0.3673796258379945,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.298806530056999,
+          "observed": 0.20628762233616424,
+          "error": 0.09251890772083474,
+          "baselineError": 0.20031765358788742,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.17727095763784834,
+          "observed": 0.1772486831078421,
+          "error": 0.000022274530006249904,
+          "baselineError": 0.000022274530006249904,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.6594095584208087,
+          "observed": -0.5421281845783862,
+          "error": 0.11728137384242254,
+          "baselineError": 0.5510831377008014,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "type": "circulation",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0014225292620658001,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.027374471539984267,
+          "observed": 0.023049536848062102,
+          "error": 0.004324934691922164,
+          "baselineError": 0.00929502685310698,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.06122038395052173,
+          "observed": 0.03711709370449395,
+          "error": 0.024103290246027774,
+          "baselineError": 0.02336258370953883,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.3248417670055691,
+          "observed": 0.07291632291936836,
+          "error": 0.25192544408620077,
+          "baselineError": 0.05916181292441324,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.035842443703611525,
+          "observed": 0.035862950000959105,
+          "error": 0.000020506297347580582,
+          "baselineError": 0.000020506297347580582,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.09183057592578259,
+          "observed": 0.055686539713652665,
+          "error": 0.03614403621212992,
+          "baselineError": 0.03505477472121998,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "type": "cubic",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0015477747291393895,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.1738167760029679,
+          "observed": 0.1743442453184787,
+          "error": 0.0005274693155107868,
+          "baselineError": 0.010626880337151895,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.1637006051802691,
+          "observed": 0.1652546181410749,
+          "error": 0.0015540129608057895,
+          "baselineError": 0.019716507514555698,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.14564793632717526,
+          "observed": 0.1505466033245369,
+          "error": 0.004898666997361634,
+          "baselineError": 0.03442452233109369,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "type": "sensor",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0028723685393355347,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.18796217412970972,
+          "observed": 0.1880975054349587,
+          "error": 0.0001353313052489813,
+          "baselineError": 0.011311323956104458,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.17826795199539267,
+          "observed": 0.17873030969216563,
+          "error": 0.00046235769677296923,
+          "baselineError": 0.02067851969889753,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.16228945588912583,
+          "observed": 0.16392523347773444,
+          "error": 0.0016357775886086112,
+          "baselineError": 0.035483595913328725,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "type": "asymmetric",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0012069265314987587,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.1437999542567353,
+          "observed": 0.1441169038024608,
+          "error": 0.0003169495457255034,
+          "baselineError": 0.012406280829041744,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.1328636692229465,
+          "observed": 0.1337987813149523,
+          "error": 0.0009351120920057798,
+          "baselineError": 0.022724403316550262,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.11448510979323731,
+          "observed": 0.11764178570317815,
+          "error": 0.0031566759099408426,
+          "baselineError": 0.0388813989283244,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "type": "memory",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0013741680776353654,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.12732494426849914,
+          "observed": -0.12692735999621457,
+          "error": 0.0003975842722845624,
+          "baselineError": 0.03159779190471666,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.15004599044581274,
+          "observed": -0.14843158320218852,
+          "error": 0.0016144072436242163,
+          "baselineError": 0.05310201511069061,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.17098874413376158,
+          "observed": -0.16318495982028808,
+          "error": 0.007803784313473505,
+          "baselineError": 0.06785539172879017,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.09510506134408932,
+          "observed": 0.09511669095085175,
+          "error": 0.000011629606762431077,
+          "baselineError": 0.000011629606762431077,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.2250689856687191,
+          "observed": -0.22263808324348727,
+          "error": 0.0024309024252318345,
+          "baselineError": 0.0796437311062404,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "type": "diffusion",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.000711897878296397,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.1832319933071492,
+          "observed": 0.18339724865738,
+          "error": 0.00016525535023079185,
+          "baselineError": 0.011701132361346317,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.1733986858331975,
+          "observed": 0.17392379753250328,
+          "error": 0.0005251116993057747,
+          "baselineError": 0.02117458348622303,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1574562898224111,
+          "observed": 0.15940412721126246,
+          "error": 0.0019478373888513478,
+          "baselineError": 0.035694253807463855,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.3858095806478277,
+          "observed": 0.38582399108194343,
+          "error": 0.000014410434115708082,
+          "baselineError": 0.000014410434115708082,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.26009802874979626,
+          "observed": 0.26085958595927083,
+          "error": 0.0007615572094745726,
+          "baselineError": 0.03178798556881862,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "type": "leakage",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0011412906279929524,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.07971814999052544,
+          "observed": 0.07986441937365217,
+          "error": 0.0001462693831267292,
+          "baselineError": 0.015120923947011006,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.06730805088224637,
+          "observed": 0.06776966930864778,
+          "error": 0.00046161842640141115,
+          "baselineError": 0.027215674012015398,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.04847012314877912,
+          "observed": 0.04976039657979711,
+          "error": 0.0012902734310179936,
+          "baselineError": 0.045224946740866065,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.26121606773214845,
+          "observed": 0.26117325899361815,
+          "error": 0.00004280873853029776,
+          "baselineError": 0.00004280873853029776,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.10096207632336955,
+          "observed": 0.10163299172420867,
+          "error": 0.0006709154008391199,
+          "baselineError": 0.0408450232567861,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "type": "wave",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.018294528910364316,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.6825671817583069,
+          "observed": -0.6650138451967351,
+          "error": 0.017553336561571764,
+          "baselineError": 0.3484765762195533,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.36705007677783774,
+          "observed": -0.34909219352196885,
+          "error": 0.01795788325586889,
+          "baselineError": 0.032554924544787034,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.6027762997362273,
+          "observed": 0.5406586681676978,
+          "error": 0.06211763156852945,
+          "baselineError": 0.8571959371448796,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.5693303501280005,
+          "observed": 0.5693303222168228,
+          "error": 2.7911177702399925e-8,
+          "baselineError": 2.7911177702399925e-8,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.5505751151667566,
+          "observed": -0.5236352044209953,
+          "error": 0.026939910745761297,
+          "baselineError": 0.04882930095522259,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "type": "circulation",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0016745255117107689,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.02736205317596174,
+          "observed": 0.02305440094775838,
+          "error": 0.004307652228203358,
+          "baselineError": 0.009297102110110289,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.06113265370242558,
+          "observed": 0.03713264065258415,
+          "error": 0.02400001304984143,
+          "baselineError": 0.023375341814936057,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.32374076433438376,
+          "observed": 0.07292009275229237,
+          "error": 0.25082067158209137,
+          "baselineError": 0.05916279391464428,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.035841344919813015,
+          "observed": 0.035844097835990255,
+          "error": 0.000002752916177239939,
+          "baselineError": 0.000002752916177239939,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.09169898055363837,
+          "observed": 0.055706644941555195,
+          "error": 0.035992335612083176,
+          "baselineError": 0.03507069668508306,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "type": "cubic",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0011586305429139854,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.1756944517780259,
+          "observed": 0.17611804927239316,
+          "error": 0.0004235974943672671,
+          "baselineError": 0.013282494420671614,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.16388692336598026,
+          "observed": 0.16516474040554474,
+          "error": 0.0012778170395644772,
+          "baselineError": 0.024235803287520036,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.14392077183003238,
+          "observed": 0.14811557207684578,
+          "error": 0.004194800246813402,
+          "baselineError": 0.041284971616218996,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "type": "sensor",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0002215478146767591,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.21872726178268687,
+          "observed": 0.21884111328481068,
+          "error": 0.0001138515021238129,
+          "baselineError": 0.01574812860693206,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.20521886844362247,
+          "observed": 0.20560880134133014,
+          "error": 0.0003899328977076677,
+          "baselineError": 0.0289804405504126,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.18287273681767616,
+          "observed": 0.18460624818108828,
+          "error": 0.0017335113634121269,
+          "baselineError": 0.049982993710654455,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "type": "asymmetric",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0009366825981457216,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.1536195776162664,
+          "observed": 0.15388097958771815,
+          "error": 0.0002614019714517468,
+          "baselineError": 0.011336651369016154,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.14369595565280158,
+          "observed": 0.1444543922030918,
+          "error": 0.0007584365502902313,
+          "baselineError": 0.0207632387536425,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.12701950789157254,
+          "observed": 0.12956621512292815,
+          "error": 0.0025467072313556105,
+          "baselineError": 0.035651415833806155,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "type": "memory",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0006809241354876344,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.15297994717238073,
+          "observed": -0.15283562924247096,
+          "error": 0.00014431792990976522,
+          "baselineError": 0.03755761777893511,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.17872547317894438,
+          "observed": -0.17809965079086104,
+          "error": 0.0006258223880833413,
+          "baselineError": 0.0628216393273252,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.19795012323256067,
+          "observed": -0.1946633558108621,
+          "error": 0.003286767421698561,
+          "baselineError": 0.07938534434732626,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.1164835933528274,
+          "observed": 0.11647746957841981,
+          "error": 0.000006123774407590377,
+          "baselineError": 0.000006123774407590377,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.2680882097684166,
+          "observed": -0.2671833998207292,
+          "error": 0.0009048099476873794,
+          "baselineError": 0.09426638262542542,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "type": "diffusion",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.00173165166931194,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.22202078926799662,
+          "observed": 0.22230468982632584,
+          "error": 0.0002839005583292198,
+          "baselineError": 0.018334280099932154,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.20654410510428592,
+          "observed": 0.2073995526008785,
+          "error": 0.0008554474965925818,
+          "baselineError": 0.033239417325379494,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1816939457184576,
+          "observed": 0.18482763016480508,
+          "error": 0.0031336844463474844,
+          "baselineError": 0.055811339761452916,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.4997514861291815,
+          "observed": 0.49978814318212733,
+          "error": 0.0000366570529458099,
+          "baselineError": 0.0000366570529458099,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.3098161576564289,
+          "observed": 0.3111300033676012,
+          "error": 0.0013138457111723234,
+          "baselineError": 0.04982845152178578,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "type": "leakage",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0006400765693682364,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.07841484198636754,
+          "observed": 0.07850209357979451,
+          "error": 0.00008725159342697075,
+          "baselineError": 0.013788371361511398,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.0670376815313997,
+          "observed": 0.06728570711362541,
+          "error": 0.00024802558222571103,
+          "baselineError": 0.025004757827680496,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.049514332209980395,
+          "observed": 0.05028817438664289,
+          "error": 0.0007738421766624939,
+          "baselineError": 0.04200229055466302,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.24468728819188895,
+          "observed": 0.2446667260721885,
+          "error": 0.000020562119700445747,
+          "baselineError": 0.000020562119700445747,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.10055652229709955,
+          "observed": 0.10092383323744265,
+          "error": 0.00036731094034310463,
+          "baselineError": 0.03751186417451623,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "type": "wave",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.06766414773566326,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.35745494052152327,
+          "observed": 0.34349850120569997,
+          "error": 0.013956439315823299,
+          "baselineError": 0.008724984287667437,
+          "passed": false,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.20723244221650294,
+          "observed": 0.19556411917316993,
+          "error": 0.011668323043333012,
+          "baselineError": 0.1392093977448626,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.18489825515803746,
+          "observed": -0.11007983265447269,
+          "error": 0.07481842250356477,
+          "baselineError": 0.4448533495725052,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": -0.8798723700207076,
+          "observed": -0.8798901513130541,
+          "error": 0.000017781292346530364,
+          "baselineError": 0.000017781292346530364,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.3108486633247544,
+          "observed": 0.2933460494274801,
+          "error": 0.01750261389727431,
+          "baselineError": 0.20881422594956867,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "type": "circulation",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0016735730174655544,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.02745276311417215,
+          "observed": 0.02305926504745466,
+          "error": 0.004393498066717488,
+          "baselineError": 0.009299177367113595,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.06155492174857427,
+          "observed": 0.03714818760067434,
+          "error": 0.024406734147899928,
+          "baselineError": 0.023388099920333277,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.3282726298218975,
+          "observed": 0.07292386258521638,
+          "error": 0.2553487672366811,
+          "baselineError": 0.059163774904875316,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.0358402461360145,
+          "observed": 0.03586524567102141,
+          "error": 0.000024999535006911544,
+          "baselineError": 0.000024999535006911544,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.0923323826228614,
+          "observed": 0.055686750169457726,
+          "error": 0.03664563245340368,
+          "baselineError": 0.03504661864894613,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "type": "cubic",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.00120060850111528,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.18831264089381403,
+          "observed": 0.18859256136961866,
+          "error": 0.00027992047580463475,
+          "baselineError": 0.01305939109406451,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.17674198491974402,
+          "observed": 0.17771832154949563,
+          "error": 0.0009763366297516063,
+          "baselineError": 0.023933630914187543,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.15704301003400772,
+          "observed": 0.16051981656417022,
+          "error": 0.003476806530162496,
+          "baselineError": 0.04113213589951295,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "type": "sensor",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.0008553502480270481,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.2030762050337624,
+          "observed": 0.2034987816487485,
+          "error": 0.00042257661498609767,
+          "baselineError": 0.013026421734505966,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.19141697218995005,
+          "observed": 0.1927682688419369,
+          "error": 0.0013512966519868552,
+          "baselineError": 0.023756934541317554,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.17154663193073602,
+          "observed": 0.17581242043401415,
+          "error": 0.004265788503278134,
+          "baselineError": 0.0407127829492403,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "asymmetric",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.001313241958174921,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.19589457228335352,
+          "observed": 0.19607928975288844,
+          "error": 0.00018471746953491186,
+          "baselineError": 0.0170994361649896,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.18126636799090068,
+          "observed": 0.18199476601229275,
+          "error": 0.0007283980213920738,
+          "baselineError": 0.031183959905585285,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.15720069469289782,
+          "observed": 0.15988153910648006,
+          "error": 0.0026808444135822396,
+          "baselineError": 0.05329718681139797,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "type": "memory",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.001766054634883843,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.14429438030018926,
+          "observed": -0.14376291928694315,
+          "error": 0.0005314610132461095,
+          "baselineError": 0.035261781435590486,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.1695833828848513,
+          "observed": -0.1673913569569198,
+          "error": 0.0021920259279314958,
+          "baselineError": 0.058890219105567146,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.19301549306006804,
+          "observed": -0.18272673898971775,
+          "error": 0.010288754070350292,
+          "baselineError": 0.07422560113836509,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.10874223630093108,
+          "observed": 0.10875835914535295,
+          "error": 0.00001612284442187306,
+          "baselineError": 0.00001612284442187306,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.25437507432727696,
+          "observed": -0.25106417426404953,
+          "error": 0.003310900063227429,
+          "baselineError": 0.08831246748702054,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "type": "diffusion",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0018218275730948197,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.23376684859301866,
+          "observed": 0.23403724886087118,
+          "error": 0.0002704002678525219,
+          "baselineError": 0.015905260229254287,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.21972332719013393,
+          "observed": 0.22065756999370725,
+          "error": 0.0009342428035733208,
+          "baselineError": 0.029284939096418217,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1958398091431661,
+          "observed": 0.1991657404793371,
+          "error": 0.003325931336171012,
+          "baselineError": 0.050776768610788364,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.4873545887460443,
+          "observed": 0.4873734924178193,
+          "error": 0.000018903671774983533,
+          "baselineError": 0.000018903671774983533,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.32958499078520087,
+          "observed": 0.33097381426261147,
+          "error": 0.0013888234774105945,
+          "baselineError": 0.043939949372576725,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "leakage",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0010029023173585144,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.07805558070657326,
+          "observed": 0.07816209748167442,
+          "error": 0.00010651677510116475,
+          "baselineError": 0.014136156171548203,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.06627620381262099,
+          "observed": 0.06668426077427377,
+          "error": 0.00040805696165277516,
+          "baselineError": 0.02561399287894886,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.0481124302810637,
+          "observed": 0.04924993525961345,
+          "error": 0.0011375049785497526,
+          "baselineError": 0.043048318393609175,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.24223700299369,
+          "observed": 0.24219868749281942,
+          "error": 0.00003831550087057822,
+          "baselineError": 0.00003831550087057822,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.09941430571893148,
+          "observed": 0.10001844853418244,
+          "error": 0.0006041428152509659,
+          "baselineError": 0.03842893194565149,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "type": "wave",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.09788914276172377,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.15314400608709378,
+          "observed": -0.10484753784858418,
+          "error": 0.048296468238509596,
+          "baselineError": 0.22641778223896944,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.25461917334791095,
+          "observed": -0.10949718745357757,
+          "error": 0.1451219858943334,
+          "baselineError": 0.23106743184396283,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.046035247999918455,
+          "observed": 0.13155590169604436,
+          "error": 0.08552065369612591,
+          "baselineError": 0.009985657305659104,
+          "passed": false,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": -0.19318082773209486,
+          "observed": -0.19317636240561256,
+          "error": 0.000004465326482294696,
+          "baselineError": 0.000004465326482294696,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.38192876002186643,
+          "observed": -0.16422912570687404,
+          "error": 0.2176996343149924,
+          "baselineError": 0.3465844922924519,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "type": "circulation",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0018304536194956398,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.02745202699402729,
+          "observed": 0.023024129147150938,
+          "error": 0.00442789784687635,
+          "baselineError": 0.009261252624116902,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.061521853162794696,
+          "observed": 0.03712373454876454,
+          "error": 0.024398118614030156,
+          "baselineError": 0.023360858025730503,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.32776303763154324,
+          "observed": 0.07288763241814039,
+          "error": 0.25487540521340285,
+          "baselineError": 0.05912475589510635,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.03583914735221598,
+          "observed": 0.03584639350605256,
+          "error": 0.00000724615383657784,
+          "baselineError": 0.00000724615383657784,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.09228277974419205,
+          "observed": 0.055706855397360255,
+          "error": 0.036575924346831795,
+          "baselineError": 0.0350625406128092,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "type": "cubic",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.001485777700026586,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.1552953994955945,
+          "observed": 0.1557371115079686,
+          "error": 0.00044171201237408475,
+          "baselineError": 0.010640469208350128,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.14565102121378387,
+          "observed": 0.14708029164536301,
+          "error": 0.0014292704315791438,
+          "baselineError": 0.01929728907095571,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.12911038382396775,
+          "observed": 0.13375536005217323,
+          "error": 0.004644976228205477,
+          "baselineError": 0.032622220664145496,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "type": "sensor",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.002651038419522189,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.19420160918025325,
+          "observed": 0.194427172166193,
+          "error": 0.000225562985939759,
+          "baselineError": 0.012646493593919339,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.18320009756634117,
+          "observed": 0.18394277754297983,
+          "error": 0.0007426799766386549,
+          "baselineError": 0.023130888217132523,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.16489708316271928,
+          "observed": 0.1673766622557261,
+          "error": 0.0024795790930068062,
+          "baselineError": 0.03969700350438626,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "asymmetric",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0010644319251007228,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.12862139057888353,
+          "observed": 0.1288849746717376,
+          "error": 0.0002635840928540689,
+          "baselineError": 0.009381786357330085,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.12023739746066708,
+          "observed": 0.12110311830950302,
+          "error": 0.0008657208488359325,
+          "baselineError": 0.017163642719564665,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.10589407854893089,
+          "observed": 0.10877467990579964,
+          "error": 0.0028806013568687533,
+          "baselineError": 0.029492081123268038,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "memory",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0018757985466865829,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.12747212637448482,
+          "observed": -0.1268674668307111,
+          "error": 0.0006046595437737279,
+          "baselineError": 0.030726595115449104,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.15014855693527687,
+          "observed": -0.14778998704113047,
+          "error": 0.0023585698941464006,
+          "baselineError": 0.05164911532586848,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.17334145399527773,
+          "observed": -0.16247938462907688,
+          "error": 0.01086206936620085,
+          "baselineError": 0.06633851291381489,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.09080769964532359,
+          "observed": 0.09080606910857505,
+          "error": 0.0000016305367485369704,
+          "baselineError": 0.0000016305367485369704,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.22522283540291532,
+          "observed": -0.2217053345845986,
+          "error": 0.0035175008183167267,
+          "baselineError": 0.0774940270117056,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "type": "diffusion",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.00169190919877793,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.22741580018515578,
+          "observed": 0.2276002532398171,
+          "error": 0.0001844530546613321,
+          "baselineError": 0.01439434153016625,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.21463535044418142,
+          "observed": 0.21534527025931494,
+          "error": 0.0007099198151335195,
+          "baselineError": 0.026649324510668426,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.19272065035567196,
+          "observed": 0.19537096064668805,
+          "error": 0.002650310291016089,
+          "baselineError": 0.046623634123295316,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.4613196456213973,
+          "observed": 0.46136079591200185,
+          "error": 0.00004115029060453024,
+          "baselineError": 0.00004115029060453024,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.32195302566627215,
+          "observed": 0.3230021494667895,
+          "error": 0.0010491238005173598,
+          "baselineError": 0.03998974268818556,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "type": "leakage",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0009429529919498247,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.08416792797042147,
+          "observed": 0.08431406708980226,
+          "error": 0.0001461391193807865,
+          "baselineError": 0.013656932285285597,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.07248069974829455,
+          "observed": 0.07288425624946375,
+          "error": 0.0004035565011692027,
+          "baselineError": 0.025086743125624103,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.05394797495899397,
+          "observed": 0.05504499055005444,
+          "error": 0.0010970155910604712,
+          "baselineError": 0.04292600882503341,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.24152957781385337,
+          "observed": 0.24151350893181237,
+          "error": 0.000016068882041003762,
+          "baselineError": 0.000016068882041003762,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.10872104962244182,
+          "observed": 0.10933522655273475,
+          "error": 0.000614176930292934,
+          "baselineError": 0.037621272509897025,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "type": "wave",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.025294364562493343,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.3226303265975663,
+          "observed": -0.2696888909594441,
+          "error": 0.0529414356381222,
+          "baselineError": 0.3975322194048907,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.4528899217182154,
+          "observed": -0.34414309325142745,
+          "error": 0.10874682846678796,
+          "baselineError": 0.4719864216968741,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.17373256851207136,
+          "observed": 0.10233275906791986,
+          "error": 0.0713998094441515,
+          "baselineError": 0.02551056937752677,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.007879483784857434,
+          "observed": 0.007866195730170236,
+          "error": 0.000013288054687197667,
+          "baselineError": 0.000013288054687197667,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.6793348825773231,
+          "observed": -0.5162011995978815,
+          "error": 0.16313368297944164,
+          "baselineError": 0.7079661922660514,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "type": "circulation",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0014064848735129455,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.027162622548368768,
+          "observed": 0.023028993246847217,
+          "error": 0.0041336293015215506,
+          "baselineError": 0.00930332788112021,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.06038777475733494,
+          "observed": 0.037139281496854734,
+          "error": 0.02324849326048021,
+          "baselineError": 0.023413616131127725,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.31673044454956273,
+          "observed": 0.0728914022510644,
+          "error": 0.24383904229849834,
+          "baselineError": 0.05916573688533739,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.03583804856841746,
+          "observed": 0.035827541341083714,
+          "error": 0.000010507227333748925,
+          "baselineError": 0.000010507227333748925,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.09058166213600241,
+          "observed": 0.05568696062526279,
+          "error": 0.034894701510739624,
+          "baselineError": 0.035098462576672276,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "type": "cubic",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0011481921224040237,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.17021002301721266,
+          "observed": 0.17057181081510903,
+          "error": 0.0003617877978963624,
+          "baselineError": 0.009828871149756307,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.16113965932162289,
+          "observed": 0.16227691191620217,
+          "error": 0.00113725259457928,
+          "baselineError": 0.018123770048663168,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1451682954174814,
+          "observed": 0.14890674425060524,
+          "error": 0.0037384488331238253,
+          "baselineError": 0.031493937714260095,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "type": "sensor",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.0015344623734325213,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.19237971477309784,
+          "observed": 0.19334879707792682,
+          "error": 0.0009690823048289776,
+          "baselineError": 0.011143963043127758,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.18117660276198588,
+          "observed": 0.183786618025562,
+          "error": 0.0026100152635761265,
+          "baselineError": 0.02070614209549257,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1609113754420748,
+          "observed": 0.1681252949840627,
+          "error": 0.007213919541987912,
+          "baselineError": 0.03636746513699188,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "type": "asymmetric",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.001029028670403359,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.15593352394947574,
+          "observed": 0.156174651383126,
+          "error": 0.00024112743365026224,
+          "baselineError": 0.012838607596005358,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.14479888116239703,
+          "observed": 0.14562819468858093,
+          "error": 0.0008293135261839002,
+          "baselineError": 0.023385064290550428,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.12629471876297835,
+          "observed": 0.12919474264834468,
+          "error": 0.0029000238853663374,
+          "baselineError": 0.039818516330786674,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "type": "memory",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.002367202664303833,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.11842111785252,
+          "observed": -0.11760722592540711,
+          "error": 0.0008138919271128975,
+          "baselineError": 0.028997965919686453,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.14064484350154063,
+          "observed": -0.1375595873796001,
+          "error": 0.0030852561219405217,
+          "baselineError": 0.04895032737387946,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.16566277488984332,
+          "observed": -0.1520355624538899,
+          "error": 0.013627212435953412,
+          "baselineError": 0.06342630244816926,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.08430970000057639,
+          "observed": 0.08433031608265748,
+          "error": 0.000020616082081093,
+          "baselineError": 0.000020616082081093,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.21096726525231096,
+          "observed": -0.2063629502865356,
+          "error": 0.004604314965775375,
+          "baselineError": 0.07344906027795461,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "type": "diffusion",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0007330713622195895,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.19128838378079957,
+          "observed": 0.191411282998493,
+          "error": 0.00012289921769342849,
+          "baselineError": 0.011049555578875492,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.18179428497353298,
+          "observed": 0.18224484240495906,
+          "error": 0.0004505574314260796,
+          "baselineError": 0.020215996172409434,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.16593897076128364,
+          "observed": 0.1677032747986851,
+          "error": 0.0017643040374014651,
+          "baselineError": 0.03475756377868339,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.3869674867420818,
+          "observed": 0.3869908836515166,
+          "error": 0.000023396909434814095,
+          "baselineError": 0.000023396909434814095,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.27269142746029945,
+          "observed": 0.2733682924910233,
+          "error": 0.0006768650307238389,
+          "baselineError": 0.03032296537502943,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "type": "leakage",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0009374523730386053,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.07522712944672329,
+          "observed": 0.07539566064054772,
+          "error": 0.00016853119382442827,
+          "baselineError": 0.014092376056255879,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.06365184657240469,
+          "observed": 0.064117025506938,
+          "error": 0.0004651789345333085,
+          "baselineError": 0.025371011189865594,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.04609182225824493,
+          "observed": 0.04732060770131854,
+          "error": 0.0012287854430736087,
+          "baselineError": 0.042167428995485055,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.24541345897115535,
+          "observed": 0.2453796367079441,
+          "error": 0.00003382226321124726,
+          "baselineError": 0.00003382226321124726,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.09547776985860704,
+          "observed": 0.09618116524471328,
+          "error": 0.0007033953861062398,
+          "baselineError": 0.03805088980049211,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "type": "wave",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.06256185955504884,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.5196750512692337,
+          "observed": -0.46411525104377876,
+          "error": 0.05555980022545498,
+          "baselineError": 0.1265073903095304,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.17060950716783901,
+          "observed": -0.12342783602512045,
+          "error": 0.04718167114271857,
+          "baselineError": 0.21418002470912792,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.4217128637611557,
+          "observed": 0.2343761336817444,
+          "error": 0.1873367300794113,
+          "baselineError": 0.5719839944159928,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.6404051433671892,
+          "observed": 0.6404141019313322,
+          "error": 0.000008958564142957925,
+          "baselineError": 0.000008958564142957925,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.2559142607517585,
+          "observed": -0.18517152895265304,
+          "error": 0.07074273179910545,
+          "baselineError": 0.32124026214871954,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "type": "circulation",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0012700059393572338,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.027304810123712296,
+          "observed": 0.023033857346543497,
+          "error": 0.0042709527771687995,
+          "baselineError": 0.009305403138123518,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.06104086875086022,
+          "observed": 0.03711482844494493,
+          "error": 0.02392604030591529,
+          "baselineError": 0.023386374236524954,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.32367716155456655,
+          "observed": 0.07289517208398841,
+          "error": 0.25078198947057817,
+          "baselineError": 0.05916671787556843,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.035836949784618946,
+          "observed": 0.03584868917611486,
+          "error": 0.00001173939149591574,
+          "baselineError": 0.00001173939149591574,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.09156130312629032,
+          "observed": 0.05570706585316532,
+          "error": 0.035854237273125,
+          "baselineError": 0.03511438454053535,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "type": "cubic",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.001170526493126961,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.20108630090401633,
+          "observed": 0.20137738441833425,
+          "error": 0.0002910835143179191,
+          "baselineError": 0.013394369070225204,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.1889686176263857,
+          "observed": 0.18997227024567837,
+          "error": 0.0010036526192926665,
+          "baselineError": 0.024799483242881087,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.16783207848000858,
+          "observed": 0.17139480835585033,
+          "error": 0.003562729875841747,
+          "baselineError": 0.04337694513270912,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "type": "sensor",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.002803115578947496,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.18048115303108547,
+          "observed": 0.18055614659416214,
+          "error": 0.00007499356307666405,
+          "baselineError": 0.010712182531215197,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.17118406418505927,
+          "observed": 0.17140973599859774,
+          "error": 0.00022567181353846943,
+          "baselineError": 0.019858593126779595,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1558207766091114,
+          "observed": 0.1564461358669862,
+          "error": 0.0006253592578747968,
+          "baselineError": 0.03482219325839114,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "type": "asymmetric",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0011717858438104745,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.14057395621196056,
+          "observed": 0.14084642356695581,
+          "error": 0.0002724673549952539,
+          "baselineError": 0.011333100475635655,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.1303489621117387,
+          "observed": 0.1312514448538549,
+          "error": 0.0009024827421162118,
+          "baselineError": 0.02092807918873657,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.11274103747563749,
+          "observed": 0.11588101667944864,
+          "error": 0.0031399792038111496,
+          "baselineError": 0.03629850736314283,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "type": "memory",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0007078593284084722,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.1438865171012831,
+          "observed": -0.1435295852369979,
+          "error": 0.00035693186428520374,
+          "baselineError": 0.03312008740730474,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.16650655336543954,
+          "observed": -0.16520579131589438,
+          "error": 0.0013007620495451566,
+          "baselineError": 0.054796293486201214,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.1835922386243788,
+          "observed": -0.1776735849616015,
+          "error": 0.005918653662777301,
+          "baselineError": 0.06726408713190832,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.09939430310634169,
+          "observed": 0.09939716580725222,
+          "error": 0.0000028627009105303136,
+          "baselineError": 0.0000028627009105303136,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.24975983004815933,
+          "observed": -0.24781547138521043,
+          "error": 0.0019443586629488974,
+          "baselineError": 0.08220122464067067,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "type": "diffusion",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0016502322548343773,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.22698785365125695,
+          "observed": 0.227235919798938,
+          "error": 0.00024806614768105306,
+          "baselineError": 0.016635759863453087,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.21257083101641033,
+          "observed": 0.21341026433663862,
+          "error": 0.0008394333202282889,
+          "baselineError": 0.030461415325752472,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.18851560961086322,
+          "observed": 0.19150614366613983,
+          "error": 0.0029905340552766058,
+          "baselineError": 0.05236553599625127,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.48736771844163895,
+          "observed": 0.4873733619699032,
+          "error": 0.000005643528264265285,
+          "baselineError": 0.000005643528264265285,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.3188562465246155,
+          "observed": 0.3201132101943101,
+          "error": 0.0012569636696945774,
+          "baselineError": 0.045694309299276537,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "type": "leakage",
+      "scaling": false,
+      "passiveRejected": false,
+      "selected": 3,
+      "devMaxError": 0.0007580195715363031,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.07970732804594147,
+          "observed": 0.0798518205157067,
+          "error": 0.00014449246976523666,
+          "baselineError": 0.013392325610070338,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.06849278782980012,
+          "observed": 0.06888322469306994,
+          "error": 0.00039043686326982463,
+          "baselineError": 0.0243609214327071,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.05103406612503225,
+          "observed": 0.05199840734879806,
+          "error": 0.0009643412237658119,
+          "baselineError": 0.04124573877697898,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.24012489843930143,
+          "observed": 0.24011332279491984,
+          "error": 0.000011575644381589534,
+          "baselineError": 0.000011575644381589534,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.10273918174470018,
+          "observed": 0.10328724882967823,
+          "error": 0.0005480670849780517,
+          "baselineError": 0.03657897035898734,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "type": "wave",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.006694517091142993,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.2967438337667528,
+          "observed": 0.31528531933209686,
+          "error": 0.018541485565344074,
+          "baselineError": 0.04919767651438062,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.13888972148872436,
+          "observed": 0.21400871258349913,
+          "error": 0.07511899109477477,
+          "baselineError": 0.05207893023421711,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.3321671832912372,
+          "observed": -0.055273762957234886,
+          "error": 0.27689342033400227,
+          "baselineError": 0.32136140577495115,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": -0.9010451279384424,
+          "observed": -0.90105392275547,
+          "error": 0.000008794817027646396,
+          "baselineError": 0.000008794817027646396,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.20833458223308654,
+          "observed": 0.32104007876604274,
+          "error": 0.1127054965329562,
+          "baselineError": 0.07809138546053163,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "type": "circulation",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0016163669258165425,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.027249446456609937,
+          "observed": 0.023038721446239776,
+          "error": 0.0042107250103701616,
+          "baselineError": 0.009307478395126826,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.060760148064370294,
+          "observed": 0.037130375393035125,
+          "error": 0.02362977267133517,
+          "baselineError": 0.023399132341922174,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.32053260986324794,
+          "observed": 0.07289894191691242,
+          "error": 0.2476336679463355,
+          "baselineError": 0.059167698865799465,
+          "passed": false,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.035835851000820436,
+          "observed": 0.03582983701114602,
+          "error": 0.000006013989674417963,
+          "baselineError": 0.000006013989674417963,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": 0.09114022209655544,
+          "observed": 0.055687171081067854,
+          "error": 0.03545305101548758,
+          "baselineError": 0.03509030650439843,
+          "passed": false,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "type": "cubic",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.001009411528849341,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.16252380081829715,
+          "observed": 0.16282810093105443,
+          "error": 0.0003043001127572831,
+          "baselineError": 0.010146490943549358,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.15349742490505697,
+          "observed": 0.1544941943178538,
+          "error": 0.000996769412796833,
+          "baselineError": 0.01848039755674999,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.13804283127036032,
+          "observed": 0.14131834193985007,
+          "error": 0.0032755106694897507,
+          "baselineError": 0.031656249934753716,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "type": "sensor",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 2,
+      "devMaxError": 0.00022746096752881972,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.18336252661584962,
+          "observed": 0.18379459774369877,
+          "error": 0.000432071127849154,
+          "baselineError": 0.01218663156446087,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.17240995708210083,
+          "observed": 0.17368382242920496,
+          "error": 0.0012738653471041361,
+          "baselineError": 0.02229740687895468,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1537079507908575,
+          "observed": 0.15787647856031228,
+          "error": 0.004168527769454783,
+          "baselineError": 0.03810475074784736,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "type": "asymmetric",
+      "scaling": true,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.0011187968406063953,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": 0.16279458405844363,
+          "observed": 0.1630203651205124,
+          "error": 0.00022578106206877502,
+          "baselineError": 0.014378095702333393,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": 0.15038220063608154,
+          "observed": 0.15116310304420055,
+          "error": 0.0007809024081190108,
+          "baselineError": 0.026235357778645246,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": 0.1298056354411074,
+          "observed": 0.1326135924278972,
+          "error": 0.002807956986789789,
+          "baselineError": 0.04478486839494861,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "type": "memory",
+      "scaling": false,
+      "passiveRejected": true,
+      "selected": 3,
+      "devMaxError": 0.000807452927096039,
+      "val": [
+        {
+          "a": 1,
+          "t": 2.25,
+          "y": -0.13681162508936262,
+          "observed": -0.13657172597403364,
+          "error": 0.00023989911532898422,
+          "baselineError": 0.03676976525532423,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 2.5,
+          "y": -0.16326165103461218,
+          "observed": -0.1623311940680575,
+          "error": 0.0009304569665546936,
+          "baselineError": 0.06252923334934808,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1,
+          "t": 3,
+          "y": -0.18652662460617073,
+          "observed": -0.18211486650431385,
+          "error": 0.004411758101856872,
+          "baselineError": 0.08231290578560445,
+          "passed": true,
+          "baselinePassed": false
+        },
+        {
+          "a": 1.5,
+          "t": 1.25,
+          "y": 0.11461285302212937,
+          "observed": 0.11463796234186974,
+          "error": 0.000025109319740368452,
+          "baselineError": 0.000025109319740368452,
+          "passed": true,
+          "baselinePassed": true
+        },
+        {
+          "a": 1.5,
+          "t": 2.5,
+          "y": -0.24489247655191826,
+          "observed": -0.2435067907076875,
+          "error": 0.0013856858442307662,
+          "baselineError": 0.09380384962962338,
+          "passed": true,
+          "baselinePassed": false
+        }
+      ]
+    }
+  ],
+  "exampleLedger": {
+    "id": 2,
+    "type": "wave",
+    "obs": [
+      {
+        "a": 1,
+        "t": 0,
+        "y": 1.0000120626231888,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "time-series"
+      },
+      {
+        "a": 1,
+        "t": 0.25,
+        "y": 0.8076175365554558,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "time-series"
+      },
+      {
+        "a": 1,
+        "t": 0.5,
+        "y": 0.32486599191643467,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "time-series"
+      },
+      {
+        "a": 1,
+        "t": 0.75,
+        "y": -0.23644221544134306,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "time-series"
+      },
+      {
+        "a": 1,
+        "t": 1,
+        "y": -0.651406095040615,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "time-series"
+      },
+      {
+        "a": 1,
+        "t": 1.25,
+        "y": -0.7756690909658461,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "time-series"
+      },
+      {
+        "a": 1,
+        "t": 1.5,
+        "y": -0.5962014535404271,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "time-series"
+      },
+      {
+        "a": 1,
+        "t": 1.75,
+        "y": -0.2219732507216823,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "time-series"
+      },
+      {
+        "a": 1,
+        "t": 2,
+        "y": 0.17558354884347924,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "time-series"
+      },
+      {
+        "a": 2,
+        "t": 0,
+        "y": 1.9999980566905207,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "scaling"
+      },
+      {
+        "a": -1,
+        "t": 0,
+        "y": -0.9999977762188715,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "parity"
+      },
+      {
+        "a": 2,
+        "t": 0.5,
+        "y": 0.6497076463364704,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "scaling"
+      },
+      {
+        "a": -1,
+        "t": 0.5,
+        "y": -0.32485195489716884,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "parity"
+      },
+      {
+        "a": 2,
+        "t": 1,
+        "y": -1.3028340954687534,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "scaling"
+      },
+      {
+        "a": -1,
+        "t": 1,
+        "y": 0.651399215348677,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "parity"
+      },
+      {
+        "a": 2,
+        "t": 2,
+        "y": 0.3511918456576448,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "scaling"
+      },
+      {
+        "a": -1,
+        "t": 2,
+        "y": -0.17559842010470153,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "parity"
+      },
+      {
+        "a": 1,
+        "t": 2.25,
+        "y": 0.44098774539699753,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "frozen forecast"
+      },
+      {
+        "a": 1,
+        "t": 2.5,
+        "y": 0.49582640162942326,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "frozen forecast"
+      },
+      {
+        "a": 1,
+        "t": 3,
+        "y": 0.12202676119781071,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "frozen forecast"
+      },
+      {
+        "a": 1.5,
+        "t": 1.25,
+        "y": -1.1635126508352656,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "frozen forecast"
+      },
+      {
+        "a": 1.5,
+        "t": 2.5,
+        "y": 0.743715549083025,
+        "error": 0.0000201,
+        "cost": 1,
+        "purpose": "frozen forecast"
+      }
+    ],
+    "events": [
+      {
+        "division": "PHYSICS",
+        "kind": "necessary-condition",
+        "scaling": false,
+        "passiveRejected": true,
+        "tests": [
+          {
+            "t": 0,
+            "scale": -0.00002606855585685075,
+            "odd": 0.000014286404317220835,
+            "scaleRejected": false,
+            "oddRejected": false
+          },
+          {
+            "t": 0.5,
+            "scale": -0.000024337496398962877,
+            "odd": 0.00001403701926583345,
+            "scaleRejected": false,
+            "oddRejected": false
+          },
+          {
+            "t": 1,
+            "scale": -0.000021905387523446507,
+            "odd": -0.00000687969193802207,
+            "scaleRejected": false,
+            "oddRejected": false
+          },
+          {
+            "t": 2,
+            "scale": 0.000024747970686300746,
+            "odd": -0.00001487126122229343,
+            "scaleRejected": false,
+            "oddRejected": false
+          }
+        ],
+        "witness": [
+          {
+            "order": 0,
+            "i": 3,
+            "value": -0.23644221544134306,
+            "bound": 0.0000201
+          },
+          {
+            "order": 0,
+            "i": 4,
+            "value": -0.651406095040615,
+            "bound": 0.0000201
+          },
+          {
+            "order": 0,
+            "i": 5,
+            "value": -0.7756690909658461,
+            "bound": 0.0000201
+          },
+          {
+            "order": 0,
+            "i": 6,
+            "value": -0.5962014535404271,
+            "bound": 0.0000201
+          },
+          {
+            "order": 0,
+            "i": 7,
+            "value": -0.2219732507216823,
+            "bound": 0.0000201
+          },
+          {
+            "order": 1,
+            "i": 5,
+            "value": -0.17946763742541905,
+            "bound": 0.0000402
+          },
+          {
+            "order": 1,
+            "i": 6,
+            "value": -0.3742282028187448,
+            "bound": 0.0000402
+          },
+          {
+            "order": 1,
+            "i": 7,
+            "value": -0.39755679956516154,
+            "bound": 0.0000402
+          },
+          {
+            "order": 2,
+            "i": 0,
+            "value": -0.2903570185712881,
+            "bound": 0.0000804
+          },
+          {
+            "order": 2,
+            "i": 1,
+            "value": -0.07855666271875666,
+            "bound": 0.0000804
+          },
+          {
+            "order": 3,
+            "i": 0,
+            "value": -0.21180035585253143,
+            "bound": 0.0001608
+          },
+          {
+            "order": 3,
+            "i": 1,
+            "value": -0.22490099047726247,
+            "bound": 0.0001608
+          },
+          {
+            "order": 3,
+            "i": 2,
+            "value": -0.14435655591553498,
+            "bound": 0.0001608
+          },
+          {
+            "order": 3,
+            "i": 3,
+            "value": -0.013029749676609415,
+            "bound": 0.0001608
+          },
+          {
+            "order": 4,
+            "i": 1,
+            "value": -0.0805444345617275,
+            "bound": 0.0003216
+          },
+          {
+            "order": 4,
+            "i": 2,
+            "value": -0.13132680623892556,
+            "bound": 0.0003216
+          },
+          {
+            "order": 4,
+            "i": 3,
+            "value": -0.12199981763393386,
+            "bound": 0.0003216
+          },
+          {
+            "order": 4,
+            "i": 4,
+            "value": -0.06246190068958457,
+            "bound": 0.0003216
+          },
+          {
+            "order": 5,
+            "i": 2,
+            "value": -0.009326988604991704,
+            "bound": 0.0006432
+          },
+          {
+            "order": 5,
+            "i": 3,
+            "value": -0.05953791694434929,
+            "bound": 0.0006432
+          },
+          {
+            "order": 7,
+            "i": 0,
+            "value": -0.0172466627729293,
+            "bound": 0.0025728
+          },
+          {
+            "order": 8,
+            "i": 0,
+            "value": -0.027145094715761486,
+            "bound": 0.0051456
+          }
+        ],
+        "convex": [
+          1
+        ]
+      },
+      {
+        "division": "OBSERVER",
+        "kind": "scope",
+        "claim": "linear symmetric passive relaxation rejected under stated assumptions",
+        "unresolved": [
+          "microscopic law",
+          "global geometry",
+          "unique interior"
+        ]
+      },
+      {
+        "division": "DISCOVERY",
+        "kind": "holdout",
+        "candidates": [
+          {
+            "p": 2,
+            "score": 0.047643579482481796,
+            "c": [
+              1.5212543303765682,
+              -0.9024732938682425
+            ]
+          },
+          {
+            "p": 3,
+            "score": 0.05131487972358287,
+            "c": [
+              0.6230151355257736,
+              0.46258974381232376,
+              -0.8105404700405388
+            ]
+          },
+          {
+            "p": 1,
+            "score": 0.5062877568851031,
+            "c": [
+              0.7447720077192359
+            ]
+          }
+        ],
+        "chosen": [
+          1.5150286925827305,
+          -0.8898217575568873
+        ],
+        "devMaxError": 0.047643579482481796,
+        "predictions": [
+          {
+            "a": 1,
+            "t": 2.25,
+            "y": 0.46353074253115534
+          },
+          {
+            "a": 1,
+            "t": 2.5,
+            "y": 0.5460243127988983
+          },
+          {
+            "a": 1,
+            "t": 3,
+            "y": 0.14254347002229667
+          },
+          {
+            "a": 1.5,
+            "t": 1.25,
+            "y": -1.1635036364487692
+          },
+          {
+            "a": 1.5,
+            "t": 2.5,
+            "y": 0.8190364691983474
+          }
+        ]
+      },
+      {
+        "division": "MATTER",
+        "kind": "simulated-validation",
+        "physical": false,
+        "results": [
+          {
+            "a": 1,
+            "t": 2.25,
+            "y": 0.46353074253115534,
+            "observed": 0.44098774539699753,
+            "error": 0.022542997134157805,
+            "baselineError": 0.2654041965535183,
+            "passed": false,
+            "baselinePassed": false
+          },
+          {
+            "a": 1,
+            "t": 2.5,
+            "y": 0.5460243127988983,
+            "observed": 0.49582640162942326,
+            "error": 0.05019791116947503,
+            "baselineError": 0.320242852785944,
+            "passed": false,
+            "baselinePassed": false
+          },
+          {
+            "a": 1,
+            "t": 3,
+            "y": 0.14254347002229667,
+            "observed": 0.12202676119781071,
+            "error": 0.02051670882448596,
+            "baselineError": 0.05355678764566853,
+            "passed": false,
+            "baselinePassed": false
+          },
+          {
+            "a": 1.5,
+            "t": 1.25,
+            "y": -1.1635036364487692,
+            "observed": -1.1635126508352656,
+            "error": 0.000009014386496364324,
+            "baselineError": 0.000009014386496364324,
+            "passed": true,
+            "baselinePassed": true
+          },
+          {
+            "a": 1.5,
+            "t": 2.5,
+            "y": 0.8190364691983474,
+            "observed": 0.743715549083025,
+            "error": 0.07532092011532243,
+            "baselineError": 0.4803402258178061,
+            "passed": false,
+            "baselinePassed": false
+          }
+        ]
+      },
+      {
+        "division": "GEOMETRY",
+        "kind": "gate",
+        "global": "unresolved",
+        "localDimension": "not inferred; linear symmetric dynamics not independently established"
+      },
+      {
+        "division": "HOLOGRAPHY",
+        "kind": "scope",
+        "publishedReplication": false
+      }
+    ],
+    "scaling": false,
+    "passiveRejected": true,
+    "selected": 2,
+    "devMaxError": 0.047643579482481796,
+    "val": [
+      {
+        "a": 1,
+        "t": 2.25,
+        "y": 0.46353074253115534,
+        "observed": 0.44098774539699753,
+        "error": 0.022542997134157805,
+        "baselineError": 0.2654041965535183,
+        "passed": false,
+        "baselinePassed": false
+      },
+      {
+        "a": 1,
+        "t": 2.5,
+        "y": 0.5460243127988983,
+        "observed": 0.49582640162942326,
+        "error": 0.05019791116947503,
+        "baselineError": 0.320242852785944,
+        "passed": false,
+        "baselinePassed": false
+      },
+      {
+        "a": 1,
+        "t": 3,
+        "y": 0.14254347002229667,
+        "observed": 0.12202676119781071,
+        "error": 0.02051670882448596,
+        "baselineError": 0.05355678764566853,
+        "passed": false,
+        "baselinePassed": false
+      },
+      {
+        "a": 1.5,
+        "t": 1.25,
+        "y": -1.1635036364487692,
+        "observed": -1.1635126508352656,
+        "error": 0.000009014386496364324,
+        "baselineError": 0.000009014386496364324,
+        "passed": true,
+        "baselinePassed": true
+      },
+      {
+        "a": 1.5,
+        "t": 2.5,
+        "y": 0.8190364691983474,
+        "observed": 0.743715549083025,
+        "error": 0.07532092011532243,
+        "baselineError": 0.4803402258178061,
+        "passed": false,
+        "baselinePassed": false
+      }
+    ]
+  }
+}
