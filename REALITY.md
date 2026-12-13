@@ -71,3 +71,7 @@ See [SCIENTIFIC_ARCHITECTURE.md](SCIENTIFIC_ARCHITECTURE.md) for the integrated 
 ## THEORY 001–002 — Effective equation generation
 
 [Research record](theory/README.md). Separate hidden generator and instrument-only investigator; sparse polynomial, sinusoidal and transformed-readout recurrences; 780-reading budget; whole-trajectory holdouts and a distinguishing intervention. V2 retains 51/64 fresh authored cases versus V1 40/64. The time-switching family remains unresolved. Memory requirements are conditional on the tested grammar, not evidence of a unique hidden ontology. [Integration replay](research/results/theory-integration-001.json).
+
+## HOLOS IDENTIFIABILITY — conditional geometry
+
+[IDENTIFIABILITY 001–002](research/024-identifiability.md) separates predictive theory discovery from geometric bounds over compatible systems. In an eight-block ring/torus family, unprobed blocks remain invisible to observed ports; known block families and calibrated local resolvents give conditional global intrinsic spectral-dimension intervals. All 12,288 enumerated interval checks contain truth, but the four-reading separation-aware policy is equivalent to a fixed best-frequency distinct-port policy. Joint LP spectral-ratio bounds narrow all eight tested global-resolvent intervals by 11.1–74.6%, with all truths covered; many remain wide. Global and local measures are not interchangeable. Unknown-law independent scoring remains pending; the frozen THEORY engines have not been retuned.
