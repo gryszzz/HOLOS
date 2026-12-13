@@ -19,6 +19,14 @@ test('generic partition and refinement', () => {
 test('known eight-block family: hub degeneracy and minimal refinement', () => {
   const r = calc.run();
   assert(r.certificates.every(c=>c.positive));
+  for (const c of r.certificates) {
+    assert(BigInt(c.decay.numerator) < BigInt(c.decay.denominator));
+    assert.equal(c.decay.strictlyBelowOne, true);
+    assert.equal(c.decay.approximate, Number(c.decay.numerator)/Number(c.decay.denominator));
+  }
+  assert.throws(()=>calc.separationCertificate(0,10));
+  assert.throws(()=>calc.separationCertificate(-1,10));
+  assert.throws(()=>calc.separationCertificate(1,0));
   assert.equal(r.schedules.fixed[1].largestCell,256);
   assert.equal(r.schedules.fixed[5].cellCount,16);
   assert.equal(r.schedules.full[9].cellCount,256);
