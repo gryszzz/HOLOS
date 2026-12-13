@@ -65,8 +65,10 @@ function session(backend,budget){
  ledger.push({request:q,cost,status:"ok",raw});return raw;
  }
  function calibrate(){
+ assert(!closed,"session closed");assert(budget-used>=6*backend.ports.length,"insufficient calibration budget");cal.clear();try{
  for(let channel of ["dc","i","q"]){let a=acquire({kind:"reference",read:backend.ports.slice(),channel,value:-.5}),b=acquire({kind:"reference",read:backend.ports.slice(),channel,value:.5});for(let i=0;i<a.length;i++){let gain=b[i].value-a[i].value,offset=(a[i].value+b[i].value)/2,ge=2*backend.error,oe=backend.error;assert(gain-ge>0,"unresolved calibration gain");cal.set(a[i].port+":"+channel,{gain,offset,ge,oe})}}
  return [...cal.entries()].map(([channel,v])=>({channel,...v}));
+ }catch(e){cal.clear();closed=true;throw e}
  }
  function corrected(q){
  assert(q.kind!=="reference","use calibrate");assert(q.read.every(p=>(q.kind==="ac"?["i","q"]:["dc"]).every(c=>cal.has(p+":"+c))),"calibration required");
