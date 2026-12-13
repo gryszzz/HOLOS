@@ -1,0 +1,398 @@
+{
+  "schema": "holos.refinement-replay.v1",
+  "scope": "exact reproduction of existing fixed and separation-aware policies; finite compatible sets, not noisy equivalence partitions",
+  "results": [
+    {
+      "policy": "active",
+      "s": 0.3,
+      "error": 0.003643713646938825,
+      "guaranteedDistinct": true,
+      "stages": [
+        {
+          "hiddenPorts": 1,
+          "compatibleSizeHistogram": {
+            "128": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.759960115909492,
+          "meanResolved": 1
+        },
+        {
+          "hiddenPorts": 2,
+          "compatibleSizeHistogram": {
+            "64": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.5760432871689878,
+          "meanResolved": 2
+        },
+        {
+          "hiddenPorts": 3,
+          "compatibleSizeHistogram": {
+            "32": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.435860931160428,
+          "meanResolved": 3
+        },
+        {
+          "hiddenPorts": 4,
+          "compatibleSizeHistogram": {
+            "16": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.32446915302080304,
+          "meanResolved": 4
+        }
+      ]
+    },
+    {
+      "policy": "fixed",
+      "s": 0.1,
+      "error": 0.003643713646938825,
+      "guaranteedDistinct": true,
+      "stages": [
+        {
+          "hiddenPorts": 1,
+          "compatibleSizeHistogram": {
+            "128": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.759960115909492,
+          "meanResolved": 1
+        },
+        {
+          "hiddenPorts": 2,
+          "compatibleSizeHistogram": {
+            "64": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.5760432871689878,
+          "meanResolved": 2
+        },
+        {
+          "hiddenPorts": 3,
+          "compatibleSizeHistogram": {
+            "32": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.435860931160428,
+          "meanResolved": 3
+        },
+        {
+          "hiddenPorts": 4,
+          "compatibleSizeHistogram": {
+            "16": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.32446915302080304,
+          "meanResolved": 4
+        }
+      ]
+    },
+    {
+      "policy": "active",
+      "s": 0.3,
+      "error": 0.0145748545877553,
+      "guaranteedDistinct": true,
+      "stages": [
+        {
+          "hiddenPorts": 1,
+          "compatibleSizeHistogram": {
+            "128": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.759960115909492,
+          "meanResolved": 1
+        },
+        {
+          "hiddenPorts": 2,
+          "compatibleSizeHistogram": {
+            "64": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.5760432871689878,
+          "meanResolved": 2
+        },
+        {
+          "hiddenPorts": 3,
+          "compatibleSizeHistogram": {
+            "32": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.435860931160428,
+          "meanResolved": 3
+        },
+        {
+          "hiddenPorts": 4,
+          "compatibleSizeHistogram": {
+            "16": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.32446915302080304,
+          "meanResolved": 4
+        }
+      ]
+    },
+    {
+      "policy": "fixed",
+      "s": 0.1,
+      "error": 0.0145748545877553,
+      "guaranteedDistinct": true,
+      "stages": [
+        {
+          "hiddenPorts": 1,
+          "compatibleSizeHistogram": {
+            "128": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.759960115909492,
+          "meanResolved": 1
+        },
+        {
+          "hiddenPorts": 2,
+          "compatibleSizeHistogram": {
+            "64": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.5760432871689878,
+          "meanResolved": 2
+        },
+        {
+          "hiddenPorts": 3,
+          "compatibleSizeHistogram": {
+            "32": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.435860931160428,
+          "meanResolved": 3
+        },
+        {
+          "hiddenPorts": 4,
+          "compatibleSizeHistogram": {
+            "16": 256
+          },
+          "coverage": 256,
+          "meanWidth": 0.32446915302080304,
+          "meanResolved": 4
+        }
+      ]
+    },
+    {
+      "policy": "active",
+      "s": 0.3,
+      "error": 0.027327852352041184,
+      "guaranteedDistinct": false,
+      "stages": [
+        {
+          "hiddenPorts": 1,
+          "compatibleSizeHistogram": {
+            "128": 169,
+            "256": 87
+          },
+          "coverage": 256,
+          "meanWidth": 0.8460594979117904,
+          "meanResolved": 0.66015625
+        },
+        {
+          "hiddenPorts": 2,
+          "compatibleSizeHistogram": {
+            "64": 109,
+            "128": 115,
+            "256": 32
+          },
+          "coverage": 256,
+          "meanWidth": 0.714667315252656,
+          "meanResolved": 1.30078125
+        },
+        {
+          "hiddenPorts": 3,
+          "compatibleSizeHistogram": {
+            "32": 74,
+            "64": 110,
+            "128": 62,
+            "256": 10
+          },
+          "coverage": 256,
+          "meanWidth": 0.597960893627945,
+          "meanResolved": 1.96875
+        },
+        {
+          "hiddenPorts": 4,
+          "compatibleSizeHistogram": {
+            "16": 56,
+            "32": 91,
+            "64": 73,
+            "128": 31,
+            "256": 5
+          },
+          "coverage": 256,
+          "meanWidth": 0.499902885995157,
+          "meanResolved": 2.6328125
+        }
+      ]
+    },
+    {
+      "policy": "fixed",
+      "s": 0.1,
+      "error": 0.027327852352041184,
+      "guaranteedDistinct": false,
+      "stages": [
+        {
+          "hiddenPorts": 1,
+          "compatibleSizeHistogram": {
+            "128": 154,
+            "256": 102
+          },
+          "coverage": 256,
+          "meanWidth": 0.8616423982577088,
+          "meanResolved": 0.6015625
+        },
+        {
+          "hiddenPorts": 2,
+          "compatibleSizeHistogram": {
+            "64": 95,
+            "128": 119,
+            "256": 42
+          },
+          "coverage": 256,
+          "meanWidth": 0.7329301075973214,
+          "meanResolved": 1.20703125
+        },
+        {
+          "hiddenPorts": 3,
+          "compatibleSizeHistogram": {
+            "32": 59,
+            "64": 109,
+            "128": 70,
+            "256": 18
+          },
+          "coverage": 256,
+          "meanWidth": 0.6212479274121117,
+          "meanResolved": 1.81640625
+        },
+        {
+          "hiddenPorts": 4,
+          "compatibleSizeHistogram": {
+            "16": 44,
+            "32": 84,
+            "64": 76,
+            "128": 42,
+            "256": 10
+          },
+          "coverage": 256,
+          "meanWidth": 0.5266290918624308,
+          "meanResolved": 2.4296875
+        }
+      ]
+    },
+    {
+      "policy": "active",
+      "s": 0.3,
+      "error": 0.07287427293877649,
+      "guaranteedDistinct": false,
+      "stages": [
+        {
+          "hiddenPorts": 1,
+          "compatibleSizeHistogram": {
+            "128": 70,
+            "256": 186
+          },
+          "coverage": 256,
+          "meanWidth": 0.9439116268568191,
+          "meanResolved": 0.2734375
+        },
+        {
+          "hiddenPorts": 2,
+          "compatibleSizeHistogram": {
+            "64": 17,
+            "128": 98,
+            "256": 141
+          },
+          "coverage": 256,
+          "meanWidth": 0.8862508699367763,
+          "meanResolved": 0.515625
+        },
+        {
+          "hiddenPorts": 3,
+          "compatibleSizeHistogram": {
+            "32": 3,
+            "64": 37,
+            "128": 110,
+            "256": 106
+          },
+          "coverage": 256,
+          "meanWidth": 0.8325691553544017,
+          "meanResolved": 0.75390625
+        },
+        {
+          "hiddenPorts": 4,
+          "compatibleSizeHistogram": {
+            "16": 1,
+            "32": 14,
+            "64": 56,
+            "128": 99,
+            "256": 86
+          },
+          "coverage": 256,
+          "meanWidth": 0.776650580781848,
+          "meanResolved": 1.00390625
+        }
+      ]
+    },
+    {
+      "policy": "fixed",
+      "s": 0.1,
+      "error": 0.07287427293877649,
+      "guaranteedDistinct": false,
+      "stages": [
+        {
+          "hiddenPorts": 1,
+          "compatibleSizeHistogram": {
+            "128": 64,
+            "256": 192
+          },
+          "coverage": 256,
+          "meanWidth": 0.9462201336581607,
+          "meanResolved": 0.25
+        },
+        {
+          "hiddenPorts": 2,
+          "compatibleSizeHistogram": {
+            "64": 15,
+            "128": 89,
+            "256": 152
+          },
+          "coverage": 256,
+          "meanWidth": 0.8945697635503976,
+          "meanResolved": 0.46484375
+        },
+        {
+          "hiddenPorts": 3,
+          "compatibleSizeHistogram": {
+            "32": 2,
+            "64": 33,
+            "128": 106,
+            "256": 115
+          },
+          "coverage": 256,
+          "meanWidth": 0.8400763478189032,
+          "meanResolved": 0.6953125
+        },
+        {
+          "hiddenPorts": 4,
+          "compatibleSizeHistogram": {
+            "16": 1,
+            "32": 10,
+            "64": 51,
+            "128": 101,
+            "256": 93
+          },
+          "coverage": 256,
+          "meanWidth": 0.7872102561794311,
+          "meanResolved": 0.92578125
+        }
+      ]
+    }
+  ]
+}
