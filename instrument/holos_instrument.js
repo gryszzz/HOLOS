@@ -4,26 +4,28 @@ const LIMITS=Object.freeze({maxV:.5,maxHz:2000,minHz:10,maxSeconds:.05,maxPorts:
 const EPS=1e-8;
 function assert(x,msg){if(!x)throw Error(msg)}
 const finite=Number.isFinite;
+const clone=x=>JSON.parse(JSON.stringify(x));
 function uniquePorts(ports,known){assert(Array.isArray(ports)&&ports.length>0&&new Set(ports).size===ports.length&&ports.every(p=>known.includes(p)),"invalid ports")}
 function validate(q,known){
  assert(q&&["pulse","ac","reference"].includes(q.kind),"unknown experiment");
  uniquePorts(q.read,known);
- if(q.kind==="reference"){assert(["dc","i","q"].includes(q.channel)&&[-.5,.5].includes(q.value),"invalid reference");return q.read.length}
- assert(Array.isArray(q.drives)&&q.drives.length>0,"missing drives");
+ if(q.kind==="reference"){assert(["dc","i","q"].includes(q.channel)&&[-.5,0,.5].includes(q.value),"invalid reference");return q.read.length}
+ assert(Array.isArray(q.drives)&&q.drives.length>0&&Array.from(q.drives).every(d=>d&&typeof d==="object"),"missing drives");
  uniquePorts(q.drives.map(d=>d.port),known);
  assert(q.drives.every(d=>finite(d.v)&&Math.abs(d.v)<=LIMITS.maxV),"drive amplitude limit");
  if(q.kind==="ac"){assert(finite(q.hz)&&q.hz>=LIMITS.minHz&&q.hz<=LIMITS.maxHz,"frequency limit");return 2*q.read.length}
- assert(Array.isArray(q.times)&&q.times.length>0&&q.times.length<=LIMITS.maxSamples&&q.times.every((t,i)=>finite(t)&&t>=0&&t<=LIMITS.maxSeconds&&(!i||t>q.times[i-1])),"invalid sample times");
+ assert(Array.isArray(q.times)&&q.times.length>0&&q.times.length<=LIMITS.maxSamples&&Array.from(q.times).every((t,i)=>finite(t)&&t>=0&&t<=LIMITS.maxSeconds&&(!i||t>q.times[i-1])),"invalid sample times");
  assert(q.drives.every(d=>finite(d.start)&&finite(d.stop)&&d.start>=0&&d.stop>d.start&&d.stop<=LIMITS.maxSeconds),"invalid pulse");
  return q.times.length*q.read.length;
 }
 function solve(A,b){let M=A.map((r,i)=>[...r,b[i]]),n=b.length;for(let i=0;i<n;i++){let p=i;for(let j=i+1;j<n;j++)if(Math.abs(M[j][i])>Math.abs(M[p][i]))p=j;assert(Math.abs(M[p][i])>1e-14,"singular matrix");[M[i],M[p]]=[M[p],M[i]];let z=M[i][i];for(let k=i;k<=n;k++)M[i][k]/=z;for(let j=0;j<n;j++)if(j!==i){let f=M[j][i];for(let k=i;k<=n;k++)M[j][k]-=f*M[i][k]}}return M.map(r=>r[n])}
 function rng(s){return()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return(s+.5)/4294967296}}
-function fixture(seed,n=12,ports=[0,3,6,9]){
+function fixture(seed,n=12,ports=Array.from({length:Math.min(4,n)},(_,i)=>Math.floor(i*n/Math.min(4,n)))){
+ assert(Number.isSafeInteger(n)&&n>=1&&n<=128&&Array.isArray(ports)&&ports.length>0&&ports.length<=LIMITS.maxPorts&&new Set(ports).size===ports.length&&Array.from(ports).every(p=>Number.isInteger(p)&&p>=0&&p<n),"invalid fixture");
  const r=rng(seed),G=Array.from({length:n},()=>Array(n).fill(0)),C=Array.from({length:n},()=>100e-9*(.8+.4*r())),g=1/10000;
  const edge=(i,j,k)=>{G[i][i]+=k;G[j][j]+=k;G[i][j]-=k;G[j][i]-=k};
  for(let i=0;i<n;i++){G[i][i]+=1/100000;if(n>1)edge(i,(i+1)%n,(.6+.8*r())/10000)}
- if(n>4)for(let i=0;i<n/2;i++)edge(i,i+Math.floor(n/2),(.2+.2*r())/10000);
+ if(n>4)for(let i=0;i<Math.floor(n/2);i++)edge(i,i+Math.floor(n/2),(.2+.2*r())/10000);
  for(let i of ports)G[i][i]+=g;
  return{G,C,g,ports,ids:ports.map((_,i)=>"P"+i)};
 }
@@ -56,27 +58,29 @@ function session(backend,budget){
  assert(backend&&Array.isArray(backend.ports)&&backend.ports.length>0&&backend.ports.length<=LIMITS.maxPorts&&new Set(backend.ports).size===backend.ports.length&&finite(backend.error)&&backend.error>=0&&typeof backend.acquire==="function","invalid backend");
  assert(Number.isSafeInteger(budget)&&budget>0,"invalid budget");
  let used=0,ledger=[],cal=new Map(),closed=false;
+ const ports=Object.freeze(backend.ports.slice()),error=backend.error,kind=backend.kind;
  function acquire(q){
- assert(!closed,"session closed");let cost=validate(q,backend.ports);assert(used+cost<=budget,"budget exceeded");used+=cost;
- let raw;try{raw=backend.acquire(q);
+ assert(!closed,"session closed");let cost=validate(q,ports);q=clone(q);assert(used+cost<=budget,"budget exceeded");used+=cost;
+ let raw;try{raw=backend.acquire(clone(q));
  let expected=q.kind==="reference"?q.read.map(port=>({port,channel:q.channel})):q.kind==="ac"?q.read.flatMap(port=>[{port,channel:"i"},{port,channel:"q"}]):q.times.flatMap(time=>q.read.map(port=>({port,channel:"dc",time})));
- assert(Array.isArray(raw)&&raw.length===cost&&raw.every((v,i)=>finite(v.value)&&v.port===expected[i].port&&v.channel===expected[i].channel&&v.time===expected[i].time),"invalid instrument response");
+ assert(Array.isArray(raw)&&raw.length===cost&&Array.from(raw).every((v,i)=>v&&finite(v.value)&&v.port===expected[i].port&&v.channel===expected[i].channel&&v.time===expected[i].time),"invalid instrument response");
  }catch(e){closed=true;ledger.push({request:q,cost,status:"failed",reason:String(e)});throw e}
- ledger.push({request:q,cost,status:"ok",raw});return raw;
+ raw=clone(raw);ledger.push({request:q,cost,status:"ok",raw:clone(raw)});return raw;
  }
  function calibrate(){
- assert(!closed,"session closed");assert(budget-used>=6*backend.ports.length,"insufficient calibration budget");cal.clear();try{
- for(let channel of ["dc","i","q"]){let a=acquire({kind:"reference",read:backend.ports.slice(),channel,value:-.5}),b=acquire({kind:"reference",read:backend.ports.slice(),channel,value:.5});for(let i=0;i<a.length;i++){let gain=b[i].value-a[i].value,offset=(a[i].value+b[i].value)/2,ge=2*backend.error,oe=backend.error;assert(gain-ge>0,"unresolved calibration gain");cal.set(a[i].port+":"+channel,{gain,offset,ge,oe})}}
+ assert(!closed,"session closed");assert(budget-used>=6*ports.length,"insufficient calibration budget");cal.clear();try{
+ for(let channel of ["dc","i","q"]){let a=acquire({kind:"reference",read:ports.slice(),channel,value:-.5}),b=acquire({kind:"reference",read:ports.slice(),channel,value:.5});for(let i=0;i<a.length;i++){let gain=b[i].value-a[i].value,offset=(a[i].value+b[i].value)/2,ge=2*error,oe=error;assert(gain-ge>0,"unresolved calibration gain");cal.set(a[i].port+":"+channel,{gain,offset,ge,oe})}}
  return [...cal.entries()].map(([channel,v])=>({channel,...v}));
  }catch(e){cal.clear();closed=true;throw e}
  }
  function corrected(q){
  assert(q.kind!=="reference","use calibrate");assert(q.read.every(p=>(q.kind==="ac"?["i","q"]:["dc"]).every(c=>cal.has(p+":"+c))),"calibration required");
- let raw=acquire(q),out=raw.map(v=>{let c=cal.get(v.port+":"+v.channel),z=v.value-c.offset,e=backend.error+c.oe,vals=[(z-e)/(c.gain-c.ge),(z-e)/(c.gain+c.ge),(z+e)/(c.gain-c.ge),(z+e)/(c.gain+c.ge)];return {...v,raw:v.value,value:z/c.gain,lower:Math.min(...vals),upper:Math.max(...vals)}});ledger[ledger.length-1].corrected=out;return out;
+ let raw=acquire(q),out=raw.map(v=>{let c=cal.get(v.port+":"+v.channel),z=v.value-c.offset,e=error+c.oe,vals=[(z-e)/(c.gain-c.ge),(z-e)/(c.gain+c.ge),(z+e)/(c.gain-c.ge),(z+e)/(c.gain+c.ge)];return {...v,raw:v.value,value:z/c.gain,lower:Math.min(...vals),upper:Math.max(...vals)}});ledger[ledger.length-1].corrected=clone(out);return out;
  }
- return Object.freeze({ports:Object.freeze(backend.ports.slice()),kind:backend.kind,calibrate,measure:corrected,remaining:()=>budget-used,record:()=>JSON.parse(JSON.stringify({schema:"holos.instrument.v1",backend:backend.kind,budget,used,closed,calibration:[...cal],ledger})),close:()=>{closed=true}});
+ function verifyCalibration(){assert(!closed&&cal.size===3*ports.length,"calibration required");assert(budget-used>=9*ports.length,"insufficient verification budget");let checks=[];for(let channel of ["dc","i","q"])for(let value of [-.5,0,.5]){let raw=acquire({kind:"reference",read:ports.slice(),channel,value});for(let v of raw){let c=cal.get(v.port+":"+channel),pred=c.gain*value+c.offset,allowance=error+c.oe+Math.abs(value)*c.ge;checks.push({port:v.port,channel,value,residual:v.value-pred,allowance,passed:Math.abs(v.value-pred)<=allowance+1e-12})}}let passed=checks.every(x=>x.passed);if(!passed){cal.clear();closed=true}return {passed,checks}}
+ return Object.freeze({ports,kind,calibrate,verifyCalibration,measure:corrected,remaining:()=>budget-used,record:()=>clone({schema:"holos.instrument.v1",backend:kind,budget,used,closed,calibration:[...cal],ledger}),close:()=>{closed=true}});
 }
-function sweep(s,frequencies,voltage=.25){let out=[];for(let hz of frequencies)for(let port of s.ports){let q={kind:"ac",hz,drives:[{port,v:voltage}],read:s.ports.slice()};let v=s.measure(q);out.push({q,transfer:v.map(z=>({...z,value:z.value/voltage,lower:z.lower/voltage,upper:z.upper/voltage}))})}return out}
+function sweep(s,frequencies,voltage=.25){assert(finite(voltage)&&voltage>0&&voltage<=LIMITS.maxV,"sweep voltage must be positive");let out=[];for(let hz of frequencies)for(let port of s.ports){let q={kind:"ac",hz,drives:[{port,v:voltage}],read:s.ports.slice()};let v=s.measure(q);out.push({q,transfer:v.map(z=>({...z,value:z.value/voltage,lower:z.lower/voltage,upper:z.upper/voltage}))})}return out}
 function addIntervals(a,b){return [a.lower+b.lower,a.upper+b.upper]}
 function overlap(a,b){return a[0]<=b[1]&&b[0]<=a[1]}
 function run(){
