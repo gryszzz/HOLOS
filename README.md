@@ -81,7 +81,13 @@ Across all 153 distinct site pairs and 97,240 known-size physical membership wor
 
 The abstract type-only multi-region model also has an exact identification threshold determined by the minimum gap between total occupied-site weights of different type counts. Equal capacities have no cover-to-identification gap; unequal capacities may introduce a gap or make the count impossible to recover even with all site labels. [Composition theorem](research/028-type-composition.md) · [Evidence](research/results/type-composition-001.json).
 
-### 04 — Conditional spectral-dimension certificates
+### 04 — Limits of Knowledge: certified partial identification
+
+The count-resolution threshold extends to a specified compatible-set diameter via subset-weight gaps. The existing six-query mixed tree also has a sufficient bounded additive error margin of 0.0010988146468 in the normalized exact forward model, certified from the half-gaps of its actual query classes. This is not hardware precision or an optimal noisy-policy result. The research is positioned within established query complexity, partial identification and inverse problems; novelty has not been established.
+
+[Theorem, policy margin and literature](research/030-limits-of-knowledge.md) · [Executable audit](geometry/limits_of_knowledge.js) · [Evidence](research/results/limits-001.json)
+
+### 05 — Conditional spectral-dimension certificates
 
 ![All eight relative interval-width reductions, with a median reduction of 22.3 percent and all 16 endpoints checked](docs/visuals/spectral-certificates.svg)
 
@@ -89,7 +95,7 @@ For global normalized resolvent observations, joint linear optimization bounds t
 
 [Joint inference](experiments/identifiability_joint.py) · [Arithmetic verifier](experiments/certify_joint.py) · [Verification record](research/results/observability-certificates-001.json)
 
-### 05 — Theory generation and the limits of generalization
+### 06 — Theory generation and the limits of generalization
 
 ![V1 and V2 benchmark retention alongside reproduced mechanism stress tests showing degraded performance](docs/visuals/theory-validation.svg)
 
@@ -99,7 +105,7 @@ The engine and its dependencies are frozen before the independent challenge. The
 
 [Theory engine and scope](theory/README.md) · [Frozen manifest](theory/frozen-v2.json) · [Independent challenge protocol](theory/INDEPENDENT_CHALLENGE.md)
 
-### 06 — Calibrated scientific acquisition
+### 07 — Calibrated scientific acquisition
 
 The multi-port pilot learns a reusable linear time-invariant step-response operator through the common instrument interface. On eight simulated fixtures, 576/576 delayed-pulse interval comparisons are consistent. Mean pulse prediction error is 1.613 µV under the simulator's idealized calibration assumptions; that number is not demonstrated physical instrument precision.
 
