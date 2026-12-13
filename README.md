@@ -28,6 +28,12 @@ With eight sensors on an 85-node simulated network, a nonlinear hyperbolic model
 
 A biased cubic nonlinear network approximated the product of two analog inputs using only a linear boundary readout. On 1,200 held-out input pairs, mean per-seed R² was 0.774 for the hyperbolic network and 0.555 for its degree-matched rewired control without sensor noise; linear networks scored near zero. Both nonlinear models failed on average at the highest tested noise level. This is an exploratory simulation, not an efficient multiplier or a validated curvature advantage. Direct digital multiplication remains exact when both inputs are available.
 
+### Six research divisions and stronger controls
+
+[Research program](RESEARCH_PROGRAM.md) · [Experiment 006](research/006-geometry-controls.md) · Run `node experiments/geometry_controls.js`.
+
+Fresh tests with degree- and exact port-distance-matched controls show a topology-dependent nonlinear feature advantage at low noise; all tested models fail at higher noise. Idealized zero-input calibration recovers much of the performance lost to simulated leakage drift. Independent verification and physical implementation remain open.
+
 ## Enter the laboratory
 
 [Visual workbench source](docs/index.html) · [Learning curriculum](CURRICULUM.md) · [Experiment record](research/001-workbench-and-reservoir.md)
