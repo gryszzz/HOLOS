@@ -1,0 +1,462 @@
+{
+  "schema": "holos.membership.mixed-tree.v1",
+  "scope": "Exact s=.3 diagonal and distinct-site cross scalar queries; cross responses coarsened to previously certified disjoint C/R/T classes. Deterministic adaptive policy on the known-size 9/9 physical membership family. No hardware or noise.",
+  "total": 97240,
+  "correct": 97240,
+  "maximumScalarQueries": 6,
+  "depthHistogram": {
+    "2": 6864,
+    "3": 53064,
+    "4": 24264,
+    "5": 7674,
+    "6": 5374
+  },
+  "leaves": 34,
+  "minimumFixedMixedQueries": 10,
+  "adaptiveOptimality": "not established",
+  "tree": {
+    "worlds": 97240,
+    "query": {
+      "kind": "cross",
+      "pair": [
+        0,
+        1
+      ]
+    },
+    "responses": {
+      "R": {
+        "worlds": 22880,
+        "query": {
+          "kind": "cross",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "responses": {
+          "R": {
+            "worlds": 7436,
+            "query": {
+              "kind": "cross",
+              "pair": [
+                4,
+                5
+              ]
+            },
+            "responses": {
+              "R": {
+                "worlds": 2816,
+                "query": {
+                  "kind": "cross",
+                  "pair": [
+                    6,
+                    7
+                  ]
+                },
+                "responses": {
+                  "R": {
+                    "worlds": 1256,
+                    "query": {
+                      "kind": "diagonal",
+                      "site": 8
+                    },
+                    "responses": {
+                      "R": {
+                        "worlds": 1247,
+                        "query": {
+                          "kind": "diagonal",
+                          "site": 9
+                        },
+                        "responses": {
+                          "R": {
+                            "worlds": 1246,
+                            "count": 0
+                          },
+                          "T": {
+                            "worlds": 1,
+                            "count": 1
+                          }
+                        }
+                      },
+                      "T": {
+                        "worlds": 9,
+                        "count": 1
+                      }
+                    }
+                  },
+                  "C": {
+                    "worlds": 1440,
+                    "query": {
+                      "kind": "diagonal",
+                      "site": 6
+                    },
+                    "responses": {
+                      "R": {
+                        "worlds": 1395,
+                        "query": {
+                          "kind": "diagonal",
+                          "site": 7
+                        },
+                        "responses": {
+                          "R": {
+                            "worlds": 1350,
+                            "count": 0
+                          },
+                          "T": {
+                            "worlds": 45,
+                            "count": 1
+                          }
+                        }
+                      },
+                      "T": {
+                        "worlds": 45,
+                        "query": {
+                          "kind": "diagonal",
+                          "site": 7
+                        },
+                        "responses": {
+                          "R": {
+                            "worlds": 45,
+                            "count": 1
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "T": {
+                    "worlds": 120,
+                    "count": 1
+                  }
+                }
+              },
+              "C": {
+                "worlds": 3828,
+                "query": {
+                  "kind": "diagonal",
+                  "site": 4
+                },
+                "responses": {
+                  "R": {
+                    "worlds": 3333,
+                    "query": {
+                      "kind": "diagonal",
+                      "site": 5
+                    },
+                    "responses": {
+                      "R": {
+                        "worlds": 2838,
+                        "count": 0
+                      },
+                      "T": {
+                        "worlds": 495,
+                        "count": 1
+                      }
+                    }
+                  },
+                  "T": {
+                    "worlds": 495,
+                    "query": {
+                      "kind": "diagonal",
+                      "site": 5
+                    },
+                    "responses": {
+                      "R": {
+                        "worlds": 495,
+                        "count": 1
+                      }
+                    }
+                  }
+                }
+              },
+              "T": {
+                "worlds": 792,
+                "count": 1
+              }
+            }
+          },
+          "C": {
+            "worlds": 12012,
+            "query": {
+              "kind": "diagonal",
+              "site": 2
+            },
+            "responses": {
+              "R": {
+                "worlds": 9009,
+                "query": {
+                  "kind": "diagonal",
+                  "site": 3
+                },
+                "responses": {
+                  "R": {
+                    "worlds": 6006,
+                    "count": 0
+                  },
+                  "T": {
+                    "worlds": 3003,
+                    "count": 1
+                  }
+                }
+              },
+              "T": {
+                "worlds": 3003,
+                "query": {
+                  "kind": "diagonal",
+                  "site": 3
+                },
+                "responses": {
+                  "R": {
+                    "worlds": 3003,
+                    "count": 1
+                  }
+                }
+              }
+            }
+          },
+          "T": {
+            "worlds": 3432,
+            "count": 1
+          }
+        }
+      },
+      "T": {
+        "worlds": 22880,
+        "query": {
+          "kind": "cross",
+          "pair": [
+            2,
+            3
+          ]
+        },
+        "responses": {
+          "T": {
+            "worlds": 7436,
+            "query": {
+              "kind": "cross",
+              "pair": [
+                4,
+                5
+              ]
+            },
+            "responses": {
+              "T": {
+                "worlds": 2816,
+                "query": {
+                  "kind": "cross",
+                  "pair": [
+                    6,
+                    7
+                  ]
+                },
+                "responses": {
+                  "T": {
+                    "worlds": 1256,
+                    "query": {
+                      "kind": "diagonal",
+                      "site": 8
+                    },
+                    "responses": {
+                      "T": {
+                        "worlds": 1247,
+                        "query": {
+                          "kind": "diagonal",
+                          "site": 9
+                        },
+                        "responses": {
+                          "R": {
+                            "worlds": 1,
+                            "count": 1
+                          },
+                          "T": {
+                            "worlds": 1246,
+                            "count": 2
+                          }
+                        }
+                      },
+                      "R": {
+                        "worlds": 9,
+                        "count": 1
+                      }
+                    }
+                  },
+                  "C": {
+                    "worlds": 1440,
+                    "query": {
+                      "kind": "diagonal",
+                      "site": 6
+                    },
+                    "responses": {
+                      "T": {
+                        "worlds": 1395,
+                        "query": {
+                          "kind": "diagonal",
+                          "site": 7
+                        },
+                        "responses": {
+                          "R": {
+                            "worlds": 45,
+                            "count": 1
+                          },
+                          "T": {
+                            "worlds": 1350,
+                            "count": 2
+                          }
+                        }
+                      },
+                      "R": {
+                        "worlds": 45,
+                        "query": {
+                          "kind": "diagonal",
+                          "site": 7
+                        },
+                        "responses": {
+                          "T": {
+                            "worlds": 45,
+                            "count": 1
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "R": {
+                    "worlds": 120,
+                    "count": 1
+                  }
+                }
+              },
+              "C": {
+                "worlds": 3828,
+                "query": {
+                  "kind": "diagonal",
+                  "site": 4
+                },
+                "responses": {
+                  "T": {
+                    "worlds": 3333,
+                    "query": {
+                      "kind": "diagonal",
+                      "site": 5
+                    },
+                    "responses": {
+                      "R": {
+                        "worlds": 495,
+                        "count": 1
+                      },
+                      "T": {
+                        "worlds": 2838,
+                        "count": 2
+                      }
+                    }
+                  },
+                  "R": {
+                    "worlds": 495,
+                    "query": {
+                      "kind": "diagonal",
+                      "site": 5
+                    },
+                    "responses": {
+                      "T": {
+                        "worlds": 495,
+                        "count": 1
+                      }
+                    }
+                  }
+                }
+              },
+              "R": {
+                "worlds": 792,
+                "count": 1
+              }
+            }
+          },
+          "C": {
+            "worlds": 12012,
+            "query": {
+              "kind": "diagonal",
+              "site": 2
+            },
+            "responses": {
+              "T": {
+                "worlds": 9009,
+                "query": {
+                  "kind": "diagonal",
+                  "site": 3
+                },
+                "responses": {
+                  "R": {
+                    "worlds": 3003,
+                    "count": 1
+                  },
+                  "T": {
+                    "worlds": 6006,
+                    "count": 2
+                  }
+                }
+              },
+              "R": {
+                "worlds": 3003,
+                "query": {
+                  "kind": "diagonal",
+                  "site": 3
+                },
+                "responses": {
+                  "T": {
+                    "worlds": 3003,
+                    "count": 1
+                  }
+                }
+              }
+            }
+          },
+          "R": {
+            "worlds": 3432,
+            "count": 1
+          }
+        }
+      },
+      "C": {
+        "worlds": 51480,
+        "query": {
+          "kind": "diagonal",
+          "site": 0
+        },
+        "responses": {
+          "R": {
+            "worlds": 25740,
+            "query": {
+              "kind": "diagonal",
+              "site": 1
+            },
+            "responses": {
+              "R": {
+                "worlds": 12870,
+                "count": 0
+              },
+              "T": {
+                "worlds": 12870,
+                "count": 1
+              }
+            }
+          },
+          "T": {
+            "worlds": 25740,
+            "query": {
+              "kind": "diagonal",
+              "site": 1
+            },
+            "responses": {
+              "R": {
+                "worlds": 12870,
+                "count": 1
+              },
+              "T": {
+                "worlds": 12870,
+                "count": 2
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
