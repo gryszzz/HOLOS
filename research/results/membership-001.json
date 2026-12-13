@@ -1,0 +1,1978 @@
+{
+  "schema": "holos.membership.v1",
+  "assumptions": {
+    "blocks": 2,
+    "sitesPerBlock": 9,
+    "hubCoupling": 0.05555555555555555,
+    "siteOrder": "ascending physical site IDs within each block; canonical first block contains site 0",
+    "interactions": "exact normalized collocated diagonal resolvent at s=.3 and common hub only",
+    "dimensionTime": 1,
+    "dimensionScope": "uncoupled hidden induced graph, finite diffusion scale",
+    "physicalPartitions": 24310
+  },
+  "certificate": {
+    "s": 0.3,
+    "g": 0.05555555555555555,
+    "dRational": [
+      196,
+      45
+    ],
+    "decayRational": [
+      180,
+      196
+    ],
+    "order": 128,
+    "finiteDifferenceExceedsTail": true,
+    "sign": "ring>torus",
+    "absoluteDifference": [
+      0.002183329,
+      0.00221193
+    ]
+  },
+  "heat": [
+    {
+      "p": 0.14207468475022705,
+      "q": 0.15440577318732343
+    },
+    {
+      "p": 0.13434036468645785,
+      "q": 0.1459855272565244
+    }
+  ],
+  "dimensions": [
+    1.0867930022774637,
+    1.0867400347992082,
+    1.0866840178470978
+  ],
+  "schedule": [
+    0,
+    9,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "results": {
+    "known": {
+      "worlds": 4,
+      "stages": [
+        {
+          "sites": 0,
+          "cellCount": 1,
+          "cellSizeHistogram": {
+            "4": 1
+          },
+          "worldCount": 4,
+          "largestCell": 4,
+          "maxCountDiameter": 2,
+          "maxDimensionDiameter": 0.00010898443036588823,
+          "maxTargetCardinality": 3,
+          "worldsWithIdentifiedTarget": 0,
+          "targetPatterns": {
+            "0,1,2": {
+              "cells": 1,
+              "worlds": 4
+            }
+          },
+          "reachable": [
+            {
+              "signature": [],
+              "size": 4,
+              "counts": [
+                0,
+                1,
+                2
+              ],
+              "dimensionValues": [
+                1.0867930022774637,
+                1.0867400347992082,
+                1.0866840178470978
+              ],
+              "countDiameter": 2,
+              "dimensionDiameter": 0.00010898443036588823
+            }
+          ]
+        },
+        {
+          "sites": 1,
+          "cellCount": 2,
+          "cellSizeHistogram": {
+            "2": 2
+          },
+          "worldCount": 4,
+          "largestCell": 2,
+          "maxCountDiameter": 1,
+          "maxDimensionDiameter": 0.00005601695211043811,
+          "maxTargetCardinality": 2,
+          "worldsWithIdentifiedTarget": 0,
+          "targetPatterns": {
+            "0,1": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1,2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          },
+          "reachable": [
+            {
+              "signature": [
+                "0"
+              ],
+              "size": 2,
+              "counts": [
+                0,
+                1
+              ],
+              "dimensionValues": [
+                1.0867930022774637,
+                1.0867400347992082
+              ],
+              "countDiameter": 1,
+              "dimensionDiameter": 0.00005296747825545012
+            },
+            {
+              "signature": [
+                "1"
+              ],
+              "size": 2,
+              "counts": [
+                1,
+                2
+              ],
+              "dimensionValues": [
+                1.0867400347992082,
+                1.0866840178470978
+              ],
+              "countDiameter": 1,
+              "dimensionDiameter": 0.00005601695211043811
+            }
+          ]
+        },
+        {
+          "sites": 2,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          },
+          "reachable": [
+            {
+              "signature": [
+                "0",
+                "0"
+              ],
+              "size": 1,
+              "counts": [
+                0
+              ],
+              "dimensionValues": [
+                1.0867930022774637
+              ],
+              "countDiameter": 0,
+              "dimensionDiameter": 0
+            },
+            {
+              "signature": [
+                "1",
+                "0"
+              ],
+              "size": 1,
+              "counts": [
+                1
+              ],
+              "dimensionValues": [
+                1.0867400347992082
+              ],
+              "countDiameter": 0,
+              "dimensionDiameter": 0
+            },
+            {
+              "signature": [
+                "0",
+                "1"
+              ],
+              "size": 1,
+              "counts": [
+                1
+              ],
+              "dimensionValues": [
+                1.0867400347992082
+              ],
+              "countDiameter": 0,
+              "dimensionDiameter": 0
+            },
+            {
+              "signature": [
+                "1",
+                "1"
+              ],
+              "size": 1,
+              "counts": [
+                2
+              ],
+              "dimensionValues": [
+                1.0866840178470978
+              ],
+              "countDiameter": 0,
+              "dimensionDiameter": 0
+            }
+          ]
+        },
+        {
+          "sites": 3,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 4,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 5,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 6,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 7,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 8,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 9,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 10,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 11,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 12,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 13,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 14,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 15,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 16,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 17,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        },
+        {
+          "sites": 18,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "1": 4
+          },
+          "worldCount": 4,
+          "largestCell": 1,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 4,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 1
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 2
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 1
+            }
+          }
+        }
+      ]
+    },
+    "labelDescriptions": {
+      "worlds": 8,
+      "stages": [
+        {
+          "sites": 0,
+          "cellCount": 1,
+          "cellSizeHistogram": {
+            "8": 1
+          },
+          "worldCount": 8,
+          "largestCell": 8,
+          "maxCountDiameter": 2,
+          "maxDimensionDiameter": 0.00010898443036588823,
+          "maxTargetCardinality": 3,
+          "worldsWithIdentifiedTarget": 0,
+          "targetPatterns": {
+            "0,1,2": {
+              "cells": 1,
+              "worlds": 8
+            }
+          },
+          "reachable": [
+            {
+              "signature": [],
+              "size": 8,
+              "counts": [
+                0,
+                1,
+                2
+              ],
+              "dimensionValues": [
+                1.0867930022774637,
+                1.0867400347992082,
+                1.0866840178470978
+              ],
+              "countDiameter": 2,
+              "dimensionDiameter": 0.00010898443036588823
+            }
+          ]
+        },
+        {
+          "sites": 1,
+          "cellCount": 2,
+          "cellSizeHistogram": {
+            "4": 2
+          },
+          "worldCount": 8,
+          "largestCell": 4,
+          "maxCountDiameter": 1,
+          "maxDimensionDiameter": 0.00005601695211043811,
+          "maxTargetCardinality": 2,
+          "worldsWithIdentifiedTarget": 0,
+          "targetPatterns": {
+            "0,1": {
+              "cells": 1,
+              "worlds": 4
+            },
+            "1,2": {
+              "cells": 1,
+              "worlds": 4
+            }
+          },
+          "reachable": [
+            {
+              "signature": [
+                "0"
+              ],
+              "size": 4,
+              "counts": [
+                0,
+                1
+              ],
+              "dimensionValues": [
+                1.0867930022774637,
+                1.0867400347992082
+              ],
+              "countDiameter": 1,
+              "dimensionDiameter": 0.00005296747825545012
+            },
+            {
+              "signature": [
+                "1"
+              ],
+              "size": 4,
+              "counts": [
+                1,
+                2
+              ],
+              "dimensionValues": [
+                1.0867400347992082,
+                1.0866840178470978
+              ],
+              "countDiameter": 1,
+              "dimensionDiameter": 0.00005601695211043811
+            }
+          ]
+        },
+        {
+          "sites": 2,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          },
+          "reachable": [
+            {
+              "signature": [
+                "0",
+                "0"
+              ],
+              "size": 2,
+              "counts": [
+                0
+              ],
+              "dimensionValues": [
+                1.0867930022774637
+              ],
+              "countDiameter": 0,
+              "dimensionDiameter": 0
+            },
+            {
+              "signature": [
+                "1",
+                "0"
+              ],
+              "size": 2,
+              "counts": [
+                1
+              ],
+              "dimensionValues": [
+                1.0867400347992082
+              ],
+              "countDiameter": 0,
+              "dimensionDiameter": 0
+            },
+            {
+              "signature": [
+                "0",
+                "1"
+              ],
+              "size": 2,
+              "counts": [
+                1
+              ],
+              "dimensionValues": [
+                1.0867400347992082
+              ],
+              "countDiameter": 0,
+              "dimensionDiameter": 0
+            },
+            {
+              "signature": [
+                "1",
+                "1"
+              ],
+              "size": 2,
+              "counts": [
+                2
+              ],
+              "dimensionValues": [
+                1.0866840178470978
+              ],
+              "countDiameter": 0,
+              "dimensionDiameter": 0
+            }
+          ]
+        },
+        {
+          "sites": 3,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 4,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 5,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 6,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 7,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 8,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 9,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 10,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 11,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 12,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 13,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 14,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 15,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 16,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 17,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        },
+        {
+          "sites": 18,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "2": 4
+          },
+          "worldCount": 8,
+          "largestCell": 2,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 8,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 2
+            },
+            "1": {
+              "cells": 2,
+              "worlds": 4
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 2
+            }
+          }
+        }
+      ]
+    },
+    "physicalMembership": {
+      "worlds": 97240,
+      "stages": [
+        {
+          "sites": 0,
+          "cellCount": 1,
+          "cellSizeHistogram": {
+            "97240": 1
+          },
+          "worldCount": 97240,
+          "largestCell": 97240,
+          "maxCountDiameter": 2,
+          "maxDimensionDiameter": 0.00010898443036588823,
+          "maxTargetCardinality": 3,
+          "worldsWithIdentifiedTarget": 0,
+          "targetPatterns": {
+            "0,1,2": {
+              "cells": 1,
+              "worlds": 97240
+            }
+          },
+          "reachable": [
+            {
+              "signature": [],
+              "size": 97240,
+              "counts": [
+                0,
+                1,
+                2
+              ],
+              "dimensionValues": [
+                1.0867930022774637,
+                1.0867400347992082,
+                1.0866840178470978
+              ],
+              "countDiameter": 2,
+              "dimensionDiameter": 0.00010898443036588823
+            }
+          ]
+        },
+        {
+          "sites": 1,
+          "cellCount": 2,
+          "cellSizeHistogram": {
+            "48620": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 48620,
+          "maxCountDiameter": 1,
+          "maxDimensionDiameter": 0.00005601695211043811,
+          "maxTargetCardinality": 2,
+          "worldsWithIdentifiedTarget": 0,
+          "targetPatterns": {
+            "0,1": {
+              "cells": 1,
+              "worlds": 48620
+            },
+            "1,2": {
+              "cells": 1,
+              "worlds": 48620
+            }
+          },
+          "reachable": [
+            {
+              "signature": [
+                "0"
+              ],
+              "size": 48620,
+              "counts": [
+                0,
+                1
+              ],
+              "dimensionValues": [
+                1.0867930022774637,
+                1.0867400347992082
+              ],
+              "countDiameter": 1,
+              "dimensionDiameter": 0.00005296747825545012
+            },
+            {
+              "signature": [
+                "1"
+              ],
+              "size": 48620,
+              "counts": [
+                1,
+                2
+              ],
+              "dimensionValues": [
+                1.0867400347992082,
+                1.0866840178470978
+              ],
+              "countDiameter": 1,
+              "dimensionDiameter": 0.00005601695211043811
+            }
+          ]
+        },
+        {
+          "sites": 2,
+          "cellCount": 4,
+          "cellSizeHistogram": {
+            "12870": 2,
+            "35750": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 35750,
+          "maxCountDiameter": 1,
+          "maxDimensionDiameter": 0.00005601695211043811,
+          "maxTargetCardinality": 2,
+          "worldsWithIdentifiedTarget": 25740,
+          "targetPatterns": {
+            "1": {
+              "cells": 2,
+              "worlds": 25740
+            },
+            "0,1": {
+              "cells": 1,
+              "worlds": 35750
+            },
+            "1,2": {
+              "cells": 1,
+              "worlds": 35750
+            }
+          },
+          "reachable": [
+            {
+              "signature": [
+                "0",
+                "0"
+              ],
+              "size": 35750,
+              "counts": [
+                0,
+                1
+              ],
+              "dimensionValues": [
+                1.0867930022774637,
+                1.0867400347992082
+              ],
+              "countDiameter": 1,
+              "dimensionDiameter": 0.00005296747825545012
+            },
+            {
+              "signature": [
+                "1",
+                "0"
+              ],
+              "size": 12870,
+              "counts": [
+                1
+              ],
+              "dimensionValues": [
+                1.0867400347992082
+              ],
+              "countDiameter": 0,
+              "dimensionDiameter": 0
+            },
+            {
+              "signature": [
+                "0",
+                "1"
+              ],
+              "size": 12870,
+              "counts": [
+                1
+              ],
+              "dimensionValues": [
+                1.0867400347992082
+              ],
+              "countDiameter": 0,
+              "dimensionDiameter": 0
+            },
+            {
+              "signature": [
+                "1",
+                "1"
+              ],
+              "size": 35750,
+              "counts": [
+                1,
+                2
+              ],
+              "dimensionValues": [
+                1.0867400347992082,
+                1.0866840178470978
+              ],
+              "countDiameter": 1,
+              "dimensionDiameter": 0.00005601695211043811
+            }
+          ]
+        },
+        {
+          "sites": 3,
+          "cellCount": 8,
+          "cellSizeHistogram": {
+            "6435": 6,
+            "29315": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 29315,
+          "maxCountDiameter": 1,
+          "maxDimensionDiameter": 0.00005601695211043811,
+          "maxTargetCardinality": 2,
+          "worldsWithIdentifiedTarget": 38610,
+          "targetPatterns": {
+            "1": {
+              "cells": 6,
+              "worlds": 38610
+            },
+            "0,1": {
+              "cells": 1,
+              "worlds": 29315
+            },
+            "1,2": {
+              "cells": 1,
+              "worlds": 29315
+            }
+          }
+        },
+        {
+          "sites": 4,
+          "cellCount": 16,
+          "cellSizeHistogram": {
+            "3003": 8,
+            "3432": 6,
+            "26312": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 26312,
+          "maxCountDiameter": 1,
+          "maxDimensionDiameter": 0.00005601695211043811,
+          "maxTargetCardinality": 2,
+          "worldsWithIdentifiedTarget": 44616,
+          "targetPatterns": {
+            "1": {
+              "cells": 14,
+              "worlds": 44616
+            },
+            "0,1": {
+              "cells": 1,
+              "worlds": 26312
+            },
+            "1,2": {
+              "cells": 1,
+              "worlds": 26312
+            }
+          }
+        },
+        {
+          "sites": 5,
+          "cellCount": 32,
+          "cellSizeHistogram": {
+            "1287": 10,
+            "1716": 20,
+            "25025": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 25025,
+          "maxCountDiameter": 1,
+          "maxDimensionDiameter": 0.00005601695211043811,
+          "maxTargetCardinality": 2,
+          "worldsWithIdentifiedTarget": 47190,
+          "targetPatterns": {
+            "1": {
+              "cells": 30,
+              "worlds": 47190
+            },
+            "0,1": {
+              "cells": 1,
+              "worlds": 25025
+            },
+            "1,2": {
+              "cells": 1,
+              "worlds": 25025
+            }
+          }
+        },
+        {
+          "sites": 6,
+          "cellCount": 64,
+          "cellSizeHistogram": {
+            "495": 12,
+            "792": 30,
+            "924": 20,
+            "24530": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24530,
+          "maxCountDiameter": 1,
+          "maxDimensionDiameter": 0.00005601695211043811,
+          "maxTargetCardinality": 2,
+          "worldsWithIdentifiedTarget": 48180,
+          "targetPatterns": {
+            "1": {
+              "cells": 62,
+              "worlds": 48180
+            },
+            "0,1": {
+              "cells": 1,
+              "worlds": 24530
+            },
+            "1,2": {
+              "cells": 1,
+              "worlds": 24530
+            }
+          }
+        },
+        {
+          "sites": 7,
+          "cellCount": 128,
+          "cellSizeHistogram": {
+            "165": 14,
+            "330": 42,
+            "462": 70,
+            "24365": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24365,
+          "maxCountDiameter": 1,
+          "maxDimensionDiameter": 0.00005601695211043811,
+          "maxTargetCardinality": 2,
+          "worldsWithIdentifiedTarget": 48510,
+          "targetPatterns": {
+            "1": {
+              "cells": 126,
+              "worlds": 48510
+            },
+            "0,1": {
+              "cells": 1,
+              "worlds": 24365
+            },
+            "1,2": {
+              "cells": 1,
+              "worlds": 24365
+            }
+          }
+        },
+        {
+          "sites": 8,
+          "cellCount": 256,
+          "cellSizeHistogram": {
+            "45": 16,
+            "120": 56,
+            "210": 112,
+            "252": 70,
+            "24320": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24320,
+          "maxCountDiameter": 1,
+          "maxDimensionDiameter": 0.00005601695211043811,
+          "maxTargetCardinality": 2,
+          "worldsWithIdentifiedTarget": 48600,
+          "targetPatterns": {
+            "1": {
+              "cells": 254,
+              "worlds": 48600
+            },
+            "0,1": {
+              "cells": 1,
+              "worlds": 24320
+            },
+            "1,2": {
+              "cells": 1,
+              "worlds": 24320
+            }
+          }
+        },
+        {
+          "sites": 9,
+          "cellCount": 512,
+          "cellSizeHistogram": {
+            "9": 18,
+            "36": 72,
+            "84": 168,
+            "126": 252,
+            "24311": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24311,
+          "maxCountDiameter": 1,
+          "maxDimensionDiameter": 0.00005601695211043811,
+          "maxTargetCardinality": 2,
+          "worldsWithIdentifiedTarget": 48618,
+          "targetPatterns": {
+            "1": {
+              "cells": 510,
+              "worlds": 48618
+            },
+            "0,1": {
+              "cells": 1,
+              "worlds": 24311
+            },
+            "1,2": {
+              "cells": 1,
+              "worlds": 24311
+            }
+          }
+        },
+        {
+          "sites": 10,
+          "cellCount": 1024,
+          "cellSizeHistogram": {
+            "1": 20,
+            "8": 90,
+            "28": 240,
+            "56": 420,
+            "70": 252,
+            "24310": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24310,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 97240,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 24310
+            },
+            "1": {
+              "cells": 1022,
+              "worlds": 48620
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 24310
+            }
+          }
+        },
+        {
+          "sites": 11,
+          "cellCount": 2026,
+          "cellSizeHistogram": {
+            "1": 110,
+            "7": 330,
+            "21": 660,
+            "35": 924,
+            "24310": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24310,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 97240,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 24310
+            },
+            "1": {
+              "cells": 2024,
+              "worlds": 48620
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 24310
+            }
+          }
+        },
+        {
+          "sites": 12,
+          "cellCount": 3940,
+          "cellSizeHistogram": {
+            "1": 440,
+            "6": 990,
+            "15": 1584,
+            "20": 924,
+            "24310": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24310,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 97240,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 24310
+            },
+            "1": {
+              "cells": 3938,
+              "worlds": 48620
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 24310
+            }
+          }
+        },
+        {
+          "sites": 13,
+          "cellCount": 7438,
+          "cellSizeHistogram": {
+            "1": 1430,
+            "5": 2574,
+            "10": 3432,
+            "24310": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24310,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 97240,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 24310
+            },
+            "1": {
+              "cells": 7436,
+              "worlds": 48620
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 24310
+            }
+          }
+        },
+        {
+          "sites": 14,
+          "cellCount": 13444,
+          "cellSizeHistogram": {
+            "1": 4004,
+            "4": 6006,
+            "6": 3432,
+            "24310": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24310,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 97240,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 24310
+            },
+            "1": {
+              "cells": 13442,
+              "worlds": 48620
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 24310
+            }
+          }
+        },
+        {
+          "sites": 15,
+          "cellCount": 22882,
+          "cellSizeHistogram": {
+            "1": 10010,
+            "3": 12870,
+            "24310": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24310,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 97240,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 24310
+            },
+            "1": {
+              "cells": 22880,
+              "worlds": 48620
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 24310
+            }
+          }
+        },
+        {
+          "sites": 16,
+          "cellCount": 35752,
+          "cellSizeHistogram": {
+            "1": 22880,
+            "2": 12870,
+            "24310": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24310,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 97240,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 24310
+            },
+            "1": {
+              "cells": 35750,
+              "worlds": 48620
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 24310
+            }
+          }
+        },
+        {
+          "sites": 17,
+          "cellCount": 48622,
+          "cellSizeHistogram": {
+            "1": 48620,
+            "24310": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24310,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 97240,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 24310
+            },
+            "1": {
+              "cells": 48620,
+              "worlds": 48620
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 24310
+            }
+          }
+        },
+        {
+          "sites": 18,
+          "cellCount": 48622,
+          "cellSizeHistogram": {
+            "1": 48620,
+            "24310": 2
+          },
+          "worldCount": 97240,
+          "largestCell": 24310,
+          "maxCountDiameter": 0,
+          "maxDimensionDiameter": 0,
+          "maxTargetCardinality": 1,
+          "worldsWithIdentifiedTarget": 97240,
+          "targetPatterns": {
+            "0": {
+              "cells": 1,
+              "worlds": 24310
+            },
+            "1": {
+              "cells": 48620,
+              "worlds": 48620
+            },
+            "2": {
+              "cells": 1,
+              "worlds": 24310
+            }
+          }
+        }
+      ]
+    }
+  }
+}
