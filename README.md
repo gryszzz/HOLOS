@@ -8,7 +8,17 @@
 
 `RESEARCH PROTOTYPE` · `LOCAL EXECUTION` · `REPRODUCIBLE SIMULATIONS` · `HARDWARE NOT VALIDATED`
 
-## The mission
+## Primary frontier — HOLOS REALITY
+
+**Investigate how observable geometry and effective physical laws arise from hidden interactions, and determine the limits of what boundary information can reveal.**
+
+[Reality research program](REALITY.md) · [Reality 001–002 experiment](research/010-reality-boundary.md) · [Refined inference engine](experiments/reality_boundary_v2.js)
+
+Four classical artificial-world families share a static boundary map. Two distinct hidden realizations also share exactly the same full zero-initial-state transfer function. A refined model-order inference benchmark correctly identifies the effective response order for 238 of 240 fresh simulated worlds at normalized noise SD 0.002, without claiming to distinguish observationally equivalent interiors. This is an elementary classical inverse-problem demonstration, not proof of holographic spacetime. All previous engineering experiments remain available as supporting infrastructure.
+
+The next research gates are blind metric inference, replication of published hyperbolic-circuit results, nonlinear boundary correlations, and independent verification of genuinely novel predictions.
+
+## The engineering foundation
 
 Conventional software specifies instructions for a pre-existing processor. HOLOS asks a different question:
 
