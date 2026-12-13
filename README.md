@@ -1,20 +1,22 @@
 <p align="center">
-  <img src="docs/visuals/holos-banner.svg" alt="HOLOS — The geometry of observable laws" width="100%">
+  <img src="docs/visuals/holos-banner.svg" alt="HOLOS — Computational research laboratory" width="100%">
 </p>
 
 <h1 align="center">HOLOS</h1>
 
-<p align="center"><strong>Computational research on geometry, observable physics and the limits of inference.</strong></p>
+<p align="center"><strong>An independent computational research laboratory exploring the hidden mathematical structure of reality.</strong></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-66d9cc?style=flat-square" alt="MIT license"></a>
   <a href="TESTING.md"><img src="https://img.shields.io/badge/Runtime-Node.js%2022-91adff?style=flat-square" alt="Node.js 22"></a>
+  <a href="https://github.com/gryszzz/HOLOS/actions/workflows/discovery-reproduce.yml"><img src="https://github.com/gryszzz/HOLOS/actions/workflows/discovery-reproduce.yml/badge.svg" alt="Discovery reproduction"></a>
   <a href="theory/INDEPENDENT_CHALLENGE.md"><img src="https://img.shields.io/badge/Independent%20challenge-pending-f1be76?style=flat-square" alt="Independent challenge pending"></a>
 </p>
 
 <p align="center">
   <a href="#scientific-method">Method</a> ·
   <a href="#research-highlights">Research</a> ·
+  <a href="#current-research-frontier">Current frontier</a> ·
   <a href="#run-the-laboratory">Quickstart</a> ·
   <a href="#reproducibility">Verification</a> ·
   <a href="#research-roadmap">Roadmap</a>
@@ -22,24 +24,25 @@
 
 ---
 
-HOLOS is an independent, open-source research laboratory for investigating hidden physical systems through restricted observations. It combines graph diffusion, inverse problems, effective dynamical equations, experimental design and ideal electronic models.
+HOLOS (from Greek *hólos*, meaning whole or entire) is an independent, open-source computational research laboratory for investigating hidden physical systems through restricted observations. Its research spans geometry, observable physics, information, inverse problems, effective dynamical equations, experimental design, holographic models and programmable artificial matter. Geometry-first discovery is an active research direction, not the limit of the laboratory's mission.
 
 > **Which geometric properties are forced by observable physical laws, under specified structural assumptions, measurement access and uncertainty?**
 
 An observer can predict every available measurement without uniquely recovering the world that produces it. HOLOS makes that distinction executable: identify what is forced by the evidence, retain what remains compatible, and determine which additional interaction might resolve the ambiguity.
 
-**Research status:** Working numerical research prototype. Results concern specified classical mathematical models and simulated measurements. No new fundamental law, spacetime reconstruction, independent unknown-mechanism score or physical hardware validation is claimed.
+**Research status:** Working computational laboratory with exact finite-model certificates, joint geometry–physics inference pilots, calibration and representation-ablation experiments. Results concern specified classical mathematical models and simulated measurements. Independent unknown-family discovery, physical validation, published holographic replication and spacetime reconstruction remain unverified.
 
 ## Scientific method
 
-![Common instrument interface separates predictive theory and geometric inference before selecting another experiment](docs/visuals/discovery-pipeline.svg)
+![Scientific research loop: observations constrain coupled geometry and physics, epistemic audit and experimental design](docs/visuals/discovery-pipeline.svg)
 
-The two inference branches deliberately remain separate:
+THEORY and GEOMETRY are distinct computational responsibilities, not an obligatory inference sequence. In general, geometry and physical parameters constrain one another. The discovery pilot represents compatible joint pairs, tests observation-preserving symmetries and records which conclusions depend on assumptions. The following modules have different implemented scopes; the full joint laboratory loop remains a research objective:
 
 | Branch | Purpose | Executable entry point |
 |---|---|---|
 | **THEORY** | Fit competing effective equations and challenge frozen predictions on withheld observations. | [theory/run.js](theory/run.js) |
 | **GEOMETRY** | Bound target properties over all compatible worlds without relying on a point-fit spectrum or inferred microscopic equation. | [geometry/observability.js](geometry/observability.js) |
+| **DISCOVERY / EPISTEMIC LIMITS** | Audit joint geometry–physics ambiguity, known symmetries, measurement costs and model sensitivity. | [discovery/README.md](discovery/README.md) |
 
 The [instrument layer](instrument/README.md) supplies controlled voltage stimuli, timed and frequency-domain readouts, calibration, uncertainty intervals, bounded acquisition and a replayable record. [HOLOS LAB](lab/README.md) connects all six divisions through that contract. The current simulator and offline capture replay are implemented; a live hardware adapter is not.
 
@@ -49,11 +52,11 @@ The [instrument layer](instrument/README.md) supplies controlled voltage stimuli
 
 Project maintainer: Anthony Gryszkin — [ORCID 0009-0000-5010-0219](https://orcid.org/0009-0000-5010-0219).
 
-For software citations, use [CITATION.cff](CITATION.cff) or GitHub's **Cite this repository** option, specifying the exact commit or release used. [Zenodo release metadata](.zenodo.json) is prepared for future archival. No archival DOI or publication status is asserted here. Manuscript authorship, the final version and publication metadata remain subject to author confirmation.
+For software citations, use [CITATION.cff](CITATION.cff) or GitHub's **Cite this repository** option, specifying the exact commit or release used. [Zenodo release metadata](.zenodo.json) and a [publication workflow](publication/README.md) are prepared. The proposed first deposit is the verified Paper 1 computational evidence archive, not a final manuscript. The [archive preparation run](https://github.com/gryszzz/HOLOS/actions/runs/49176859185) passed; no registered DOI or publication status has been verified. Manuscript authorship, the final version and publication metadata remain subject to author confirmation.
 
 ## Research manuscript
 
-[**Certified Spectral Blindness and Precision–Cost Tradeoffs in Finite Geometric Observation Models**](paper/manuscript.md) — frozen-scope draft for review. [Prior-work audit](paper/literature-audit.md) · [Artifact verification and limitations](paper/REPRODUCIBILITY.md) · [Clean-checkout workflow status](https://github.com/gryszzz/HOLOS/actions/workflows/paper-reproduce.yml).
+[**Certified Spectral Blindness and Precision–Cost Tradeoffs in Finite Geometric Observation Models**](paper/manuscript.md) — frozen-scope draft for review; preserved at [paper-1-frozen](https://github.com/gryszzz/HOLOS/tree/paper-1-frozen). [Prior-work audit](paper/literature-audit.md) · [Artifact verification and limitations](paper/REPRODUCIBILITY.md) · [Clean-checkout workflow status](https://github.com/gryszzz/HOLOS/actions/workflows/paper-reproduce.yml).
 
 ## Research highlights
 
@@ -83,7 +86,7 @@ Even complete local observation leaves homogeneous memberships ambiguous. The fu
 
 ![Spectral contrast across diffusion times and fixed diagonal versus cross-port query counts](docs/visuals/scale-crossport.svg)
 
-The nine-site intrinsic dimension targets are now enclosed by integer-arithmetic certificates. Their near-degeneracy at diffusion time one is close to an actual crossing between t=.999 and 1; the contrast at t=1.5 is much larger. This is scale dependence, not a demonstrated physical noise advantage.
+The nine-site intrinsic dimension targets are now enclosed by integer-arithmetic certificates. A certified common sign-changing crossing lies strictly between t=0.999754985868 and 0.999754985869; the contrast at t=1.5 is much larger. This is scale dependence, not a demonstrated physical noise advantage.
 
 Across all 153 distinct site pairs and 97,240 known-size physical membership worlds, no single off-diagonal normalized resolvent query identifies total torus count. At s=.3, the optimal fixed cross-only schedule needs 12 scalar responses, versus 10 for diagonal type-only access. The optimal fixed mixed budget is also 10. An explicit adaptive mixed tree identifies count in at most 6 scalar queries on the entire family. Six is optimal for the coarsened R/T/C response alphabet by a five-query adversary argument; the optimum for the full exact rational alphabet remains open. Region sizes are known (9/9); arbitrary unknown sizes are a different model.
 
@@ -122,6 +125,24 @@ The multi-port pilot learns a reusable linear time-invariant step-response opera
 A persistent injected calibration drift invalidates the investigation. Offline replay reproduces the example scientific events. Active experiment selection has not established a general efficiency advantage.
 
 [Unified laboratory](lab/README.md) · [Acquisition and replay](instrument/README.md) · [Archived results](research/results/unified-001.json)
+
+
+## Current research frontier
+
+The next question is not just whether an observer can infer a hidden system, but whether it can distinguish information supplied by observations from information imposed by its representation.
+
+| Result | Scope and evidence |
+|---|---|
+| **Joint geometry–physics ambiguity** | In the exact rook/Shrikhande pilot, spectra alone identify 0/8 joint worlds. Four apparent absolute-scale identifications disappear when finite parameter support is relaxed. [Quotient audit](discovery/quotient-result.json) |
+| **Matched-access experiment design** | With unknown candidate vertex correspondence, a 15-read root survey and an optimal five-read neighborhood policy cost 20 rather than 30 distance reads. A shortened survey yields a 19-read achievable upper bound, not a global optimum. [Policy and evidence](discovery/label-invariant-primitive-result.json) |
+| **M0 calibration** | Across 12,000 authored continuous-scale trials, the data-only bounded-error set retains all truths; nominal 90% Bayesian intervals cover 90.31% under the matched prior and likelihood. [Calibration archive](discovery/m0-calibration-result.json) |
+| **Representation failure** | A coarse discrete support yields 7,576 empty fits (63.13%) and 4,424 singleton fits (36.87%) despite valid continuous observations. Refinement initially shifts rejection toward artificial certainty; exact discrete truth coverage remains zero. [Misspecification curves](discovery/m0-misspecification-result.json) |
+
+The uniform-scale action $\ell\mapsto\lambda\ell$, $D\mapsto\lambda^2D$ preserves $r=D/\ell^2$ and the diffusion generator for a fixed graph. Known symmetry invariance is necessary, not sufficient, for identifiability; distinct orbits can share observations. The engine reports compatible sets and model-relative provenance rather than forcing a unique answer. Bounded-error compatibility and Bayesian calibration are separate evaluations.
+
+**Next gate:** [M3.1 evaluation contract](discovery/M3.1-EVALUATION.md) — independently controlled hidden families, continuous parameters, noise, unknown-symmetry precision/recall, model-relative abstention and matched-access experiment design. This is a specification, not a completed blind benchmark.
+
+[Discovery research program](discovery/README.md) · [Reproduction workflow](https://github.com/gryszzz/HOLOS/actions/workflows/discovery-reproduce.yml)
 
 ## Mathematical foundation
 
@@ -173,6 +194,12 @@ node theory/run.js > theory-evidence.json
 # Exact partitions and unknown physical membership
 node geometry/observability.js > observability.json
 node geometry/membership.js > membership.json
+
+# Joint ambiguity, calibration and representation audits
+node discovery/quotient.js > quotient.json
+node discovery/label-invariant-primitive.js > primitive.json
+node discovery/m0-misspecification.js > misspecification.json
+node discovery/verify-m3.js
 ```
 
 Python spectral optimization uses NumPy and SciPy:
@@ -198,7 +225,7 @@ node theory/challenge.js --smoke
 
 The expanded observability suite passed all five tests on Node.js 22 in a targeted local run with Git blob-verified sources and the checked refinement-input projection. [Execution evidence](research/results/observability-node-002.json).
 
-The [paper clean-checkout verification record](research/results/paper-verification-001.json) documents 13 reproduced geometry modules and 5/5 observability tests; the [Ubuntu 24.04 retry](https://github.com/gryszzz/HOLOS/actions/runs/49165541017) passed. The final editorial release still requires its own verification. The historical nine-archive regression runner uses an absolute numeric tolerance of $10^{-6}$. A manual reproduction workflow is available; automatic and scheduled jobs are disabled. The independent evaluation remains pending, and the status of each local execution is documented rather than inferred from the existence of a workflow.
+The [paper clean-checkout verification record](research/results/paper-verification-001.json) documents 13 reproduced geometry modules and 5/5 observability tests; the [Ubuntu 24.04 retry](https://github.com/gryszzz/HOLOS/actions/runs/49165541017) passed. The pinned Paper 1 evidence ZIP was separately verified after extraction in the [publication preparation run](https://github.com/gryszzz/HOLOS/actions/runs/49176859185). The [discovery reproduction run](https://github.com/gryszzz/HOLOS/actions/runs/49177266192) passed byte-identical replay of the eight discovery archives, including matched-access and misspecification results. These are different verification scopes: paper exact certificates and tolerated display floats versus discovery archive byte equality. The historical nine-archive runner uses an absolute numeric tolerance of $10^{-6}$. Manual and path-filtered push verification are available; no scheduled jobs or automatic publication are introduced. External replication and independent evaluation remain pending.
 
 To regenerate and verify the spectral-ratio endpoint witnesses:
 
@@ -217,6 +244,8 @@ python experiments/certify_joint.py --verify joint_certificates.json
 | [Research architecture](SCIENTIFIC_ARCHITECTURE.md) | Evidence requirements and integration |
 | [LAB](LAB.md) | Scientific divisions and common protocol |
 | [Geometry](geometry/) | Exact finite-family partitions and membership analysis |
+| [Discovery](discovery/) | Joint ambiguity, quotient inference, calibration and acquisition design |
+| [Publication](publication/) | Pinned scientific evidence and draft-only archival workflow |
 | [Theory](theory/) | Frozen symbolic recurrence engines, benchmark and challenge |
 | [Instrument](instrument/) | Calibration, controlled stimuli, raw evidence and replay |
 | [Experiments](experiments/) | Reproducible numerical research programs |
@@ -230,6 +259,7 @@ python experiments/certify_joint.py --verify joint_certificates.json
 
 | Priority | Open question | Evidence required |
 |---|---|---|
+| **M3.1 — blinded discovery** | Can the engine discover undeclared degeneracies and reject misspecified models? | Independently held truth, symmetry precision/recall, calibrated uncertainty and matched-cost experiments |
 | **Identifiability** | Can the full rational response alphabet beat the optimal six-query coarsened policy, and how does bounded noise change these results? | Explicit measurement class, exact compatible sets and matched scalar costs |
 | **Independent challenge** | Does the frozen theory engine generalize to independently authored mechanisms? | Sealed measurement bank and published outcomes, including failures |
 | **Continuous-time laws** | Can effective equations predict intermediate and future times? | Independently verified predictions and stronger standard baselines |
