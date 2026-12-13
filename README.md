@@ -175,6 +175,18 @@ node lab/unified.js --plan > acquisition-plan.json
 node lab/unified.js --replay capture.json fixed > replay-evidence.json
 ```
 
+
+## HOLOS THEORY — Effective mathematical law discovery
+
+[Theory engine and research results](theory/README.md) · [Executable](theory/run.js) · [Fresh paired benchmark](research/results/theory-002.json)
+
+The instrument-driven theory module generates sparse discrete-time equations, compares memory orders and nonlinear terms, freezes whole-trajectory predictions and selects an additional distinguishing stimulus. On 64 fresh simulated cases, the expanded grammar retains 51 effective models versus 40 for the original, at 780 scalar observations per run. All eight time-switching cases remain unresolved; hidden-state counts and microscopic physical laws are not identified. Six fresh RC simulations also pass the validation protocol. Exact simulated capture replay is verified; physical acquisition and predictive uncertainty calibration remain open.
+
+```sh
+node theory/run.js
+node theory/benchmark_v2.js > theory-results.json
+```
+
 ## Next frontiers
 
 The goal is a laboratory that can investigate a device without receiving its internal design, report independently supported mathematical properties, and identify the next experiment needed to resolve remaining ambiguity.
