@@ -10,6 +10,12 @@ Test whether non-Euclidean network topology can provide a measurable accuracy, l
 
 **Current finding:** on 1,920 synthetic held-out I/Q frames, the hyperbolic reservoir scored 44.22%, its degree-matched control 45.05%, and a conventional statistical baseline 60.83%. The current architecture has not earned a hardware scale-up. Negative findings are part of the laboratory record.
 
+### HOLOS V1–V4 program
+
+[Development record](research/003-holos-development.md) · [V1 invariant RF benchmark](experiments/rf_invariant.js) · [V2/V3 circuit verification and R1 exporter](validate_circuit.py) · [V4 hardware comparator](compare_hardware.py)
+
+Latest pilot: invariant hyperbolic reservoir 58.33%; stronger direct statistical baseline 70.57% on 1,920 fresh synthetic test frames. Two ideal circuit solvers agree across 724 frequency points. The R1 linear prototype is a proposal only; no independent SPICE validation or measured hardware acceleration yet.
+
 ## Enter the laboratory
 
 [Visual workbench source](docs/index.html) · [Learning curriculum](CURRICULUM.md) · [Experiment record](research/001-workbench-and-reservoir.md)
