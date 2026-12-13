@@ -1,5 +1,5 @@
 // Exact integer enclosures for finite-time spectral contrast.
-function contrast(){
+function contrast(requestedTimes){
  const assert=(v,m)=>{if(!v)throw Error(m)};
  const n=9,K=384,D=10n**30n,outScale=10n**15n;
  const ceil=(a,b)=>(a+b-1n)/b;
@@ -40,6 +40,7 @@ function contrast(){
   const minGap=Math.min(...values.flatMap((a,i)=>values.slice(i+1).map(b=>Math.max(Number(BigInt(a.scaledLower)-BigInt(b.scaledUpper)),Number(BigInt(b.scaledLower)-BigInt(a.scaledUpper)),0))))/1e15;
   return {t,tRational:[p0,q0],values,contrast:Math.max(...values.map(v=>v.point))-Math.min(...values.map(v=>v.point)),certifiedMinimumPairGap:minGap};
  }
+ if(requestedTimes)return requestedTimes.map(([p,q])=>evaluate(p,q));
  const times=[[1,100],[3,100],[1,10],[1,5],[3,10],[1,2],[3,4],[9,10],[99,100],[1,1],[101,100],[11,10],[5,4],[3,2],[2,1],[3,1],[4,1],[8,1],[16,1]];
  const rows=times.map(([p,q])=>evaluate(p,q));
  // Locate sign change of homogeneous dimension difference on a declared fine rational grid.
