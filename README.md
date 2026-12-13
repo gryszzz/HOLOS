@@ -75,9 +75,11 @@ Even complete local observation leaves homogeneous memberships ambiguous. The fu
 
 The nine-site intrinsic dimension targets are now enclosed by integer-arithmetic certificates. Their near-degeneracy at diffusion time one is close to an actual crossing between t=.999 and 1; the contrast at t=1.5 is much larger. This is scale dependence, not a demonstrated physical noise advantage.
 
-Across all 153 distinct site pairs and 97,240 known-size physical membership worlds, no single off-diagonal normalized resolvent query identifies total torus count. At s=.3, the optimal fixed cross-only schedule needs 12 scalar responses, versus 10 for diagonal type-only access. Adaptive cross-only and mixed-class optimality remain open. Region sizes are known (9/9); arbitrary unknown sizes are a different model.
+Across all 153 distinct site pairs and 97,240 known-size physical membership worlds, no single off-diagonal normalized resolvent query identifies total torus count. At s=.3, the optimal fixed cross-only schedule needs 12 scalar responses, versus 10 for diagonal type-only access. The optimal fixed mixed budget is also 10. An explicit adaptive mixed tree guarantees count in at most 6 scalar queries on the entire family; its optimal adaptive depth remains open. Region sizes are known (9/9); arbitrary unknown sizes are a different model.
 
-[Study and proofs](research/027-membership-contrast-crossport.md) · [Spectral evidence](research/results/membership-contrast-001.json) · [Cross-port evidence](research/results/membership-crossport-001.json)
+[Study and proofs](research/027-membership-contrast-crossport.md) · [Spectral evidence](research/results/membership-contrast-001.json) · [Cross-port evidence](research/results/membership-crossport-001.json) · [Refined crossing certificates](research/results/membership-crossing-001.json) · [Adaptive mixed tree](research/029-membership-mixed.md)
+
+The abstract type-only multi-region model also has an exact identification threshold determined by the minimum gap between total occupied-site weights of different type counts. Equal capacities have no cover-to-identification gap; unequal capacities may introduce a gap or make the count impossible to recover even with all site labels. [Composition theorem](research/028-type-composition.md) · [Evidence](research/results/type-composition-001.json).
 
 ### 04 — Conditional spectral-dimension certificates
 
@@ -212,7 +214,7 @@ python experiments/certify_joint.py --verify joint_certificates.json
 
 | Priority | Open question | Evidence required |
 |---|---|---|
-| **Identifiability** | Can adaptive or mixed diagonal/cross-port schedules improve the fixed scalar thresholds? | Explicit measurement class, exact compatible sets and matched scalar costs |
+| **Identifiability** | Can the verified six-query adaptive mixed upper bound be improved, and how does bounded noise change these results? | Explicit measurement class, exact compatible sets and matched scalar costs |
 | **Independent challenge** | Does the frozen theory engine generalize to independently authored mechanisms? | Sealed measurement bank and published outcomes, including failures |
 | **Continuous-time laws** | Can effective equations predict intermediate and future times? | Independently verified predictions and stronger standard baselines |
 | **Experimental design** | When does adaptive branching genuinely reduce target uncertainty? | Best fixed comparator, declared budget and worst-case or prior-based objective |
