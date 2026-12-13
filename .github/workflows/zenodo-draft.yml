@@ -1,0 +1,45 @@
+name: Zenodo evidence draft
+on:
+  workflow_dispatch:
+    inputs:
+      upload_draft:
+        description: "Create a NEW unpublished Zenodo draft (otherwise only verify and package)"
+        type: boolean
+        required: true
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: holos-zenodo-draft
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main' && github.repository == 'gryszzz/HOLOS'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: eee0d78187f3fe8dd60594b1f16abb050c1708c5
+          path: evidence
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify and package allowlisted evidence
+        run: node publication/zenodo-draft.js prepare evidence "$RUNNER_TEMP/holos-zenodo"
+      - name: Save package for inspection
+        uses: actions/upload-artifact@v4
+        with:
+          name: holos-m3-zenodo-review
+          path: ${{ runner.temp }}/holos-zenodo/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Create unpublished Zenodo draft
+        if: inputs.upload_draft
+        env:
+          ZENODO_ACCESS_TOKEN: ${{ secrets.ZENODO_ACCESS_TOKEN }}
+        run: node publication/zenodo-draft.js upload "$RUNNER_TEMP/holos-zenodo"

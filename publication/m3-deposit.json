@@ -1,0 +1,42 @@
+{
+  "sourceCommit": "eee0d78187f3fe8dd60594b1f16abb050c1708c5",
+  "paths": [
+    "LICENSE",
+    "discovery/README.md",
+    "discovery/m3-pilot.js",
+    "discovery/m3-pilot-result.json",
+    "discovery/m3-controls.js",
+    "discovery/m3-controls-result.json",
+    "discovery/m3-scorer.js",
+    "discovery/m3-scorer-result.json",
+    "discovery/verify-m3.js"
+  ],
+  "metadata": {
+    "title": "HOLOS Geometry-First Discovery Engine: M3 Pilot and Scale-Degeneracy Controls — Computational Evidence",
+    "upload_type": "dataset",
+    "description": "<p>Computational evidence and reproducibility code for a finite, noiseless rook/Shrikhande graph benchmark, joint geometry–diffusivity inference, diffusion-only negative controls, continuous uniform-scale symmetry, and an independently implemented bundle-cost scorer. The 30-read optimum applies only to the declared bundle menu. This is an authored synthetic benchmark, not independent external replication, a completed blinded M3.1 experiment, physical validation, or peer-reviewed research. The archive includes exact arithmetic regression checks and the pinned source revision.</p>",
+    "creators": [
+      {
+        "name": "Gryszkin, Anthony",
+        "orcid": "0009-0000-5010-0219"
+      }
+    ],
+    "access_right": "open",
+    "license": "MIT",
+    "version": "m3-pilot-eee0d78",
+    "keywords": [
+      "inverse geometry",
+      "observability",
+      "identifiability",
+      "cospectral graphs",
+      "reproducibility"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/gryszzz/HOLOS/tree/eee0d78187f3fe8dd60594b1f16abb050c1708c5",
+        "relation": "isDerivedFrom",
+        "scheme": "url"
+      }
+    ]
+  }
+}
