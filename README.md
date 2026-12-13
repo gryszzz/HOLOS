@@ -22,6 +22,12 @@ Latest pilot: invariant hyperbolic reservoir 58.33%; stronger direct statistical
 
 With eight sensors on an 85-node simulated network, a nonlinear hyperbolic model recovered both hidden sources in 59.17% of cases at the highest tested absolute noise level, versus 50.56% for a nonlinear degree-matched rewired control. At lower noise the rewired model won. This exploratory result does not establish a general geometry advantage. See the research record for controls and limitations.
 
+### Geometry as a computational resource
+
+[Experiment 005: nonlinear analog multiplication](research/005-geometry-as-resource.md) · Run `node experiments/geometry_product.js`.
+
+A biased cubic nonlinear network approximated the product of two analog inputs using only a linear boundary readout. On 1,200 held-out input pairs, mean per-seed R² was 0.774 for the hyperbolic network and 0.555 for its degree-matched rewired control without sensor noise; linear networks scored near zero. Both nonlinear models failed on average at the highest tested noise level. This is an exploratory simulation, not an efficient multiplier or a validated curvature advantage. Direct digital multiplication remains exact when both inputs are available.
+
 ## Enter the laboratory
 
 [Visual workbench source](docs/index.html) · [Learning curriculum](CURRICULUM.md) · [Experiment record](research/001-workbench-and-reservoir.md)
