@@ -1,0 +1,27 @@
+{
+  "schema": "holos.observability.node-test.v1",
+  "runtime": "v22.16.0",
+  "command": "node --test tests/observability.test.js",
+  "scope": "Targeted local execution; GitHub clone failed DNS. Exact JS files verified with git hash-object; archived inputs projected to all fields consumed by the fixed/separation-aware replay, checked against connector-side FNV-1a checksum (not cryptographic). Not CI or full checkout.",
+  "sourceBlobs": {
+    "geometry/observability.js": "db5e99590a455ac55ae9453bbd41c094e2ad00bb",
+    "geometry/refinement.js": "7da6359916c11af95d3b528e5fc8a668ce0f1303",
+    "tests/observability.test.js": "7ef065864cc2885f5692f610d94f83f2515ba865"
+  },
+  "archive": {
+    "path": "research/results/identifiability-001.json",
+    "originalBlob": "f0532235359fbfc61926e1b6acbaed1977d51b39",
+    "projectionLength": 1740,
+    "projectionFNV1a": "608cc2c9"
+  },
+  "tests": 4,
+  "pass": 4,
+  "fail": 0,
+  "skipped": 0,
+  "results": [
+    "generic partition and refinement",
+    "known eight-block family: hub degeneracy and minimal refinement (including decay tests)",
+    "bounded error uses compatible sets rather than overlapping equivalence cells",
+    "original fixed and separation-aware schedules reproduce archived widths"
+  ]
+}
