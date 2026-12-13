@@ -213,6 +213,37 @@
     {
       "sd": 0.00001,
       "differential": 0,
+      "offsetSD": 0.01,
+      "N": 20000,
+      "accuracy": 1,
+      "rawAccuracy": 1,
+      "accepted": 20000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.00001,
+      "differential": 0,
+      "offsetSD": 0.1,
+      "N": 20000,
+      "accuracy": 1,
+      "rawAccuracy": 0.88525,
+      "accepted": 20000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.00001,
+      "differential": 0,
+      "offsetSD": 0.5,
+      "N": 20000,
+      "accuracy": 1,
+      "rawAccuracy": 0.59205,
+      "accepted": 20000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.00001,
+      "differential": 0.00001,
+      "offsetSD": 0.01,
       "N": 20000,
       "accuracy": 1,
       "rawAccuracy": 1,
@@ -222,6 +253,27 @@
     {
       "sd": 0.00001,
       "differential": 0.00001,
+      "offsetSD": 0.1,
+      "N": 20000,
+      "accuracy": 1,
+      "rawAccuracy": 0.88525,
+      "accepted": 20000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.00001,
+      "differential": 0.00001,
+      "offsetSD": 0.5,
+      "N": 20000,
+      "accuracy": 1,
+      "rawAccuracy": 0.59205,
+      "accepted": 20000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.0001,
+      "differential": 0,
+      "offsetSD": 0.01,
       "N": 20000,
       "accuracy": 1,
       "rawAccuracy": 1,
@@ -231,6 +283,27 @@
     {
       "sd": 0.0001,
       "differential": 0,
+      "offsetSD": 0.1,
+      "N": 20000,
+      "accuracy": 1,
+      "rawAccuracy": 0.8853,
+      "accepted": 20000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.0001,
+      "differential": 0,
+      "offsetSD": 0.5,
+      "N": 20000,
+      "accuracy": 1,
+      "rawAccuracy": 0.59205,
+      "accepted": 20000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.0001,
+      "differential": 0.0001,
+      "offsetSD": 0.01,
       "N": 20000,
       "accuracy": 1,
       "rawAccuracy": 1,
@@ -240,6 +313,27 @@
     {
       "sd": 0.0001,
       "differential": 0.0001,
+      "offsetSD": 0.1,
+      "N": 20000,
+      "accuracy": 1,
+      "rawAccuracy": 0.88525,
+      "accepted": 20000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.0001,
+      "differential": 0.0001,
+      "offsetSD": 0.5,
+      "N": 20000,
+      "accuracy": 1,
+      "rawAccuracy": 0.59205,
+      "accepted": 20000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.001,
+      "differential": 0,
+      "offsetSD": 0.01,
       "N": 20000,
       "accuracy": 1,
       "rawAccuracy": 1,
@@ -249,6 +343,27 @@
     {
       "sd": 0.001,
       "differential": 0,
+      "offsetSD": 0.1,
+      "N": 20000,
+      "accuracy": 1,
+      "rawAccuracy": 0.88525,
+      "accepted": 20000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.001,
+      "differential": 0,
+      "offsetSD": 0.5,
+      "N": 20000,
+      "accuracy": 1,
+      "rawAccuracy": 0.59225,
+      "accepted": 20000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.001,
+      "differential": 0.001,
+      "offsetSD": 0.01,
       "N": 20000,
       "accuracy": 1,
       "rawAccuracy": 1,
@@ -258,15 +373,27 @@
     {
       "sd": 0.001,
       "differential": 0.001,
+      "offsetSD": 0.1,
       "N": 20000,
       "accuracy": 1,
-      "rawAccuracy": 1,
+      "rawAccuracy": 0.88475,
+      "accepted": 20000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.001,
+      "differential": 0.001,
+      "offsetSD": 0.5,
+      "N": 20000,
+      "accuracy": 1,
+      "rawAccuracy": 0.59235,
       "accepted": 20000,
       "wrongAccepted": 0
     },
     {
       "sd": 0.01,
       "differential": 0,
+      "offsetSD": 0.01,
       "N": 20000,
       "accuracy": 0.92455,
       "rawAccuracy": 1,
@@ -275,10 +402,51 @@
     },
     {
       "sd": 0.01,
+      "differential": 0,
+      "offsetSD": 0.1,
+      "N": 20000,
+      "accuracy": 0.92455,
+      "rawAccuracy": 0.88485,
+      "accepted": 10000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.01,
+      "differential": 0,
+      "offsetSD": 0.5,
+      "N": 20000,
+      "accuracy": 0.92455,
+      "rawAccuracy": 0.59225,
+      "accepted": 10000,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.01,
       "differential": 0.01,
+      "offsetSD": 0.01,
       "N": 20000,
       "accuracy": 0.88445,
       "rawAccuracy": 1,
+      "accepted": 9613,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.01,
+      "differential": 0.01,
+      "offsetSD": 0.1,
+      "N": 20000,
+      "accuracy": 0.88445,
+      "rawAccuracy": 0.88335,
+      "accepted": 9613,
+      "wrongAccepted": 0
+    },
+    {
+      "sd": 0.01,
+      "differential": 0.01,
+      "offsetSD": 0.5,
+      "N": 20000,
+      "accuracy": 0.88445,
+      "rawAccuracy": 0.5923,
       "accepted": 9613,
       "wrongAccepted": 0
     }
