@@ -11,7 +11,7 @@ const cases=[
  ['membership_crossing','membership-crossing-001'],['membership_crossport','membership-crossport-001'],
  ['membership_crossport_audit','membership-crossport-audit-001'],['type_composition','type-composition-001'],
  ['membership_mixed','membership-mixed-001'],['membership_mixed_audit','membership-mixed-audit-001'],
- ['limits_of_knowledge','limits-001'],['multiscale_limits','limits-multiscale-001']
+ ['limits_of_knowledge','limits-001'],['multiscale_limits','limits-multiscale-001'],['multiscale_extended','limits-multiscale-extended-001']
 ];
 function read(name){return JSON.parse(fs.readFileSync(path.join(root,'research/results',name+'.json'),'utf8'))}
 function blob(name){const b=fs.readFileSync(path.join(root,'research/results',name+'.json'));return createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex')}
