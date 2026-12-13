@@ -1,0 +1,4498 @@
+{
+  "schema": "holos.lab.v1",
+  "budget": 18,
+  "noiseBound": 0.00002,
+  "worlds": 60,
+  "solverError": 1.0039258868665968e-9,
+  "summary": {
+    "baseline": {
+      "signatures": {
+        "linear": {
+          "initial-readout-nonlinearity": 0,
+          "postinitial-nonlinearity": 0,
+          "scaling-compatible": 12
+        },
+        "cubic": {
+          "initial-readout-nonlinearity": 0,
+          "postinitial-nonlinearity": 12,
+          "scaling-compatible": 0
+        },
+        "sensor": {
+          "initial-readout-nonlinearity": 12,
+          "postinitial-nonlinearity": 0,
+          "scaling-compatible": 0
+        },
+        "weak-cubic": {
+          "initial-readout-nonlinearity": 0,
+          "postinitial-nonlinearity": 0,
+          "scaling-compatible": 12
+        },
+        "mixed": {
+          "initial-readout-nonlinearity": 12,
+          "postinitial-nonlinearity": 0,
+          "scaling-compatible": 0
+        }
+      },
+      "earlyReject": 36,
+      "earlyInitialTest": 36,
+      "predictionsPassed": 84,
+      "predictionsTotal": 120,
+      "linearGeometry": 12,
+      "nonlinearConditionalGeometry": 12
+    },
+    "refined": {
+      "signatures": {
+        "linear": {
+          "initial-readout-nonlinearity": 0,
+          "postinitial-nonlinearity": 0,
+          "scaling-compatible": 12
+        },
+        "cubic": {
+          "initial-readout-nonlinearity": 0,
+          "postinitial-nonlinearity": 12,
+          "scaling-compatible": 0
+        },
+        "sensor": {
+          "initial-readout-nonlinearity": 12,
+          "postinitial-nonlinearity": 0,
+          "scaling-compatible": 0
+        },
+        "weak-cubic": {
+          "initial-readout-nonlinearity": 0,
+          "postinitial-nonlinearity": 0,
+          "scaling-compatible": 12
+        },
+        "mixed": {
+          "initial-readout-nonlinearity": 12,
+          "postinitial-nonlinearity": 0,
+          "scaling-compatible": 0
+        }
+      },
+      "earlyReject": 36,
+      "earlyInitialTest": 36,
+      "predictionsPassed": 117,
+      "predictionsTotal": 120,
+      "linearGeometry": 12,
+      "nonlinearConditionalGeometry": 12
+    }
+  },
+  "byType": {
+    "linear": {
+      "baseline": 24,
+      "refined": 24
+    },
+    "cubic": {
+      "baseline": 12,
+      "refined": 22
+    },
+    "sensor": {
+      "baseline": 17,
+      "refined": 24
+    },
+    "weak-cubic": {
+      "baseline": 24,
+      "refined": 24
+    },
+    "mixed": {
+      "baseline": 7,
+      "refined": 23
+    }
+  },
+  "records": [
+    {
+      "id": 0,
+      "type": "linear",
+      "family": "cycle",
+      "localTruth": 1.0889951490014906,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6906252629263775,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6906118230604428,
+              "error": 0.0000134398659347168,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3797882560204604,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.3797934014957639,
+              "error": 0.0000051454753035029555,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.9473323312180475,
+            1.284957829526551
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6906252629263775,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6906237098180736,
+              "error": 0.0000015531083038533566,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3797882560204604,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.37979864699442484,
+              "error": 0.00001039097396443589,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.9471606135209276,
+            1.2822623132762705
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "type": "cubic",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5769330039782574,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5592935209212904,
+              "error": 0.017639483056967054,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.29285857189666636,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.28151639529096356,
+              "error": 0.011342176605702803,
+              "passed": false
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5500330925721277,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.5593085148029667,
+              "error": 0.009275422230838992,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.27387804657516046,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.2815272926108951,
+              "error": 0.007649246035734636,
+              "passed": false
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "sensor",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5722180075430726,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5663075347115901,
+              "error": 0.005910472831482494,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.33695999747797784,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.33509647073503573,
+              "error": 0.001863526742942101,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5662534642187929,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.5662856357173119,
+              "error": 0.00003217149851908463,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3350587589011346,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3350730198762379,
+              "error": 0.000014260975103264073,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "weak-cubic",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5870942011936389,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.5870922854028078,
+              "error": 0.0000019157908310862837,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.32388976610400044,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.3238815163537847,
+              "error": 0.000008249750215738594,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.9167420326416719,
+            1.25788197663073
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5870942011936389,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.5871134935325751,
+              "error": 0.000019292338936272024,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.32388976610400044,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.32386371731625746,
+              "error": 0.000026048787742982693,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.9142691989461177,
+            1.2593305461617845
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "mixed",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5834268509632276,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5731343772588743,
+              "error": 0.010292473704353267,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2985329958341874,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.29372018228736785,
+              "error": 0.004812813546819561,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5721598711208239,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.5731186925126872,
+              "error": 0.0009588213918633182,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2928528541351884,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.2937080350711111,
+              "error": 0.0008551809359226836,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "linear",
+      "family": "grid",
+      "localTruth": 1.7508254413887991,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.44897002274643255,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.4489626740212256,
+              "error": 0.000007348725206968165,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.17325773034427797,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.17328069393023646,
+              "error": 0.000022963585958490906,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.5338950688241626,
+            2.0409026414708396
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.44897002274643255,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.4489900963990839,
+              "error": 0.00002007365265133121,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.17325773034427797,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.17327419853525033,
+              "error": 0.000016468190972368513,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.5315174366736257,
+            2.044457742326356
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "cubic",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.2943428311432198,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.29363032497783675,
+              "error": 0.0007125061653830422,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.1053421380873585,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.10510676707082234,
+              "error": 0.00023537101653615944,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.29353196642080653,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.29362085447974057,
+              "error": 0.00008888805893403351,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.10515125309767999,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.1051059234971068,
+              "error": 0.000045329600573185136,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "sensor",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.3338127653820759,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.3327053205286912,
+              "error": 0.0011074448533847092,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.13981625342640208,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.13961652089143237,
+              "error": 0.00019973253496971544,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.33275772382794133,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.33273895715464047,
+              "error": 0.0000187666733008629,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.1396677784127918,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.13962132913898742,
+              "error": 0.000046449273804372027,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "weak-cubic",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.3470259704506846,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.3470302211824833,
+              "error": 0.000004250731798660645,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.11219110766129461,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.11220074638403346,
+              "error": 0.00000963872273884725,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.7238365779356177,
+            2.517915485102499
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.3470259704506846,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.3470269649324781,
+              "error": 9.94481793470392e-7,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.11219110766129461,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.11221120645285909,
+              "error": 0.000020098791564476803,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.7266813866501,
+            2.517739613525052
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "mixed",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.3668225231425248,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.3603020104365564,
+              "error": 0.006520512705968373,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.14431558236701406,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.14241801871545628,
+              "error": 0.001897563651557771,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.35938692750161083,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3603018613105967,
+              "error": 0.0009149338089858849,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.14215244222838458,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.14243413060555252,
+              "error": 0.00028168837716793793,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "linear",
+      "family": "mixed",
+      "localTruth": 1.145731476650979,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6520539044615904,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6520526468771108,
+              "error": 0.0000012575844795525981,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.34838792551292563,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.348408707209539,
+              "error": 0.000020781696613347833,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.9938182257009626,
+            1.3487217541949166
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6520539044615904,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6520556048751966,
+              "error": 0.0000017004136062537256,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.34838792551292563,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.3483904709209058,
+              "error": 0.0000025454079801701113,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.9957363973469214,
+            1.3494171132538788
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "cubic",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.7263259957802888,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.7195701275315882,
+              "error": 0.006755868248700558,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3649132651889347,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.359736138943817,
+              "error": 0.00517712624511768,
+              "passed": false
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.7179873434849606,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.7195761926537195,
+              "error": 0.001588849168758899,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3580336597811714,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.35972355447645443,
+              "error": 0.001689894695283023,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "sensor",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6234008776285815,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.6161461655833659,
+              "error": 0.007254712045215661,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.34465843123643347,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.34265810539789654,
+              "error": 0.0020003258385369316,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6161715384697032,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.6161553378295426,
+              "error": 0.000016200640160612956,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3426625149274234,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3426511727518045,
+              "error": 0.00001134217561887807,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "weak-cubic",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.8036846512997897,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.8036947846566717,
+              "error": 0.000010133356881936173,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.4193577751882245,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.4193650658458618,
+              "error": 0.000007290657637326614,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.118250925478837,
+            1.408623802860242
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.8036846512997897,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.8037070640268938,
+              "error": 0.00002241272710412634,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.4193577751882245,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.4193637850210403,
+              "error": 0.0000060098328158453285,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.11993149951042,
+            1.4092963153672013
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "mixed",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5185460104472361,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5109425323144622,
+              "error": 0.007603478132773955,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2997629829675017,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.2958604551160101,
+              "error": 0.0039025278514915884,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5105331223518755,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.51095791880873,
+              "error": 0.0004247964568544482,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2953408533646098,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.29586482611245923,
+              "error": 0.0005239727478494327,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "linear",
+      "family": "cycle",
+      "localTruth": 1.0031787410318378,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6222681105410067,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6222729440972555,
+              "error": 0.0000048335562488066586,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3525574256790681,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.3525360254863371,
+              "error": 0.000021400192731002576,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.8723985519020246,
+            1.1981212623485729
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6222681105410067,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6222914377155688,
+              "error": 0.000023327174562104425,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3525574256790681,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.35254604830405684,
+              "error": 0.00001137737501127889,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.8703646377924917,
+            1.19779276786117
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "cubic",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5916976856187393,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5833310080228337,
+              "error": 0.008366677595905592,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.298062621705221,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.2925673092347798,
+              "error": 0.005495312470441216,
+              "passed": false
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.580739531181592,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.5833126087651924,
+              "error": 0.0025730775836003694,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2905036378607342,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.29258298387377013,
+              "error": 0.002079346013035943,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "sensor",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.650636870478009,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.647081465036592,
+              "error": 0.00355540544141697,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3457480534488867,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.34481464726544075,
+              "error": 0.0009334061834459506,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6470942772877044,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.6471061729029962,
+              "error": 0.000011895615291801498,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3448104362453576,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3448359737257017,
+              "error": 0.000025537480344062224,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "type": "weak-cubic",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.7329474030103453,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.7329636742175265,
+              "error": 0.000016271207181173253,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3714522417522766,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.3714173950824418,
+              "error": 0.00003484666983477602,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.1443456328654649,
+            1.4713489214795727
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.7329474030103453,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.7329514892079763,
+              "error": 0.000004086197630925881,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3714522417522766,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.3714443733639733,
+              "error": 0.000007868388303300389,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.1426133813923296,
+            1.4712149757994697
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "type": "mixed",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.48021708792038675,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.46798953415048583,
+              "error": 0.012227553769900923,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2604619622204206,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.2543651051800747,
+              "error": 0.006096857040345904,
+              "passed": false
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.4663689210636546,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.468020456264981,
+              "error": 0.0016515352013264373,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.25294870706045847,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.2543977352828768,
+              "error": 0.0014490282224183249,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "type": "linear",
+      "family": "grid",
+      "localTruth": 1.6451204274935018,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.7425811180687178,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.7425920427656941,
+              "error": 0.000010924696976277737,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3197589083014092,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.31975532621933306,
+              "error": 0.0000035820820761256478,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.5220576373696337,
+            1.786058659343716
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.7425811180687178,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.7425860720042348,
+              "error": 0.000004953935516915919,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3197589083014092,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.3197536081434057,
+              "error": 0.000005300158003485045,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.5232450931655537,
+            1.786194569786298
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "type": "cubic",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.3741543661209165,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.3715328704678866,
+              "error": 0.002621495653029937,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.16363059747410455,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.16247422671791237,
+              "error": 0.001156370756192182,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.371063297501815,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.37153000683047277,
+              "error": 0.00046670932865777726,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.16220053576834537,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.1624381604632556,
+              "error": 0.0002376246949102323,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "type": "sensor",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6187988804616666,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.6128010523672602,
+              "error": 0.00599782809440641,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.27700132766332664,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.27593869810765825,
+              "error": 0.0010626295556683818,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6127906955763642,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.6128012958538919,
+              "error": 0.000010600277527639257,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.27589606273813727,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.27590828367427206,
+              "error": 0.00001222093613478803,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "type": "weak-cubic",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.4311002071291836,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.43112270311164513,
+              "error": 0.000022495982461512298,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.15113677155281122,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.15115985346864025,
+              "error": 0.00002308191582903185,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.6159404033171982,
+            2.3491870876987044
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.4311002071291836,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.43108605372232234,
+              "error": 0.000014153406861283635,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.15113677155281122,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.15113509085652466,
+              "error": 0.0000016806962865600905,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.6188398216470494,
+            2.3496547623278006
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "type": "mixed",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.4495634122344072,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.4334006039139372,
+              "error": 0.016162808320470012,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.20866408548177215,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.2019936436390642,
+              "error": 0.006670441842707958,
+              "passed": false
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.4298460396725191,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.4334070616486599,
+              "error": 0.003561021976140777,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.19953763857990228,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.20197453284821917,
+              "error": 0.0024368942683168915,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "type": "linear",
+      "family": "mixed",
+      "localTruth": 0.8119014863348452,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.7206305345341971,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.7206475503719001,
+              "error": 0.00001701583770297166,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.4511950357136566,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.45118927174223483,
+              "error": 0.000005763971421768321,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.6851774874747801,
+            1.000310697823101
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.7206305345341971,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.7206171152306682,
+              "error": 0.00001341930352893872,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.4511950357136566,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.45117581277266045,
+              "error": 0.00001922294099615529,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.6850256407831044,
+            0.9996429699365167
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "type": "cubic",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6691265436192625,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.6628472735554679,
+              "error": 0.006279270063794584,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3315528199714887,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.32712129305127463,
+              "error": 0.0044315269202140906,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6614404682147048,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.6628599455382815,
+              "error": 0.0014194773235767233,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.32574518676620845,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3271134859029708,
+              "error": 0.001368299136762341,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "type": "sensor",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6155164796039423,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.6081223242326332,
+              "error": 0.007394155371309052,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3564852781103437,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.35422107726676594,
+              "error": 0.002264200843577757,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6080989527546965,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.6080981033394924,
+              "error": 8.494152040627867e-7,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.35425860071681037,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.35421892193973264,
+              "error": 0.00003967877707772294,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "type": "weak-cubic",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6666905470628746,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6666790453848243,
+              "error": 0.00001150167805030744,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.39262630294190226,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.39260710196816345,
+              "error": 0.000019200973738808802,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.7824820826474005,
+            1.1417932048757233
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6666905470628746,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6666979316157289,
+              "error": 0.00000738455285431705,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.39262630294190226,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.39261059846240076,
+              "error": 0.000015704479501499335,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.7824157261013573,
+            1.1411754397078877
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "type": "mixed",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5308317507752043,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5217462807370227,
+              "error": 0.009085470038181609,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.34405399389037133,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.3381825962120373,
+              "error": 0.005871397678334056,
+              "passed": false
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5210963711474275,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.5217282740919728,
+              "error": 0.0006319029445452928,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.33732388735148033,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3381917445275452,
+              "error": 0.0008678571760648568,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "type": "linear",
+      "family": "cycle",
+      "localTruth": 1.1798038683136387,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6397611462604993,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6397842532389305,
+              "error": 0.000023106978431219893,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.33564002545886873,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.3356520795981026,
+              "error": 0.000012054139233885763,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.0249193749409125,
+            1.3879573285886904
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6397611462604993,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6397693537179261,
+              "error": 0.000008207457426800957,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.33564002545886873,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.33566687973488113,
+              "error": 0.000026854276012400202,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.0257961444100352,
+            1.3880306272932228
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "type": "cubic",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.52403730483072,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5142394897871896,
+              "error": 0.009797815043530389,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2950534647085933,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.2877912076620459,
+              "error": 0.007262257046547371,
+              "passed": false
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5106173955680302,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.5142276973902308,
+              "error": 0.003610301822200568,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2844928751727709,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.28781165962009503,
+              "error": 0.0033187844473241412,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "type": "sensor",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.599579902922476,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5946217279273144,
+              "error": 0.004958174995161602,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.34916380587808793,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.34759491940006243,
+              "error": 0.0015688864780254996,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5945742998151542,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.594613042654401,
+              "error": 0.000038742839246763694,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.34762383994334345,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3476210231793821,
+              "error": 0.0000028167639613552176,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "type": "weak-cubic",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.8144224195971839,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.8144169098201648,
+              "error": 0.000005509777019074846,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.4196501368793305,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.41968869530435643,
+              "error": 0.000038558425025925214,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.154836532978649,
+            1.428038373017459
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.8144224195971839,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.8144113316712969,
+              "error": 0.000011087925886998917,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.4196501368793305,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.4196804509049467,
+              "error": 0.000030314025616207108,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.1573973375361495,
+            1.4264544047218575
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "type": "mixed",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5348976458733958,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5174949554814879,
+              "error": 0.017402690391907893,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2823002660151472,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.2722844173793825,
+              "error": 0.010015848635764657,
+              "passed": false
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5119153088079725,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.5174924844566655,
+              "error": 0.005577175648692978,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2673626515020141,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.27228182480124336,
+              "error": 0.004919173299229251,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "type": "linear",
+      "family": "grid",
+      "localTruth": 1.6802657868473234,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5379445727786162,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.5379337708977746,
+              "error": 0.000010801880841571077,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.21873543968868936,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.21874531193857794,
+              "error": 0.000009872249888576157,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.4604974620217064,
+            1.962721864291776
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5379445727786162,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.5379344069969976,
+              "error": 0.000010165781618609593,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.21873543968868936,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.21874837118170937,
+              "error": 0.000012931493020007512,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.459012424508287,
+            1.9583807382932052
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "type": "cubic",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.48005342199067713,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.47106737971931323,
+              "error": 0.008986042271363903,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.1815099931105364,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.17793763888706507,
+              "error": 0.0035723542234713246,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.4677750625616154,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.4710711229425818,
+              "error": 0.0032960603809664146,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.1764908868867932,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.17794634995146708,
+              "error": 0.0014554630646738675,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "type": "sensor",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.45132469329400504,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.44727061733596496,
+              "error": 0.004054075958040082,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.18862741493625776,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.1880023260417462,
+              "error": 0.0006250888945115718,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.4472082880066156,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.447237467683279,
+              "error": 0.00002917967666338228,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.1879862617963599,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.18797668892741878,
+              "error": 0.000009572868941126744,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "type": "weak-cubic",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6394089261082452,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6394096120108915,
+              "error": 6.859026463468254e-7,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.26515106361234,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.26514754795155526,
+              "error": 0.000003515660784714214,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.544131931623953,
+            1.87254720305819
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6394089261082452,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6394195694822511,
+              "error": 0.000010643374005914197,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.26515106361234,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.26512756265849846,
+              "error": 0.000023500953841515404,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.540572783955391,
+            1.8737867153573797
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "type": "mixed",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.4165876800695357,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.4107721490671448,
+              "error": 0.005815531002390906,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.1744454488639896,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.17274304351240607,
+              "error": 0.0017024053515835302,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.41027704102318957,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.4107452136625498,
+              "error": 0.00046817263936022036,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.17256102286338212,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.17272871004061985,
+              "error": 0.0001676871772377242,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "type": "linear",
+      "family": "mixed",
+      "localTruth": 1.0910710162094965,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.9322110482539321,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.9322063375138189,
+              "error": 0.00000471074011321182,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.5323323796875744,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.5323000700481186,
+              "error": 0.00003230963945577425,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.0120326050913866,
+            1.1841729324383443
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.9322110482539321,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.9322225092332693,
+              "error": 0.000011460979337241106,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.5323323796875744,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.5322913883976029,
+              "error": 0.00004099128997148149,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.0107143048817724,
+            1.1853365428703777
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "type": "cubic",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6607571969734995,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.6537984828720934,
+              "error": 0.006958714101406138,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.33173563222469094,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.326773139995646,
+              "error": 0.004962492229044935,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6520371661014591,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.6537777617155894,
+              "error": 0.0017405956141303136,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3251479195325123,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3267701101664009,
+              "error": 0.001622190633888576,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "type": "sensor",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5441588645258205,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5382459963792728,
+              "error": 0.0059128681465476784,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3146399592233592,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.3128123289162811,
+              "error": 0.0018276303070781097,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5382792570511866,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.5382683823468144,
+              "error": 0.000010874704372221267,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.31288273965051655,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3128149509083066,
+              "error": 0.00006778874220997322,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "type": "weak-cubic",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 1.0573685369170422,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 1.0573750188750664,
+              "error": 0.000006481958024107115,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.6395682663463371,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6395821616308565,
+              "error": 0.000013895284519338524,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.9448771784546899,
+            1.0502251019826196
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 1.0573685369170422,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 1.0573605119666534,
+              "error": 0.000008024950388874075,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.6395682663463371,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6395904354441526,
+              "error": 0.000022169097815494254,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            0.9450395714792135,
+            1.0500843275406937
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "type": "mixed",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.42069653135233276,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.4146567657330808,
+              "error": 0.006039765619251958,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.20998028742520566,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.2077422711825099,
+              "error": 0.0022380162426957617,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.4141811930230878,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.41464536594871326,
+              "error": 0.0004641729256254501,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.20751400522807442,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.2077561968170766,
+              "error": 0.00024219158900218307,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "type": "linear",
+      "family": "cycle",
+      "localTruth": 1.2112778128352606,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.7833340274874923,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.7833354078881052,
+              "error": 0.0000013804006129269908,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.41433735005731515,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.41436285852851384,
+              "error": 0.00002550847119869859,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.0768344067374875,
+            1.376085892884112
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.7833340274874923,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.7833271152277832,
+              "error": 0.000006912259709057622,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.41433735005731515,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.4143424359843511,
+              "error": 0.000005085927035963778,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.0778465529701644,
+            1.376453854413501
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "cubic",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5739075566454109,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5698833594596622,
+              "error": 0.004024197185748757,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3038850425038224,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.30102496489054026,
+              "error": 0.0028600776132821637,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5690421317338121,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.5698781739233857,
+              "error": 0.0008360421895735604,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.30028605692311305,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3010101941676481,
+              "error": 0.0007241372445350724,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "type": "sensor",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6697533704383053,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.6605435761201822,
+              "error": 0.009209794318123077,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3735725811391511,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.3710363973362044,
+              "error": 0.0025361838029466788,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6605610453682126,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.6605414977079511,
+              "error": 0.00001954766026146526,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3709755265434216,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3710272784345829,
+              "error": 0.00005175189116130019,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "type": "weak-cubic",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.743294116597335,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.7433069303719496,
+              "error": 0.000012813774614595097,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3963286981684005,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.39634074594275115,
+              "error": 0.000012047774350654183,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.041157503560183,
+            1.351639455656155
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.743294116597335,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.743307959083764,
+              "error": 0.000013842486428994327,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3963286981684005,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.39633727886240017,
+              "error": 0.000008580693999671318,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.0423388165534289,
+            1.352154412885691
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "mixed",
+      "family": "cycle",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6115922919546886,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5950812772168536,
+              "error": 0.016511014737835006,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.32329059140203414,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.31485327401653246,
+              "error": 0.008437317385501686,
+              "passed": false
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5932518163452726,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.5950854130527135,
+              "error": 0.0018335967074408765,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3126961398636378,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3148554587574521,
+              "error": 0.002159318893814266,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "type": "linear",
+      "family": "grid",
+      "localTruth": 2.0409532407338777,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.4998800345293857,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.4998875060707265,
+              "error": 0.000007471541340842158,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.17224732511302465,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.17223065169487858,
+              "error": 0.000016673418146068153,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.8104455851205987,
+            2.3168082206796963
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.4998800345293857,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.49989474903063197,
+              "error": 0.000014714501246293477,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.17224732511302465,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.17223848825706878,
+              "error": 0.000008836855955873801,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.8100901766138848,
+            2.3160494801763125
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "type": "cubic",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5641025646859908,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5607358186936583,
+              "error": 0.0033667459923325538,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.23358781635142298,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.23188362711670357,
+              "error": 0.0017041892347194054,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5602143199763463,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.5607461687776092,
+              "error": 0.0005318488012628908,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.23157495128030112,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.23189711550016437,
+              "error": 0.0003221642198632524,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "type": "sensor",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.46348465630359553,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.46138207372051726,
+              "error": 0.002102582583078272,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.20429406126359176,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.20390600826684477,
+              "error": 0.00038805299674699034,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.46137952010113353,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.46139553092851365,
+              "error": 0.000016010827380119608,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2039243060693758,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.20392514847157614,
+              "error": 8.424022003294951e-7,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "type": "weak-cubic",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.44201551211931034,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.4420345503954735,
+              "error": 0.00001903827616317466,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.1451934397949724,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.14516343058214573,
+              "error": 0.00003000921282667046,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.7900915924504768,
+            2.4880295488327686
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.44201551211931034,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.44201111472751536,
+              "error": 0.00000439739179497467,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.1451934397949724,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.1451882226081477,
+              "error": 0.000005217186824696407,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.794538093526518,
+            2.4829994128217536
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "mixed",
+      "family": "grid",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.36742752225936975,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.35967666655112246,
+              "error": 0.007750855708247295,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.13745182728705066,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.13548881700067458,
+              "error": 0.0019630102863760768,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.3587799473054963,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.35969633800720985,
+              "error": 0.0009163907017135653,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.1351942427121347,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.1355192608479471,
+              "error": 0.00032501813581239936,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "linear",
+      "family": "mixed",
+      "localTruth": 1.3205879681355488,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6228513463565313,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6228649090386003,
+              "error": 0.00001356268206897937,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3041146209477407,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.3041157656402498,
+              "error": 0.0000011446925090585758,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.136526949885826,
+            1.5597249611871256
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6228513463565313,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.6228476876187332,
+              "error": 0.0000036587377980623614,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3041146209477407,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.3041118613087929,
+              "error": 0.000002759638947802401,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.1371121432792946,
+            1.559652229653112
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "type": "cubic",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5773329784813789,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.5720358271741066,
+              "error": 0.005297151307272263,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.30974296402883794,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.30594157833859115,
+              "error": 0.0038013856902467946,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "postinitial-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5708633886084239,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.572061712878285,
+              "error": 0.0011983242698611063,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.3048870043978599,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.30594332582840483,
+              "error": 0.0010563214305449597,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "type": "sensor",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6374569983557533,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.6286775412955148,
+              "error": 0.008779457060238527,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.39463767474879696,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.3915907075052134,
+              "error": 0.0030469672435835538,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.6286602299485646,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.6286665341237386,
+              "error": 0.000006304175173998949,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.39156486066476154,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.3915581068162977,
+              "error": 0.000006753848463825207,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "type": "weak-cubic",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5680530557843526,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.5680381470531309,
+              "error": 0.000014908731221674465,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2924838893798471,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.29251164951942393,
+              "error": 0.000027760139576837872,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.0219619990946889,
+            1.4118366505047473
+          ],
+          "parity": true,
+          "weakScaling": true
+        },
+        {
+          "mode": "refined",
+          "signature": "scaling-compatible",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.5680530557843526,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.5680702470054003,
+              "error": 0.00001719122104770765,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.2924838893798471,
+              "model": "linear scaling",
+              "tolerance": 0.005,
+              "observed": 0.29248470065177884,
+              "error": 8.112719317443506e-7,
+              "passed": true
+            }
+          ],
+          "geometry": [
+            1.0201431707188489,
+            1.41457159811042
+          ],
+          "parity": true,
+          "weakScaling": true
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "type": "mixed",
+      "family": "mixed",
+      "localTruth": null,
+      "results": [
+        {
+          "mode": "baseline",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.39467517949354625,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.3887489177928753,
+              "error": 0.005926261700670954,
+              "passed": false
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.17214766865063835,
+              "model": "odd cubic interpolant",
+              "tolerance": 0.005,
+              "observed": 0.1704516195072312,
+              "error": 0.0016960491434071523,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        },
+        {
+          "mode": "refined",
+          "signature": "initial-readout-nonlinearity",
+          "predictions": [
+            {
+              "a": 1.5,
+              "t": 0.5,
+              "value": 0.38831432704116325,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.38874412486919013,
+              "error": 0.0004297978280268788,
+              "passed": true
+            },
+            {
+              "a": 1.5,
+              "t": 1.5,
+              "value": 0.17017771193320205,
+              "model": "readout-corrected odd quintic candidate",
+              "tolerance": 0.005,
+              "observed": 0.17043032246085668,
+              "error": 0.00025261052765462866,
+              "passed": true
+            }
+          ],
+          "geometry": null,
+          "parity": true,
+          "weakScaling": false
+        }
+      ]
+    }
+  ],
+  "exampleLedger": {
+    "schema": "holos.lab.v1",
+    "mode": "refined",
+    "budget": 18,
+    "observations": [
+      {
+        "a": 1,
+        "t": 0.5,
+        "y": 0.4604168419509183,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "physics"
+      },
+      {
+        "a": 2,
+        "t": 0.5,
+        "y": 0.9208325163069204,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "physics"
+      },
+      {
+        "a": 1,
+        "t": 1.5,
+        "y": 0.2531921706803069,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "physics"
+      },
+      {
+        "a": 2,
+        "t": 1.5,
+        "y": 0.5063679542019117,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "physics"
+      },
+      {
+        "a": 1,
+        "t": 0,
+        "y": 1.0000161323092924,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "physics"
+      },
+      {
+        "a": 2,
+        "t": 0,
+        "y": 2.0000015599717154,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "physics"
+      },
+      {
+        "a": 0.5,
+        "t": 0.5,
+        "y": 0.2301915106314345,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "additional model fit"
+      },
+      {
+        "a": 0.5,
+        "t": 1.5,
+        "y": 0.126604650878849,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "additional model fit"
+      },
+      {
+        "a": 1.5,
+        "t": 0.5,
+        "y": 0.6906237098180736,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "held-out prediction"
+      },
+      {
+        "a": 1.5,
+        "t": 1.5,
+        "y": 0.37979864699442484,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "held-out prediction"
+      },
+      {
+        "a": 0.5,
+        "t": 1,
+        "y": 0.1563874866069402,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "geometry"
+      },
+      {
+        "a": 0.5,
+        "t": 0.75,
+        "y": 0.18353082251489905,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "geometry"
+      },
+      {
+        "a": 0.5,
+        "t": 0.5,
+        "y": 0.23022506720473232,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "geometry"
+      },
+      {
+        "a": 0.5,
+        "t": 1.25,
+        "y": 0.1388882589565498,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "geometry"
+      },
+      {
+        "a": 0.5,
+        "t": 1.5,
+        "y": 0.1265880623839316,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "geometry"
+      },
+      {
+        "a": -1,
+        "t": 0.5,
+        "y": -0.46043157360277953,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "parity"
+      },
+      {
+        "a": 0.25,
+        "t": 0.5,
+        "y": 0.11508924229587282,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "weak-amplitude check"
+      },
+      {
+        "a": 1,
+        "t": 1,
+        "y": 0.3127266723522992,
+        "error": 0.00002,
+        "cost": 1,
+        "purpose": "repeatability"
+      }
+    ],
+    "events": [
+      {
+        "division": "PHYSICS",
+        "kind": "scaling-test",
+        "t": 0.5,
+        "value": -0.000001167594916196002,
+        "error": 0.00006000000000000001,
+        "reject": false
+      },
+      {
+        "division": "DISCOVERY",
+        "kind": "choice",
+        "time": 1.5,
+        "reason": "challenge scaling at later time"
+      },
+      {
+        "division": "PHYSICS",
+        "kind": "scaling-test",
+        "t": 1.5,
+        "value": -0.000016387158702113602,
+        "error": 0.00006000000000000001,
+        "reject": false
+      },
+      {
+        "division": "PHYSICS",
+        "kind": "scaling-test",
+        "t": 0,
+        "value": -0.00003070464686949492,
+        "error": 0.00006000000000000001,
+        "reject": false
+      },
+      {
+        "division": "OBSERVER",
+        "kind": "hypotheses",
+        "signature": "scaling-compatible",
+        "linearScalingRejected": false,
+        "unresolved": [
+          "exact governing law",
+          "internal connectivity",
+          "global dimension"
+        ]
+      },
+      {
+        "division": "PHYSICS",
+        "kind": "predictions",
+        "predictions": [
+          {
+            "a": 1.5,
+            "t": 0.5,
+            "value": 0.6906252629263775,
+            "model": "linear scaling",
+            "tolerance": 0.005
+          },
+          {
+            "a": 1.5,
+            "t": 1.5,
+            "value": 0.3797882560204604,
+            "model": "linear scaling",
+            "tolerance": 0.005
+          }
+        ]
+      },
+      {
+        "division": "MATTER",
+        "kind": "simulated-validation",
+        "results": [
+          {
+            "a": 1.5,
+            "t": 0.5,
+            "value": 0.6906252629263775,
+            "model": "linear scaling",
+            "tolerance": 0.005,
+            "observed": 0.6906237098180736,
+            "error": 0.0000015531083038533566,
+            "passed": true
+          },
+          {
+            "a": 1.5,
+            "t": 1.5,
+            "value": 0.3797882560204604,
+            "model": "linear scaling",
+            "tolerance": 0.005,
+            "observed": 0.37979864699442484,
+            "error": 0.00001039097396443589,
+            "passed": true
+          }
+        ],
+        "physical": false
+      },
+      {
+        "division": "GEOMETRY",
+        "kind": "local-dimension",
+        "time": 1,
+        "interval": [
+          0.9471606135209276,
+          1.2822623132762705
+        ],
+        "conditionalOn": "linear symmetric diffusion, linear readout, bounded errors",
+        "global": "unresolved"
+      },
+      {
+        "division": "HOLOGRAPHY",
+        "kind": "access-limit",
+        "claim": "single-port observations do not establish unique interior",
+        "publishedReplication": false
+      }
+    ],
+    "signature": "scaling-compatible",
+    "early": {
+      "scalingRejected": false,
+      "initialReadoutTested": false
+    },
+    "predictions": [
+      {
+        "a": 1.5,
+        "t": 0.5,
+        "value": 0.6906252629263775,
+        "model": "linear scaling",
+        "tolerance": 0.005,
+        "observed": 0.6906237098180736,
+        "error": 0.0000015531083038533566,
+        "passed": true
+      },
+      {
+        "a": 1.5,
+        "t": 1.5,
+        "value": 0.3797882560204604,
+        "model": "linear scaling",
+        "tolerance": 0.005,
+        "observed": 0.37979864699442484,
+        "error": 0.00001039097396443589,
+        "passed": true
+      }
+    ],
+    "geometry": [
+      0.9471606135209276,
+      1.2822623132762705
+    ],
+    "parity": true,
+    "weakScaling": true
+  }
+}
