@@ -47,7 +47,7 @@ The [instrument layer](instrument/README.md) supplies controlled voltage stimuli
 
 ## Research manuscript
 
-[**Precision–cost tradeoffs in finite geometric observation models**](paper/manuscript.md) — frozen-scope draft for review. [Prior-work audit](paper/literature-audit.md) · [Artifact verification and limitations](paper/REPRODUCIBILITY.md) · [Clean-checkout workflow status](https://github.com/gryszzz/HOLOS/actions/workflows/paper-reproduce.yml).
+[**Certified Spectral Blindness and Precision–Cost Tradeoffs in Finite Geometric Observation Models**](paper/manuscript.md) — frozen-scope draft for review. [Prior-work audit](paper/literature-audit.md) · [Artifact verification and limitations](paper/REPRODUCIBILITY.md) · [Clean-checkout workflow status](https://github.com/gryszzz/HOLOS/actions/workflows/paper-reproduce.yml).
 
 ## Research highlights
 
@@ -192,7 +192,7 @@ node theory/challenge.js --smoke
 
 The expanded observability suite passed all five tests on Node.js 22 in a targeted local run with Git blob-verified sources and the checked refinement-input projection. [Execution evidence](research/results/observability-node-002.json).
 
-The historical nine-archive regression runner uses an absolute numeric tolerance of $10^{-6}$. A manual reproduction workflow is available; automatic and scheduled jobs are disabled. The independent evaluation remains pending, and the status of each local execution is documented rather than inferred from the existence of a workflow.
+The [paper clean-checkout verification record](research/results/paper-verification-001.json) documents 13 reproduced geometry modules and 5/5 observability tests; the [Ubuntu 24.04 retry](https://github.com/gryszzz/HOLOS/actions/runs/49165541017) passed. The final editorial release still requires its own verification. The historical nine-archive regression runner uses an absolute numeric tolerance of $10^{-6}$. A manual reproduction workflow is available; automatic and scheduled jobs are disabled. The independent evaluation remains pending, and the status of each local execution is documented rather than inferred from the existence of a workflow.
 
 To regenerate and verify the spectral-ratio endpoint witnesses:
 
