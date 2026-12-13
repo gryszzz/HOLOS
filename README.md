@@ -1,6 +1,43 @@
-# Hyperbolic Simulation Engine
+# Hyperbolic Simulation Engine / HOLOS
 
-An independent, reproducible research project exploring how negatively curved network geometry changes physical and computational dynamics.
+**Independent research laboratory for non-Euclidean geometry, circuit physics, signal processing and experimental computation.**
+
+## Enter the laboratory
+
+[Visual workbench source](docs/index.html) · [Learning curriculum](CURRICULUM.md) · [Experiment record](research/001-workbench-and-reservoir.md)
+
+Clone or download the repository and open `docs/index.html` in a browser. It is a standalone HTML file; no web server, dependencies or API keys are needed. GitHub's source viewer is not the running application. GitHub Pages has not been enabled.
+
+| Laboratory | Current capability |
+|---|---|
+| Circuit dynamics | Select source/probe, animate RC diffusion, solve LC AC response, export CSV |
+| Boundary intelligence | Blind single-source localization and seeded synthetic benchmark |
+| Hardware design | Representative schematic, component counts and downloadable SPICE netlists |
+| Reservoir computing | Train a ridge readout; compare a hyperbolic graph, degree-matched control and spectral baseline |
+| Verification | Numerical checks and explicit limitations in the experiment record |
+
+```sh
+git clone https://github.com/gryszzz/hyperbolic-simulation-engine.git
+cd hyperbolic-simulation-engine
+python experiment.py
+# Optional Python labs: install numpy in a virtual environment first
+python labs.py
+# Optional reservoir pilot: requires Node.js, no packages
+node experiments/reservoir.js
+```
+
+## Repository map
+
+```text
+docs/index.html              Visual research workbench
+experiment.py                Geometry and RC diffusion core (Python)
+labs.py                      Spectra, waves, audio and netlist generator
+experiments/reservoir.js     Trained reservoir pilot with controls
+research/                    Reproducible results and limitations
+CURRICULUM.md                Study plan and mastery gates
+```
+
+The browser and Python implementations are currently separate numerical prototypes; they are not yet a single shared engine. Initial numerical checks and a synthetic reservoir pilot have run, but the browser UI, independent SPICE comparison and physical hardware remain unverified. No scheduled CI or paid compute is needed.
 
 ## Experiment 001 — Geometry and RC diffusion
 
