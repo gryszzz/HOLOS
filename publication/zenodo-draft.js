@@ -3,12 +3,12 @@ const fs=require("node:fs");
 const path=require("node:path");
 const crypto=require("node:crypto");
 const cp=require("node:child_process");
-const manifest=require("./m3-deposit.json");
+const manifest=require("./paper1-deposit.json");
 function validateManifest(m){
  const assert=(ok,msg)=>{if(!ok)throw Error(msg)};
- assert(/^[a-f0-9]{40}$/.test(m.sourceCommit),"Invalid source commit");
- assert(m.paths.length===9&&new Set(m.paths).size===9,"Invalid path allowlist");
- assert(m.paths.every(p=>p==="LICENSE"||/^discovery\/[a-zA-Z0-9.-]+$/.test(p)),"Invalid archive path");
+ assert(m.sourceCommit=== "d005006cd285ff57ccba069501bc4ea25d0dd029","Unexpected pinned source");
+ assert(m.paths.length===42&&new Set(m.paths).size===m.paths.length,"Invalid allowlist");
+ assert(m.paths.every(p=>p==="LICENSE"||p==="CITATION.cff"||/^(?:geometry|tests)\/[a-zA-Z0-9_.-]+\.js$/.test(p)||/^research\/results\/[a-zA-Z0-9_.-]+\.json$/.test(p)||/^research\/0(?:2[4-9]|30)-[a-zA-Z0-9_.-]+\.md$/.test(p)||/^paper\/figures\/[a-zA-Z0-9_.-]+\.svg$/.test(p)),"Invalid archive path");
  assert(m.metadata.upload_type==="dataset"&&m.metadata.creators.length===1&&m.metadata.creators[0].orcid==="0009-0000-5010-0219","Invalid metadata");
 }
 async function createDraft({metadata,files,request,onDraft}){
@@ -41,23 +41,35 @@ function prepare(evidenceDir,out){
  validateManifest(manifest);
  const sha=cp.execFileSync("git",["-C",evidenceDir,"rev-parse","HEAD"],{encoding:"utf8"}).trim();
  if(sha!==manifest.sourceCommit)throw Error("Evidence checkout mismatch");
- // Reproduce the pinned archives before packaging; no token in this step.
- cp.execFileSync(process.execPath,[path.join(evidenceDir,"discovery","verify-m3.js")],{stdio:"inherit"});
+ // Reproduce the exact extracted deposit content before providing credentials.
  fs.mkdirSync(out,{recursive:true});
- const zip=path.resolve(out,"holos-m3-evidence.zip");
+ const zip=path.resolve(out,"holos-paper1-evidence.zip");
  cp.execFileSync("git",["-C",evidenceDir,"archive","--format=zip","--output="+zip,sha,"--",...manifest.paths]);
- const item=fileInfo(zip);
- fs.writeFileSync(path.join(out,"SHA256SUMS"),item.sha256+"  "+item.name+"\n");
+ const temp=fs.mkdtempSync(path.join(require("node:os").tmpdir(),"holos-paper1-"));
+ try{
+  cp.execFileSync("unzip",["-q",zip,"-d",temp]);
+  let log="Pinned source: "+sha+"\nNode.js: "+process.version+"\n";
+  for(const args of [["tests/reproduce-paper.js"],["--test","tests/observability.test.js"]]){
+   const run=cp.spawnSync(process.execPath,args,{cwd:temp,encoding:"utf8",timeout:720000,maxBuffer:32*1024*1024});
+   if(run.error||run.status!==0)throw Error("Archive reproduction failed: "+args.join(" ")+"\n"+String(run.stderr||"").slice(-3000));
+   log+="\n$ node "+args.join(" ")+"\n"+run.stdout;
+   console.log("Passed: node "+args.join(" "));
+  }
+  fs.writeFileSync(path.join(out,"verification.txt"),log);
+ }finally{fs.rmSync(temp,{recursive:true,force:true});}
+ fs.copyFileSync(path.join(__dirname,"paper1-archive-README.txt"),path.join(out,"README.txt"));
  fs.writeFileSync(path.join(out,"metadata.json"),JSON.stringify(manifest.metadata,null,2)+"\n");
- console.log("Verified pinned evidence; archive SHA-256: "+item.sha256);
+ const names=["holos-paper1-evidence.zip","verification.txt","README.txt","metadata.json"];
+ fs.writeFileSync(path.join(out,"SHA256SUMS"),names.map(n=>{const f=fileInfo(path.join(out,n));return f.sha256+"  "+f.name+"\n"}).join(""));
+ console.log("Verified extracted archive and wrote SHA256SUMS.");
 }
 async function upload(out){
  const token=process.env.ZENODO_ACCESS_TOKEN;
  if(!token)throw Error("ZENODO_ACCESS_TOKEN not configured");
  validateManifest(manifest);
- const files=["holos-m3-evidence.zip","SHA256SUMS","metadata.json"].map(n=>fileInfo(path.join(out,n)));
- if(files[1].bytes.toString()!==files[0].sha256+"  "+files[0].name+"\n")throw Error("Local checksum mismatch");
- if(JSON.stringify(JSON.parse(files[2].bytes.toString()))!==JSON.stringify(manifest.metadata))throw Error("Metadata mismatch");
+ const files=["holos-paper1-evidence.zip","verification.txt","README.txt","metadata.json","SHA256SUMS"].map(n=>fileInfo(path.join(out,n)));
+ if(files.at(-1).bytes.toString()!==files.slice(0,-1).map(f=>f.sha256+"  "+f.name+"\n").join(""))throw Error("Local checksum mismatch");
+ if(JSON.stringify(JSON.parse(files.find(f=>f.name==="metadata.json").bytes.toString()))!==JSON.stringify(manifest.metadata))throw Error("Metadata mismatch");
  const request=async(method,url,body,type)=>{
   const u=new URL(url);
   if(u.origin!=="https://zenodo.org"||u.search||u.hash||u.username||u.password||!/^(\/api\/deposit\/depositions(?:\/\d+(?:\/files)?)?|\/api\/files\/[a-fA-F0-9-]{36}\/[a-zA-Z0-9._-]+)$/.test(u.pathname))throw Error("Unexpected API URL");

@@ -1,0 +1,76 @@
+{
+  "sourceCommit": "d005006cd285ff57ccba069501bc4ea25d0dd029",
+  "paths": [
+    "LICENSE",
+    "CITATION.cff",
+    "geometry/limits_of_knowledge.js",
+    "geometry/membership.js",
+    "geometry/membership_contrast.js",
+    "geometry/membership_crossing.js",
+    "geometry/membership_crossport.js",
+    "geometry/membership_crossport_audit.js",
+    "geometry/membership_mixed.js",
+    "geometry/membership_mixed_audit.js",
+    "geometry/multiscale_extended.js",
+    "geometry/multiscale_limits.js",
+    "geometry/observability.js",
+    "geometry/refinement.js",
+    "geometry/type_composition.js",
+    "research/results/identifiability-001.json",
+    "research/results/observability-001.json",
+    "research/results/observability-refinement-001.json",
+    "research/results/observability-decay-001.json",
+    "research/results/membership-001.json",
+    "research/results/membership-contrast-001.json",
+    "research/results/membership-crossing-001.json",
+    "research/results/membership-crossport-001.json",
+    "research/results/membership-crossport-audit-001.json",
+    "research/results/type-composition-001.json",
+    "research/results/membership-mixed-001.json",
+    "research/results/membership-mixed-audit-001.json",
+    "research/results/limits-001.json",
+    "research/results/limits-multiscale-001.json",
+    "research/results/limits-multiscale-extended-001.json",
+    "research/results/paper-verification-001.json",
+    "tests/reproduce-paper.js",
+    "tests/observability.test.js",
+    "paper/figures/precision-cost.svg",
+    "paper/figures/scale-partitions.svg",
+    "research/024-identifiability.md",
+    "research/025-observability-calculator.md",
+    "research/026-membership.md",
+    "research/027-membership-contrast-crossport.md",
+    "research/028-type-composition.md",
+    "research/029-membership-mixed.md",
+    "research/030-limits-of-knowledge.md"
+  ],
+  "metadata": {
+    "title": "HOLOS: Certified Spectral Blindness and Precision–Cost Tradeoffs — Computational Evidence and Reproducibility Archive",
+    "upload_type": "dataset",
+    "description": "<p>Versioned computational evidence for HOLOS’s first research milestone on finite geometric observation models. Contains source code, integer and rational certificates, archived numerical results, figures, research reports and executable reproduction tests from the pinned Paper 1 snapshot.</p><p>The case study establishes a sign-changing spectral-dimension crossing in an intrinsic disjoint-union graph, sampled-scale separation dominance over 24 candidate diffusion times, and fixed versus adaptive scalar resolvent query results in a separate hub-coupled graph. Exact enumeration covers 97,240 admissible worlds. Ten fixed mixed queries are necessary and sufficient; six adaptive queries suffice and are optimal on the coarsened alphabet only. The full rational adaptive optimum remains open.</p><p>Results are conditional on the stated finite models. This is a research artifact, not a peer-reviewed article, physical validation, or general geometry reconstruction. The manuscript remains under review and is excluded. Exact certificate comparisons and explicitly tolerated floating-point display comparisons are used.</p>",
+    "creators": [
+      {
+        "name": "Gryszkin, Anthony",
+        "orcid": "0009-0000-5010-0219"
+      }
+    ],
+    "access_right": "open",
+    "license": "MIT",
+    "version": "0.1.0-research",
+    "keywords": [
+      "inverse problems",
+      "geometric observability",
+      "spectral dimension",
+      "query complexity",
+      "identifiability",
+      "reproducible research"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/gryszzz/HOLOS/tree/d005006cd285ff57ccba069501bc4ea25d0dd029",
+        "relation": "isDerivedFrom",
+        "scheme": "url"
+      }
+    ]
+  }
+}

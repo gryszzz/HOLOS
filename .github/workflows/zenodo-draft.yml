@@ -1,5 +1,9 @@
-name: Zenodo evidence draft
+name: Zenodo Paper 1 evidence draft
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/zenodo-draft.yml'
   workflow_dispatch:
     inputs:
       upload_draft:
@@ -16,14 +20,14 @@ jobs:
   prepare:
     if: github.ref == 'refs/heads/main' && github.repository == 'gryszzz/HOLOS'
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          ref: eee0d78187f3fe8dd60594b1f16abb050c1708c5
+          ref: d005006cd285ff57ccba069501bc4ea25d0dd029
           path: evidence
           persist-credentials: false
       - uses: actions/setup-node@v4
@@ -34,12 +38,12 @@ jobs:
       - name: Save package for inspection
         uses: actions/upload-artifact@v4
         with:
-          name: holos-m3-zenodo-review
+          name: holos-paper1-zenodo-review
           path: ${{ runner.temp }}/holos-zenodo/
           if-no-files-found: error
           retention-days: 7
       - name: Create unpublished Zenodo draft
-        if: inputs.upload_draft
+        if: github.event_name == 'workflow_dispatch' && inputs.upload_draft
         env:
           ZENODO_ACCESS_TOKEN: ${{ secrets.ZENODO_ACCESS_TOKEN }}
         run: node publication/zenodo-draft.js upload "$RUNNER_TEMP/holos-zenodo"
