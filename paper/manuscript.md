@@ -87,13 +87,13 @@ $$
 d_s(t)=-2t\frac{P'(t)}{P(t)}.
 $$
 
-Each block has adjacency matrix $H$ and $L=4I-H$. Vertex transitivity gives closed-walk counts $a_j=(H^j)_{00}$. With $F(t)=\sum_{j\ge0}a_jt^j/j!$, the dimension equals $2t(4-F'/F)$. For the mixed world, add the block heat traces before taking the ratio. In particular,
+Each block has adjacency matrix $H$ and $L=4I-H$. Vertex transitivity gives closed-walk counts $a_j=(H^j)_{00}$. With $F(t)=\sum_{j\ge0}a_jt^j/j!$, the dimension equals $2t(4-F'/F)$. The standard graph heat-trace representation (see [7]) makes the direct-sum mixture transparent. If $P=\sum_i a_iP_i$ with positive constant weights $a_i$, differentiation gives $d_s=\sum_i\omega_i d_i$, where $\omega_i=a_iP_i/\sum_j a_jP_j>0$ and $\sum_i\omega_i=1$. Thus the dimension lies between the component dimensions and coincides with both at a two-component crossing. This is an elementary consequence of trace additivity and the definition, not a new lemma. For the intrinsic mixed world, in particular,
 
 $$
 d_{RT}=\frac{P_Rd_{RR}+P_Td_{TT}}{P_R+P_T}.
 $$
 
-The positive weights force the mixed value strictly between the homogeneous values unless all three coincide. Certified opposite signs of $d_{RR}-d_{TT}$ at the endpoints 0.999754985868 and 0.999754985869 prove by continuity the existence of a common crossing $t_*$ strictly inside this interval. This is an exact noninjectivity certificate on the target domain; no uniqueness of the crossing is proved. At $t=1.5$ the certified ordering is RR > RT > TT and each target is identified by an exact measurement.
+The positive weights force the mixed value strictly between the homogeneous values unless all three coincide. Certified opposite signs of $d_{RR}-d_{TT}$ at the endpoints 0.999754985868 and 0.999754985869 prove by continuity the existence of a common crossing $t_*$ strictly inside this interval. This certified sign-changing crossing is an exact noninjectivity certificate on the target domain. A root persists under sufficiently small continuous perturbations preserving the endpoint signs, and the common coincidence follows whenever the additive two-component construction is preserved. Neither uniqueness nor transversality is claimed. Uniform rescaling of the combinatorial Laplacian gives $d_{cL}(t)=d_L(ct)$ for $c>0$, so the crossing time rescales inversely; its proximity to unity has no established invariant significance. At $t=1.5$ the certified ordering is RR > RT > TT and each target is identified by an exact measurement.
 
 ![Target partitions and sampled scale contrast](figures/scale-partitions.svg)
 
@@ -161,5 +161,7 @@ The model assumes known capacities and unrestricted membership, ideal graph resp
 4. Engl, H. W., Hanke, M., and Neubauer, A. *Regularization of Inverse Problems*. Kluwer, 1996.
 5. Huffstutler, T., Kapshikar, U., Miloschewsky, D., and Podder, S. [A Framework for Ruling out Quantum Speedups](https://doi.org/10.4230/LIPIcs.MFCS.2026.10). MFCS 2026, Definition 25 and Lemma 28.
 6. [Bounded Depth Circuits with Weighted Symmetric Gates: Satisfiability, Lower Bounds and Compression](https://doi.org/10.4230/LIPIcs.MFCS.2016.82). MFCS 2016.
+
+7. Tsitsulin, A., Mottin, D., Karras, P., Bronstein, A., and Müller, E. [NetLSD: Hearing the Shape of a Graph](https://arxiv.org/abs/1805.10712). KDD 2018. Cited for graph heat-trace representation, not for the particular dimension-mixture formula.
 
 The manuscript bibliography is provisional and requires final bibliographic and related-work review before submission.
