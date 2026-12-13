@@ -22,6 +22,8 @@ test('known eight-block family: hub degeneracy and minimal refinement', () => {
   for (const c of r.certificates) {
     assert(BigInt(c.decay.numerator) < BigInt(c.decay.denominator));
     assert.equal(c.decay.strictlyBelowOne, true);
+    assert.deepEqual(c.hubCoupling, {numerator:'1',denominator:'8192'});
+    assert.equal(c.signCheck.finiteSumExceedsTail,true);
     assert.equal(c.decay.approximate, Number(c.decay.numerator)/Number(c.decay.denominator));
   }
   assert.throws(()=>calc.separationCertificate(0,10));
@@ -49,4 +51,19 @@ test('original fixed and separation-aware schedules reproduce archived widths', 
   const r = replay();
   assert.equal(r.results.length,8);
   assert(r.results.every(r=>r.stages.every(s=>s.coverage===256)));
+});
+
+test('unknown membership separates descriptive labels from physical site uncertainty', () => {
+  const r = require('../geometry/membership.js')();
+  const {known,labelDescriptions,physicalMembership} = r.results;
+  assert.equal(known.worlds,4);
+  assert.equal(labelDescriptions.worlds,8);
+  assert.equal(physicalMembership.worlds,97240);
+  assert.equal(physicalMembership.stages[2].cellCount,4);
+  assert.equal(physicalMembership.stages[2].maxTargetCardinality,2);
+  assert.equal(known.stages[2].maxTargetCardinality,1);
+  assert.equal(physicalMembership.stages[9].maxCountDiameter,1);
+  assert.equal(physicalMembership.stages[10].maxCountDiameter,0);
+  assert.equal(physicalMembership.stages[18].largestCell,24310);
+  assert(r.certificate.finiteDifferenceExceedsTail);
 });
