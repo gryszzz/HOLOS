@@ -40,6 +40,12 @@ Fresh tests with degree- and exact port-distance-matched controls show a topolog
 
 The ideal active RC model has been translated into physical units and cross-checked with DOP853 and Radau across 12 input configurations. The netlist remains untested in SPICE; no component-level schematic or physical device exists.
 
+### HOLOS Compiler v0.1
+
+[Discovery experiment and results](research/007-geometry-compiler.md) · [Selected geometry](docs/compiler-001.svg) · [Task specification](compiler/example.json)
+
+Run `node experiments/geometry_compiler.js compiler/example.json result.json`. The compiler pilot evaluates 20 designs under a fixed graph and sensor budget, selects on development data, and exports a fitted network and held-out results. On the multiscale sensing task, a hierarchical architecture won both seeded searches; numerical convergence and physical validation remain open.
+
 ## Enter the laboratory
 
 [Visual workbench source](docs/index.html) · [Learning curriculum](CURRICULUM.md) · [Experiment record](research/001-workbench-and-reservoir.md)
