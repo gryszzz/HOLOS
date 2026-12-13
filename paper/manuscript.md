@@ -77,9 +77,11 @@ The two extremes give a lower bound, and their midpoint attains it. This standar
 
 ## 3. A finite geometric instance: spectral scale and blindness
 
-Consider two nine-site blocks of independently chosen type R or T with arbitrary unknown membership and ascending site-ID internal ordering. R is the degree-four circulant on nine vertices with offsets ±1 and ±2; T is the periodic 3-by-3 square grid. There are \binom{17}{8}=24310$ unlabeled partitions (canonical first block contains site zero) and 97240 worlds after choosing types. The target $q$ is the number of T blocks, so $q=0,1,2$.
+Consider two nine-site blocks of independently chosen type R or T with arbitrary unknown membership and ascending site-ID internal ordering. R is the degree-four circulant on nine vertices with offsets ±1 and ±2; T is the periodic 3-by-3 square grid. There are $\binom{17}{8}=24310$ unlabeled partitions (canonical first block contains site zero) and 97240 worlds after choosing types. The target $q$ is the number of T blocks, so $q=0,1,2$.
 
-In this section the observable is the intrinsic spectral dimension of the uncoupled two-block graph, not the response of a single port. For Laplacian $L$ and normalized heat trace $P(t)=\operatorname{tr}(e^{-tL})/n$,
+Throughout, $L$ denotes the unnormalized combinatorial graph Laplacian (degree minus adjacency), not the normalized graph Laplacian. We distinguish the intrinsic 18-vertex graph with Laplacian $L_{\mathrm{int}}=L_1\oplus L_2$ from the 19-vertex observation graph with Laplacian $L_f$, formed by adding a common hub with edge weight $g=1/18$ to every hidden site. The spectral observable concerns only the intrinsic graph; the scalar resolvent measurements in Section 4 concern only the hub-coupled observation graph. The direct sum makes the intrinsic heat trace additive over components (with size weights when normalized); that direct-sum identity does not transfer to the hub-coupled graph.
+
+For any intrinsic graph or component with $n$ vertices, define the heat trace normalized by vertex count, $P(t)=\operatorname{tr}(e^{-tL})/n$, and its spectral dimension
 
 $$
 d_s(t)=-2t\frac{P'(t)}{P(t)}.
@@ -109,7 +111,7 @@ For 24 rational candidate times from 0.01 to 100, $t_d=1.5$ strictly dominates e
 
 ## 4. Fixed versus adaptive scalar resolvent queries
 
-Now couple every hidden site to a common hub with weight $g=1/18$. For the full Laplacian $L_f$ the permitted observation is one normalized scalar $s[(sI+L_f)^{-1}]_{ji}$ at $s=3/10$, either diagonal ($j=i$) or a distinct unordered pair. No simultaneous drives, other frequencies, arbitrary linear combinations, or hub stimuli are included. Scalar query count does not model energy, experimental setup time or hardware cost.
+We now use the distinct 19-vertex hub-coupled observation graph defined in Section 3, with coupling $g=1/18$. For its full Laplacian $L_f$ the permitted observation is one normalized scalar $s[(sI+L_f)^{-1}]_{ji}$ at $s=3/10$, either diagonal ($j=i$) or a distinct unordered pair. No simultaneous drives, other frequencies, arbitrary linear combinations, or hub stimuli are included. Scalar query count does not model energy, experimental setup time or hardware cost.
 
 The hidden block matrix is $D_r=(s+g)I+L_r$. Since $D_r^{-1}\mathbf1=\mathbf1/(s+g)$, elimination of the hub gives the common additive correction
 
