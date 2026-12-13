@@ -1,0 +1,159 @@
+{
+  "schema": "holos.primitive-cost.v1",
+  "scope": "Exact distance-only subcase with known candidate vertex labellings and supplied spectrum, all 120 pairs unit cost. Not arbitrary relabelings, not noisy, not an optimum for the original unrestricted membership problem.",
+  "candidateQueries": 120,
+  "reports": [
+    {
+      "spectrum": [
+        [
+          0,
+          1
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          32,
+          9
+        ]
+      ],
+      "worlds": [
+        "rook/1/1",
+        "rook/2/4",
+        "shrikhande/1/1",
+        "shrikhande/2/4"
+      ],
+      "primitiveMinimax": 2,
+      "bundleMinimax": 30,
+      "oneQuerySeparators": 0,
+      "subproblems": 5,
+      "plan": {
+        "cost": 2,
+        "pair": [
+          0,
+          1
+        ],
+        "branches": {
+          "1": {
+            "cost": 1,
+            "pair": [
+              0,
+              2
+            ],
+            "branches": {
+              "1": {
+                "cost": 0,
+                "target": "rook/1/1"
+              },
+              "2": {
+                "cost": 0,
+                "target": "shrikhande/1/1"
+              }
+            }
+          },
+          "2": {
+            "cost": 1,
+            "pair": [
+              0,
+              2
+            ],
+            "branches": {
+              "2": {
+                "cost": 0,
+                "target": "rook/2/4"
+              },
+              "4": {
+                "cost": 0,
+                "target": "shrikhande/2/4"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "spectrum": [
+        [
+          0,
+          1
+        ],
+        [
+          64,
+          6
+        ],
+        [
+          128,
+          9
+        ]
+      ],
+      "worlds": [
+        "rook/1/4",
+        "shrikhande/1/4"
+      ],
+      "primitiveMinimax": 1,
+      "bundleMinimax": 30,
+      "oneQuerySeparators": 32,
+      "subproblems": 1,
+      "plan": {
+        "cost": 1,
+        "pair": [
+          0,
+          2
+        ],
+        "branches": {
+          "1": {
+            "cost": 0,
+            "target": "rook/1/4"
+          },
+          "2": {
+            "cost": 0,
+            "target": "shrikhande/1/4"
+          }
+        }
+      }
+    },
+    {
+      "spectrum": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "worlds": [
+        "rook/2/1",
+        "shrikhande/2/1"
+      ],
+      "primitiveMinimax": 1,
+      "bundleMinimax": 30,
+      "oneQuerySeparators": 32,
+      "subproblems": 1,
+      "plan": {
+        "cost": 1,
+        "pair": [
+          0,
+          2
+        ],
+        "branches": {
+          "2": {
+            "cost": 0,
+            "target": "rook/2/1"
+          },
+          "4": {
+            "cost": 0,
+            "target": "shrikhande/2/1"
+          }
+        }
+      }
+    }
+  ],
+  "checks": "passed"
+}

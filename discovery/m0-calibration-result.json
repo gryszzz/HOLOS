@@ -1,0 +1,464 @@
+{
+  "schema": "holos.m0.calibration.v1",
+  "scope": "Synthetic one-dimensional uniform-scale metric with known hop counts, authored fixed-seed simulator; matched-prior marginal coverage only, not held-out graph or adversarial probabilistic validation.",
+  "config": {
+    "seed": 12783139,
+    "trials": 12000,
+    "prior": [
+      1,
+      3
+    ],
+    "relaxedPrior": [
+      0.5,
+      4
+    ],
+    "noiseBound": 0.2,
+    "relaxedNoiseBound": 0.3,
+    "knownHopCounts": [
+      1,
+      2,
+      3
+    ],
+    "credibleLevels": [
+      0.5,
+      0.9,
+      0.95
+    ],
+    "gridStep": 0.25,
+    "eventThreshold": 2,
+    "coverageTolerance": 0.02
+  },
+  "setMembership": {
+    "coverageHits": 12000,
+    "trials": 12000,
+    "sharpEndpointChecks": 24000,
+    "meanWidth": 0.093762787,
+    "relaxedNoiseCoverage": 12000,
+    "relaxedNoiseMeanWidth": 0.178912125,
+    "proof": "Intersect all exact scalar inequalities with positive-length domain; each active endpoint is attainable, so no smaller consistent interval is justified. Coverage for valid bounded errors follows analytically."
+  },
+  "bayesian": {
+    "prior": "Uniform [1,3]",
+    "likelihood": "Independent Uniform[-0.2,0.2] additive noise",
+    "posterior": "Uniform on the intersection of the prior support and consistent interval; density zero outside",
+    "coverage": [
+      {
+        "level": 0.5,
+        "hits": 6054,
+        "fraction": 0.5045,
+        "withinDeclaredTolerance": true
+      },
+      {
+        "level": 0.9,
+        "hits": 10837,
+        "fraction": 0.903083333,
+        "withinDeclaredTolerance": true
+      },
+      {
+        "level": 0.95,
+        "hits": 11420,
+        "fraction": 0.951666667,
+        "withinDeclaredTolerance": true
+      }
+    ],
+    "meanSupportWidth": 0.092035282,
+    "brierScore": 0.006841988,
+    "reliability": [
+      {
+        "lo": 0,
+        "hi": 0.1,
+        "count": 5777,
+        "meanProbability": 0.000529201,
+        "empiricalFrequency": 0.000865501
+      },
+      {
+        "lo": 0.1,
+        "hi": 0.2,
+        "count": 64,
+        "meanProbability": 0.151843532,
+        "empiricalFrequency": 0.125
+      },
+      {
+        "lo": 0.2,
+        "hi": 0.3,
+        "count": 46,
+        "meanProbability": 0.248723911,
+        "empiricalFrequency": 0.239130435
+      },
+      {
+        "lo": 0.3,
+        "hi": 0.4,
+        "count": 51,
+        "meanProbability": 0.351664559,
+        "empiricalFrequency": 0.352941176
+      },
+      {
+        "lo": 0.4,
+        "hi": 0.5,
+        "count": 56,
+        "meanProbability": 0.451879643,
+        "empiricalFrequency": 0.392857143
+      },
+      {
+        "lo": 0.5,
+        "hi": 0.6,
+        "count": 44,
+        "meanProbability": 0.552730071,
+        "empiricalFrequency": 0.636363636
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.7,
+        "count": 50,
+        "meanProbability": 0.653921425,
+        "empiricalFrequency": 0.6
+      },
+      {
+        "lo": 0.7,
+        "hi": 0.8,
+        "count": 43,
+        "meanProbability": 0.745467553,
+        "empiricalFrequency": 0.790697674
+      },
+      {
+        "lo": 0.8,
+        "hi": 0.9,
+        "count": 42,
+        "meanProbability": 0.84744443,
+        "empiricalFrequency": 0.880952381
+      },
+      {
+        "lo": 0.9,
+        "hi": 1,
+        "count": 5827,
+        "meanProbability": 0.999568494,
+        "empiricalFrequency": 0.999485155
+      }
+    ]
+  },
+  "ablation": {
+    "runs": 12000,
+    "widerPrior": {
+      "posteriorSupportChanges": 575,
+      "eventConclusionChanges": 0,
+      "credible90Hits": 10828
+    },
+    "widerNoiseBound": {
+      "consistentIntervalChanges": 12000,
+      "eventConclusionChanges": 508
+    },
+    "coarseGrid": {
+      "empty": 7576,
+      "singleton": 4424,
+      "singletonDespiteContinuousAmbiguity": 4424,
+      "eventConclusionChangesAmongNonempty": 511
+    },
+    "interpretation": "Grid is a deliberately misspecified discrete support; singleton or empty results are not evidence for exact scale. Wider prior/noise are one-at-a-time sensitivity ablations, not alternative calibrated generative models."
+  },
+  "examples": [
+    {
+      "trial": 0,
+      "truth": 1.515031174,
+      "observations": [
+        1.626974168,
+        2.95727016,
+        4.598947899
+      ],
+      "consistent": [
+        1.466315966,
+        1.57863508
+      ],
+      "posteriorSupport": [
+        1.466315966,
+        1.57863508
+      ],
+      "credible90": [
+        1.471931922,
+        1.573019124
+      ],
+      "ablation": {
+        "widerPriorSupport": [
+          1.466315966,
+          1.57863508
+        ],
+        "widerNoiseConsistent": [
+          1.432982633,
+          1.62863508
+        ],
+        "grid": [
+          1.5
+        ],
+        "baselineEvent": "not_above",
+        "priorEvent": "not_above",
+        "noiseEvent": "not_above",
+        "gridEvent": "not_above"
+      }
+    },
+    {
+      "trial": 1,
+      "truth": 1.23179717,
+      "observations": [
+        1.341876896,
+        2.563106127,
+        3.599267985
+      ],
+      "consistent": [
+        1.181553064,
+        1.266422662
+      ],
+      "posteriorSupport": [
+        1.181553064,
+        1.266422662
+      ],
+      "credible90": [
+        1.185796544,
+        1.262179182
+      ],
+      "ablation": {
+        "widerPriorSupport": [
+          1.181553064,
+          1.266422662
+        ],
+        "widerNoiseConsistent": [
+          1.131553064,
+          1.299755995
+        ],
+        "grid": [
+          1.25
+        ],
+        "baselineEvent": "not_above",
+        "priorEvent": "not_above",
+        "noiseEvent": "not_above",
+        "gridEvent": "not_above"
+      }
+    },
+    {
+      "trial": 2,
+      "truth": 1.142358795,
+      "observations": [
+        0.966368219,
+        2.289995548,
+        3.24960483
+      ],
+      "consistent": [
+        1.044997774,
+        1.149868277
+      ],
+      "posteriorSupport": [
+        1.044997774,
+        1.149868277
+      ],
+      "credible90": [
+        1.050241299,
+        1.144624751
+      ],
+      "ablation": {
+        "widerPriorSupport": [
+          1.044997774,
+          1.149868277
+        ],
+        "widerNoiseConsistent": [
+          0.994997774,
+          1.18320161
+        ],
+        "grid": [],
+        "baselineEvent": "not_above",
+        "priorEvent": "not_above",
+        "noiseEvent": "not_above",
+        "gridEvent": "inconsistent"
+      }
+    },
+    {
+      "trial": 3,
+      "truth": 2.226209841,
+      "observations": [
+        2.143314972,
+        4.352779141,
+        6.692589605
+      ],
+      "consistent": [
+        2.164196535,
+        2.276389571
+      ],
+      "posteriorSupport": [
+        2.164196535,
+        2.276389571
+      ],
+      "credible90": [
+        2.169806187,
+        2.270779919
+      ],
+      "ablation": {
+        "widerPriorSupport": [
+          2.164196535,
+          2.276389571
+        ],
+        "widerNoiseConsistent": [
+          2.130863202,
+          2.326389571
+        ],
+        "grid": [
+          2.25
+        ],
+        "baselineEvent": "above",
+        "priorEvent": "above",
+        "noiseEvent": "above",
+        "gridEvent": "above"
+      }
+    },
+    {
+      "trial": 5,
+      "truth": 2.448732113,
+      "observations": [
+        2.501729808,
+        4.862639794,
+        7.498028211
+      ],
+      "consistent": [
+        2.43267607,
+        2.531319897
+      ],
+      "posteriorSupport": [
+        2.43267607,
+        2.531319897
+      ],
+      "credible90": [
+        2.437608262,
+        2.526387706
+      ],
+      "ablation": {
+        "widerPriorSupport": [
+          2.43267607,
+          2.531319897
+        ],
+        "widerNoiseConsistent": [
+          2.399342737,
+          2.581319897
+        ],
+        "grid": [
+          2.5
+        ],
+        "baselineEvent": "above",
+        "priorEvent": "above",
+        "noiseEvent": "above",
+        "gridEvent": "above"
+      }
+    },
+    {
+      "trial": 9,
+      "truth": 2.745148864,
+      "observations": [
+        2.627330531,
+        5.341642288,
+        8.275692222
+      ],
+      "consistent": [
+        2.691897407,
+        2.770821144
+      ],
+      "posteriorSupport": [
+        2.691897407,
+        2.770821144
+      ],
+      "credible90": [
+        2.695843594,
+        2.766874957
+      ],
+      "ablation": {
+        "widerPriorSupport": [
+          2.691897407,
+          2.770821144
+        ],
+        "widerNoiseConsistent": [
+          2.658564074,
+          2.820821144
+        ],
+        "grid": [
+          2.75
+        ],
+        "baselineEvent": "above",
+        "priorEvent": "above",
+        "noiseEvent": "above",
+        "gridEvent": "above"
+      }
+    },
+    {
+      "trial": 10,
+      "truth": 2.958695345,
+      "observations": [
+        2.910714699,
+        5.899189062,
+        8.93542761
+      ],
+      "consistent": [
+        2.911809203,
+        3.045142537
+      ],
+      "posteriorSupport": [
+        2.911809203,
+        3
+      ],
+      "credible90": [
+        2.916218743,
+        2.99559046
+      ],
+      "ablation": {
+        "widerPriorSupport": [
+          2.911809203,
+          3.045142537
+        ],
+        "widerNoiseConsistent": [
+          2.87847587,
+          3.07847587
+        ],
+        "grid": [
+          3
+        ],
+        "baselineEvent": "above",
+        "priorEvent": "above",
+        "noiseEvent": "above",
+        "gridEvent": "above"
+      }
+    },
+    {
+      "trial": 14,
+      "truth": 2.497952358,
+      "observations": [
+        2.410855361,
+        4.840166189,
+        7.63958437
+      ],
+      "consistent": [
+        2.479861457,
+        2.520083094
+      ],
+      "posteriorSupport": [
+        2.479861457,
+        2.520083094
+      ],
+      "credible90": [
+        2.481872539,
+        2.518072012
+      ],
+      "ablation": {
+        "widerPriorSupport": [
+          2.479861457,
+          2.520083094
+        ],
+        "widerNoiseConsistent": [
+          2.446528123,
+          2.570083094
+        ],
+        "grid": [
+          2.5
+        ],
+        "baselineEvent": "above",
+        "priorEvent": "above",
+        "noiseEvent": "above",
+        "gridEvent": "above"
+      }
+    }
+  ],
+  "contradictoryDataRejected": true,
+  "checks": "passed"
+}

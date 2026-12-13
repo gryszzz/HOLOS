@@ -1,6 +1,10 @@
 name: Geometry-first discovery reproduction
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/discovery-reproduce.yml'
 permissions:
   contents: read
 jobs:

@@ -4,3 +4,7 @@ const fs=require("node:fs");
 const path=require("node:path");
 const cases=[["m3-pilot-result.json",require("./m3-pilot.js").run()],["m3-controls-result.json",require("./m3-controls.js").diagnostics(require("./m3-pilot.js"))],["m3-scorer-result.json",require("./m3-scorer.js").score(require("./m3-pilot-result.json"))]];
 for(const [name,result] of cases){assert.equal(JSON.stringify(result,null,2)+"\n",fs.readFileSync(path.join(__dirname,name),"utf8"),name);console.log("byte-identical: "+name)}
+
+const q=require("./quotient.js");
+const extra=[["quotient-result.json",q.quotientAudit(require("./m3-pilot.js"),q.quotient)],["primitive-cost-result.json",require("./primitive-cost.js").primitiveAudit(require("./m3-pilot.js"))],["m0-calibration-result.json",require("./m0-calibration.js").calibration()]];
+for(const [name,result] of extra){assert.equal(JSON.stringify(result,null,2)+"\n",fs.readFileSync(path.join(__dirname,name),"utf8"),name);console.log("byte-identical: "+name)}

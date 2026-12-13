@@ -1,0 +1,154 @@
+{
+  "schema": "holos.quotient.v1",
+  "scope": "Known scale action; no automatic symmetry discovery",
+  "criterion": "Identifiability requires constancy on the full observation fiber in the declared model. Invariance under a known observation-preserving symmetry is necessary, not sufficient; relaxing a declared assumption tests dependence, not unconditional truth.",
+  "artifactWorlds": 4,
+  "totalWorlds": 8,
+  "classes": [
+    {
+      "spectrum": [
+        [
+          0,
+          1
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          32,
+          9
+        ]
+      ],
+      "finiteWorlds": [
+        "rook/1/1",
+        "rook/2/4",
+        "shrikhande/1/1",
+        "shrikhande/2/4"
+      ],
+      "finiteScale": [
+        1,
+        2
+      ],
+      "quotient": {
+        "rate": {
+          "numerator": 1,
+          "denominator": 1
+        },
+        "geometryClasses": [
+          "rook",
+          "shrikhande"
+        ],
+        "scaleOrbit": {
+          "ell": "any positive real",
+          "D": "(1/1) * ell^2"
+        },
+        "provenance": {
+          "rate": "identified conditional on declared base spectrum",
+          "graphType": "not identified: distinct quotient points share spectrum",
+          "absoluteScale": "not identified: invariant observation under positive scale group"
+        }
+      },
+      "assumptionAblation": {
+        "removed": "finite positive scale and diffusivity grid",
+        "conclusion": "scale already ambiguous on finite grid",
+        "affectedWorlds": 0
+      }
+    },
+    {
+      "spectrum": [
+        [
+          0,
+          1
+        ],
+        [
+          64,
+          6
+        ],
+        [
+          128,
+          9
+        ]
+      ],
+      "finiteWorlds": [
+        "rook/1/4",
+        "shrikhande/1/4"
+      ],
+      "finiteScale": [
+        1
+      ],
+      "quotient": {
+        "rate": {
+          "numerator": 4,
+          "denominator": 1
+        },
+        "geometryClasses": [
+          "rook",
+          "shrikhande"
+        ],
+        "scaleOrbit": {
+          "ell": "any positive real",
+          "D": "(4/1) * ell^2"
+        },
+        "provenance": {
+          "rate": "identified conditional on declared base spectrum",
+          "graphType": "not identified: distinct quotient points share spectrum",
+          "absoluteScale": "not identified: invariant observation under positive scale group"
+        }
+      },
+      "assumptionAblation": {
+        "removed": "finite positive scale and diffusivity grid",
+        "conclusion": "assumption-induced identifiability: singleton scale disappears",
+        "affectedWorlds": 2
+      }
+    },
+    {
+      "spectrum": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "finiteWorlds": [
+        "rook/2/1",
+        "shrikhande/2/1"
+      ],
+      "finiteScale": [
+        2
+      ],
+      "quotient": {
+        "rate": {
+          "numerator": 1,
+          "denominator": 4
+        },
+        "geometryClasses": [
+          "rook",
+          "shrikhande"
+        ],
+        "scaleOrbit": {
+          "ell": "any positive real",
+          "D": "(1/4) * ell^2"
+        },
+        "provenance": {
+          "rate": "identified conditional on declared base spectrum",
+          "graphType": "not identified: distinct quotient points share spectrum",
+          "absoluteScale": "not identified: invariant observation under positive scale group"
+        }
+      },
+      "assumptionAblation": {
+        "removed": "finite positive scale and diffusivity grid",
+        "conclusion": "assumption-induced identifiability: singleton scale disappears",
+        "affectedWorlds": 2
+      }
+    }
+  ],
+  "checks": "passed"
+}
