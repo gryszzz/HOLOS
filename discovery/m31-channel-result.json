@@ -1,0 +1,180 @@
+{
+  "calibration": {
+    "schema": "holos.m31-calibration-extension.v1",
+    "seed": 92157341,
+    "trials": 4800,
+    "nominal": 0.9,
+    "hits": 4332,
+    "coverage": 0.9025,
+    "wilson95": [
+      0.893783552,
+      0.910572718
+    ],
+    "nullStandardError": 0.004330127,
+    "zAgainstNominal": 0.577350269,
+    "lowerMiss": 235,
+    "upperMiss": 233,
+    "truthRetained": 4800,
+    "uniqueLaw": 4800,
+    "oracleHits": 4332,
+    "oracleIntervalAgreement": 4800,
+    "intervalWidths": {
+      "min": 0.000183012,
+      "p05": 0.008598883,
+      "median": 0.037330572,
+      "p95": 0.083750572,
+      "max": 0.129937759,
+      "mean": 0.040292261
+    },
+    "oracleWidths": {
+      "min": 0.000183012,
+      "p05": 0.008598883,
+      "median": 0.037330572,
+      "p95": 0.083750572,
+      "max": 0.129937759,
+      "mean": 0.040292261
+    },
+    "oraclePITBins": [
+      473,
+      480,
+      491,
+      436,
+      499,
+      501,
+      467,
+      460,
+      485,
+      508
+    ],
+    "byLaw": [
+      {
+        "law": [
+          1,
+          1
+        ],
+        "n": 970,
+        "hits": 875
+      },
+      {
+        "law": [
+          1,
+          2
+        ],
+        "n": 957,
+        "hits": 883
+      },
+      {
+        "law": [
+          2,
+          1
+        ],
+        "n": 972,
+        "hits": 865
+      },
+      {
+        "law": [
+          1,
+          0
+        ],
+        "n": 941,
+        "hits": 846
+      },
+      {
+        "law": [
+          0,
+          1
+        ],
+        "n": 960,
+        "hits": 863
+      }
+    ],
+    "scope": "Fresh authored seed; same matched prior, grammar and iid uniform noise. Exact oracle posterior computed using true law only for comparison; no external custody. Widths in baseline log-response units."
+  },
+  "adequacy": {
+    "schema": "holos.m31-channel-adequacy.v1",
+    "scope": "Exact alias certificate for the declared intervention span (x-only for the alias regime), shared intercept and noise law. Other inadequacy is not automatically detectable; nonrejection there is descriptive, not proof of a solver error. Unique law is conditional on grammar; latent parameters never uniquely identified.",
+    "summary": {
+      "set": {
+        "aliased": 240,
+        "aliasedSilent": 240,
+        "aliasedUnique": 0,
+        "aliasedTruthLawAbsent": 240,
+        "otherInadequate": 477,
+        "otherNonrejection": 27,
+        "otherUnique": 27,
+        "wrongUniqueLawAll": 0,
+        "adequateFalseAlarm": 0,
+        "adequate": 483,
+        "correctRejection": 450
+      },
+      "bayes": {
+        "aliased": 240,
+        "aliasedSilent": 240,
+        "aliasedUnique": 0,
+        "aliasedTruthLawAbsent": 240,
+        "otherInadequate": 662,
+        "otherNonrejection": 30,
+        "otherUnique": 30,
+        "wrongUniqueLawAll": 0,
+        "adequateFalseAlarm": 0,
+        "adequate": 298,
+        "correctRejection": 632
+      }
+    }
+  },
+  "selection": {
+    "schema": "holos.m31-channel-selection.v1",
+    "seed": 91824673,
+    "groups": [
+      {
+        "menu": "restricted",
+        "cases": 240,
+        "guaranteedActionExists": 0,
+        "certifiedNoChannelSeparation": 240,
+        "selectedGuaranteed": 0,
+        "correctExpansion": 240,
+        "overlapAbstention": 0,
+        "wastedReads": 0,
+        "reads": 0,
+        "actualRejections": 0,
+        "uniqueLawClaims": 0,
+        "fixedFirstReads": 240,
+        "fixedFirstRejections": 0,
+        "wrongUniqueLawClaims": 0
+      },
+      {
+        "menu": "expanded",
+        "cases": 240,
+        "guaranteedActionExists": 240,
+        "certifiedNoChannelSeparation": 0,
+        "selectedGuaranteed": 240,
+        "correctExpansion": 0,
+        "overlapAbstention": 0,
+        "wastedReads": 0,
+        "reads": 240,
+        "actualRejections": 240,
+        "uniqueLawClaims": 0,
+        "fixedFirstReads": 240,
+        "fixedFirstRejections": 0,
+        "wrongUniqueLawClaims": 0
+      },
+      {
+        "menu": "overlapping",
+        "cases": 240,
+        "guaranteedActionExists": 0,
+        "certifiedNoChannelSeparation": 0,
+        "selectedGuaranteed": 0,
+        "correctExpansion": 0,
+        "overlapAbstention": 240,
+        "wastedReads": 0,
+        "reads": 0,
+        "actualRejections": 0,
+        "uniqueLawClaims": 0,
+        "fixedFirstReads": 240,
+        "fixedFirstRejections": 0,
+        "wrongUniqueLawClaims": 0
+      }
+    ],
+    "scope": "Authored original aliased cases replayed under three menus; common exact slope/intercept response equivalence certifies restricted channel, disjoint bounded response intervals certify one-read pair separation, overlapping intervals do not certify uselessness. Selection uses only candidate fits and menu, not future outcomes or true law. Fixed first-action comparator uses same menu and potential outcome; no general optimality, multi-read planning, independent custody or unknown-family validation. Wasted reads are realized zero candidate elimination, not a universal information measure."
+  }
+}

@@ -20,3 +20,5 @@ for(const [name,result] of [["root-survey-result.json",require("./root-survey.js
 const finite=require("./finite-equivalence.js").run();assert.equal(JSON.stringify(finite,null,2)+"\n",fs.readFileSync(path.join(__dirname,"finite-equivalence-result.json"),"utf8"));console.log("byte-identical: finite-equivalence-result.json");
 
 const m31=require("./m31-process-pilot.js").run();assert.equal(JSON.stringify(m31.result,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-process-result.json"),"utf8"));assert.deepEqual(m31.audit.map(x=>x.stage),["generator_exited","investigator_started","investigator_exited","scorer_exited"]);console.log("byte-identical: m31-process-result.json");console.log("M3.1 process transcript: "+JSON.stringify(m31.audit));
+
+const channel=require("./m31-channel-audit.js").run();assert.equal(JSON.stringify(channel,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-channel-result.json"),"utf8"));console.log("byte-identical: m31-channel-result.json");
