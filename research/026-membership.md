@@ -48,4 +48,4 @@ For future cross-port work define a separate interaction class: e.g. one unit dr
 
 No entropy, no adaptive advantage claim, no global dimension extrapolation from this small finite graph. The current result isolates membership ambiguity with an exactly enumerable family; genuinely unknown topology within blocks and nonlocal access remain future research. The independent challenge is still unavailable; no frozen THEORY sources changed, no independent score or physical validation.
 
-Run: node geometry/membership.js. [Full results](results/membership-001.json). The new function was executed in the JS evaluation environment; standalone Node CLI not separately run for this revision.
+Run: node geometry/membership.js. [Full results](results/membership-001.json). The initial function-body evaluation was followed by an actual Node v22.16.0 test run: all five tests passed, including membership enumeration. The four local JS files match their repository blob hashes; the existing refinement input remains the previously checked projection of archived fields. See [test evidence](results/observability-node-002.json). Not a full checkout or CI execution.
