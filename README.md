@@ -84,6 +84,13 @@ Under the same 18-reading budget, the refined empirical predictor passed 117 of 
 
 The studies use different tasks and assumptions; they are not one comparable leaderboard. See [REALITY.md](REALITY.md) for the full research program and [the earlier engineering foundation](research/ENGINEERING_FOUNDATION.md) for physical-computation, RF, compiler and fault-observability experiments.
 
+
+### REALITY 020–021 / Unfamiliar mechanisms and new-time predictions
+
+[Law challenge](research/023-holos-law-challenge.md) · [Executable](experiments/holos_law_challenge_v2.js) · [Evidence](research/results/reality-021.json)
+
+The 22-reading pilot tests eight dynamical/readout mechanisms without giving the investigator their labels. On 80 fresh cases, necessary-condition tests reject symmetric linear relaxation in 55/60 out-of-class cases and retain all 20 compatible cases. Effective recurrence forecasts at new times pass 189/240 checks (linear-trend baseline 106/240). A heuristic selective policy passes 72/73 accepted forecasts but abstains on 167/240. Wave and directed circulation remain major failure modes. These are simulated effective-law forecasts, not discovery of microscopic or fundamental laws.
+
 ## Mathematical foundation
 
 For symmetric linear graph diffusion with Laplacian $L$, the heat kernel and normalized global return probability are
@@ -115,8 +122,8 @@ If the leading coefficient is nonzero, the weak-intervention distinguishing sign
 Clone the repository:
 
 ```sh
-git clone https://github.com/gryszzz/hyperbolic-simulation-engine.git
-cd hyperbolic-simulation-engine
+git clone https://github.com/gryszzz/HOLOS.git
+cd HOLOS
 ```
 
 ### Unified lab
