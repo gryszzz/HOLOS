@@ -34,3 +34,5 @@ const expansion=require("./m31-grammar-expansion.js").run();assert.equal(JSON.st
 const allocation=require("./m31-allocation-audit.js").run();assert.equal(JSON.stringify(allocation,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-allocation-result.json"),"utf8"));console.log("byte-identical: m31-allocation-result.json");
 
 const recursive=require("./m31-recursive-audit.js").run();assert.equal(JSON.stringify(recursive,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-recursive-result.json"),"utf8"));console.log("byte-identical: m31-recursive-result.json");
+
+const adequacy=require("./m31-adequacy-validation.js").run();assert.equal(JSON.stringify(adequacy,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-adequacy-result.json"),"utf8"));console.log("byte-identical: m31-adequacy-result.json");

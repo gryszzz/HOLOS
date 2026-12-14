@@ -1,0 +1,2675 @@
+{
+  "schema": "holos.m31-adequacy-validation.v1",
+  "baseTruths": 840,
+  "challengeSize": 1944,
+  "candidateAudit": {
+    "active": {
+      "transitions": {
+        "ambiguous->reject": 48,
+        "unique->reject": 37,
+        "none->none": 9,
+        "ambiguous->unique": 14,
+        "unique->unique": 12
+      },
+      "initialWrong": 49,
+      "initialWrongSurvives": 12,
+      "newWrong": 14,
+      "firstRefuted": {
+        "2": 16,
+        "3": 10
+      },
+      "survivorRecords": [
+        {
+          "id": "g0090",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "law": [
+            1,
+            -1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": 0.106133456,
+          "discoveryResidualRange": 0.351704101,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -12
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 30
+            }
+          ]
+        },
+        {
+          "id": "g0098",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            -1,
+            0,
+            0,
+            3,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.106509764,
+          "discoveryResidualRange": 0.378347501,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 60
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -6
+            }
+          ]
+        },
+        {
+          "id": "g0173",
+          "truth": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            4,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.176748996,
+          "discoveryResidualRange": 0.373693097,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -30
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 12
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "id": "g0228",
+          "truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "law": [
+            1,
+            4,
+            0,
+            0,
+            -2,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": 0.0954556,
+          "discoveryResidualRange": 0.345109246,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -60
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 24
+            }
+          ]
+        },
+        {
+          "id": "g0231",
+          "truth": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "law": [
+            1,
+            4,
+            0,
+            0,
+            -3,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.074729117,
+          "discoveryResidualRange": 0.423847934,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -60
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 6
+            }
+          ]
+        },
+        {
+          "id": "g0245",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "law": [
+            1,
+            3,
+            0,
+            0,
+            -3,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": 0.081308432,
+          "discoveryResidualRange": 0.399894493,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -60
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 6
+            }
+          ]
+        },
+        {
+          "id": "g0259",
+          "truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": 0.055258343,
+          "discoveryResidualRange": 0.317903418,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -30
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 12
+            }
+          ]
+        },
+        {
+          "id": "g0263",
+          "truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.148650979,
+          "discoveryResidualRange": 0.404204631,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -30
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 12
+            }
+          ]
+        },
+        {
+          "id": "g0297",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            3,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": 0.047789902,
+          "discoveryResidualRange": 0.344865788,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -30
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 12
+            }
+          ]
+        },
+        {
+          "id": "g0334",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "law": [
+            1,
+            3,
+            0,
+            0,
+            -3,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.003660569,
+          "discoveryResidualRange": 0.399830254,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 6
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -60
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "id": "g0356",
+          "truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            -2
+          ],
+          "law": [
+            1,
+            -4,
+            0,
+            0,
+            2,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.011432927,
+          "discoveryResidualRange": 0.402555681,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -24
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 60
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "id": "g0408",
+          "truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.19218106,
+          "discoveryResidualRange": 0.429341053,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 12
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -30
+            }
+          ]
+        },
+        {
+          "id": "g0412",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "law": [
+            1,
+            -1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.090049089,
+          "discoveryResidualRange": 0.282353525,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 30
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -12
+            }
+          ]
+        },
+        {
+          "id": "g0428",
+          "truth": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "law": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.180300765,
+          "discoveryResidualRange": 0.362385417,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 30
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -12
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "id": "g0438",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            -2
+          ],
+          "law": [
+            1,
+            -3,
+            0,
+            0,
+            2,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": 0.021795219,
+          "discoveryResidualRange": 0.23268215,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 60
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -24
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "id": "g0444",
+          "truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            -2,
+            0,
+            0,
+            3,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.107715297,
+          "discoveryResidualRange": 0.33251394,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -6
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 60
+            }
+          ]
+        },
+        {
+          "id": "g0497",
+          "truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "law": [
+            1,
+            4,
+            0,
+            0,
+            -2,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": 0.190434629,
+          "discoveryResidualRange": 0.435753907,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -60
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 24
+            }
+          ]
+        },
+        {
+          "id": "g0587",
+          "truth": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "law": [
+            1,
+            4,
+            0,
+            0,
+            -3,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.183073534,
+          "discoveryResidualRange": 0.288742094,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -60
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 6
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "id": "g0592",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            -2
+          ],
+          "law": [
+            1,
+            -3,
+            0,
+            0,
+            2,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.070047702,
+          "discoveryResidualRange": 0.324805436,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 60
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -24
+            }
+          ]
+        },
+        {
+          "id": "g0618",
+          "truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            -2
+          ],
+          "law": [
+            1,
+            -4,
+            0,
+            0,
+            2,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.138946783,
+          "discoveryResidualRange": 0.379901809,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 60
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -24
+            }
+          ]
+        },
+        {
+          "id": "g0657",
+          "truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            2,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.04404902,
+          "discoveryResidualRange": 0.265549934,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 12
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -30
+            }
+          ]
+        },
+        {
+          "id": "g0659",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            -1,
+            0,
+            0,
+            3,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": 0.119664789,
+          "discoveryResidualRange": 0.212000002,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 60
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -6
+            }
+          ]
+        },
+        {
+          "id": "g0673",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            -1,
+            0,
+            0,
+            3,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.110307829,
+          "discoveryResidualRange": 0.255055486,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -6
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 60
+            }
+          ]
+        },
+        {
+          "id": "g0757",
+          "truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "law": [
+            1,
+            4,
+            0,
+            0,
+            -2,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.175728401,
+          "discoveryResidualRange": 0.356941289,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -60
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 24
+            }
+          ]
+        },
+        {
+          "id": "g0767",
+          "truth": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": 0.133844124,
+          "discoveryResidualRange": 0.414593612,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -6
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 60
+            }
+          ]
+        },
+        {
+          "id": "g0769",
+          "truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "law": [
+            1,
+            4,
+            0,
+            0,
+            -2,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.116603199,
+          "discoveryResidualRange": 0.383451706,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 24
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -60
+            }
+          ]
+        }
+      ],
+      "boundary": {
+        "survive": 16,
+        "refuted": 148,
+        "otherSurvive": 10,
+        "otherRefuted": 47
+      },
+      "residualSum": {
+        "survive": 0.349924135,
+        "refuted": 0.336594975
+      },
+      "residualN": {
+        "survive": 26,
+        "refuted": 195
+      },
+      "fractionalFirst": {
+        "2": {
+          "cases": 48,
+          "emptyAfterFirst": 48
+        },
+        "-2": {
+          "cases": 72,
+          "emptyAfterFirst": 72
+        }
+      },
+      "fractionalAllActions": {
+        "0,-2": {
+          "cases": 120,
+          "empty": 120
+        },
+        "1,1": {
+          "cases": 120,
+          "empty": 114
+        },
+        "2,0": {
+          "cases": 120,
+          "empty": 0
+        },
+        "-1,-1": {
+          "cases": 120,
+          "empty": 112
+        },
+        "-2,2": {
+          "cases": 120,
+          "empty": 120
+        },
+        "2,2": {
+          "cases": 120,
+          "empty": 120
+        },
+        "2,-2": {
+          "cases": 120,
+          "empty": 120
+        },
+        "0,2": {
+          "cases": 120,
+          "empty": 120
+        },
+        "0,-1": {
+          "cases": 120,
+          "empty": 110
+        },
+        "-2,-2": {
+          "cases": 120,
+          "empty": 120
+        },
+        "-2,0": {
+          "cases": 120,
+          "empty": 0
+        },
+        "0,1": {
+          "cases": 120,
+          "empty": 110
+        }
+      }
+    },
+    "random": {
+      "transitions": {
+        "unique->reject": 76,
+        "ambiguous->reject": 7,
+        "none->none": 29,
+        "unique->unique": 8
+      },
+      "initialWrong": 84,
+      "initialWrongSurvives": 8,
+      "newWrong": 0,
+      "firstRefuted": {
+        "2": 5,
+        "3": 3
+      },
+      "survivorRecords": [
+        {
+          "id": "g0082",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            -1,
+            0,
+            0,
+            3,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.093420987,
+          "discoveryResidualRange": 0.399814307,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 60
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -6
+            }
+          ]
+        },
+        {
+          "id": "g0120",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            2
+          ],
+          "law": [
+            1,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.187074076,
+          "discoveryResidualRange": 0.317893529,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -48
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 48
+            }
+          ]
+        },
+        {
+          "id": "g0159",
+          "truth": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "law": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.110016869,
+          "discoveryResidualRange": 0.256828516,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 30
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -12
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "id": "g0310",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            -1,
+            0,
+            0,
+            3,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.198321127,
+          "discoveryResidualRange": 0.246480873,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 60
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -6
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            }
+          ]
+        },
+        {
+          "id": "g0393",
+          "truth": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.106540916,
+          "discoveryResidualRange": 0.36983725,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -24
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 24
+            }
+          ]
+        },
+        {
+          "id": "g0423",
+          "truth": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            -1
+          ],
+          "law": [
+            1,
+            -1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.191457868,
+          "discoveryResidualRange": 0.310450493,
+          "trueInterceptFits": true,
+          "boundary": false,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": -12
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": 30
+            }
+          ]
+        },
+        {
+          "id": "g0631",
+          "truth": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            2
+          ],
+          "law": [
+            1,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "validation": [
+            3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": 0.184367474,
+          "discoveryResidualRange": 0.399857423,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 2,
+          "availableContrast": [
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 48
+            },
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -48
+            }
+          ]
+        },
+        {
+          "id": "g0733",
+          "truth": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "law": [
+            1,
+            -2,
+            0,
+            0,
+            3,
+            0
+          ],
+          "validation": [
+            -3,
+            1
+          ],
+          "exactResponseDifference": 0,
+          "observedNoise": -0.052924202,
+          "discoveryResidualRange": 0.373363056,
+          "trueInterceptFits": true,
+          "boundary": true,
+          "firstRefutation": 3,
+          "availableContrast": [
+            {
+              "u": [
+                -3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                3,
+                1
+              ],
+              "difference": 0
+            },
+            {
+              "u": [
+                -1,
+                -3
+              ],
+              "difference": 60
+            },
+            {
+              "u": [
+                1,
+                3
+              ],
+              "difference": -6
+            }
+          ]
+        }
+      ],
+      "boundary": {
+        "survive": 4,
+        "refuted": 54,
+        "otherSurvive": 4,
+        "otherRefuted": 38
+      },
+      "residualSum": {
+        "survive": 0.334315681,
+        "refuted": 0.34386447
+      },
+      "residualN": {
+        "survive": 8,
+        "refuted": 92
+      },
+      "fractionalFirst": {
+        "1": {
+          "cases": 60,
+          "emptyAfterFirst": 52
+        },
+        "-1": {
+          "cases": 60,
+          "emptyAfterFirst": 53
+        }
+      },
+      "fractionalAllActions": {
+        "0,-2": {
+          "cases": 120,
+          "empty": 120
+        },
+        "1,1": {
+          "cases": 120,
+          "empty": 114
+        },
+        "2,0": {
+          "cases": 120,
+          "empty": 0
+        },
+        "-1,-1": {
+          "cases": 120,
+          "empty": 112
+        },
+        "-2,2": {
+          "cases": 120,
+          "empty": 120
+        },
+        "2,2": {
+          "cases": 120,
+          "empty": 120
+        },
+        "2,-2": {
+          "cases": 120,
+          "empty": 120
+        },
+        "0,2": {
+          "cases": 120,
+          "empty": 120
+        },
+        "0,-1": {
+          "cases": 120,
+          "empty": 110
+        },
+        "-2,-2": {
+          "cases": 120,
+          "empty": 120
+        },
+        "-2,0": {
+          "cases": 120,
+          "empty": 0
+        },
+        "0,1": {
+          "cases": 120,
+          "empty": 110
+        }
+      }
+    }
+  },
+  "metrics": {
+    "active/historical/1": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 26,
+      "ambiguous": 0,
+      "rejected": 85,
+      "discoveryReads": 1260,
+      "validationReads": 471,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {
+        "outside-dictionary": 26
+      },
+      "zeroSignalSelections": 250,
+      "totalReads": 1731
+    },
+    "active/historical/2": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 10,
+      "ambiguous": 0,
+      "rejected": 101,
+      "discoveryReads": 1260,
+      "validationReads": 857,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {
+        "outside-dictionary": 10
+      },
+      "zeroSignalSelections": 612,
+      "totalReads": 2117
+    },
+    "active/historical/3": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 111,
+      "discoveryReads": 1260,
+      "validationReads": 1227,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {},
+      "zeroSignalSelections": 972,
+      "totalReads": 2487
+    },
+    "active/adequacy/1": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 5,
+      "ambiguous": 0,
+      "rejected": 106,
+      "discoveryReads": 1260,
+      "validationReads": 471,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {
+        "outside-dictionary": 5
+      },
+      "zeroSignalSelections": 237,
+      "totalReads": 1731
+    },
+    "active/adequacy/2": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 111,
+      "discoveryReads": 1260,
+      "validationReads": 836,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {},
+      "zeroSignalSelections": 591,
+      "totalReads": 2096
+    },
+    "active/adequacy/3": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 111,
+      "discoveryReads": 1260,
+      "validationReads": 1196,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {},
+      "zeroSignalSelections": 951,
+      "totalReads": 2456
+    },
+    "active/transverse/1": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 111,
+      "discoveryReads": 1260,
+      "validationReads": 471,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {},
+      "zeroSignalSelections": 237,
+      "totalReads": 1731
+    },
+    "active/transverse/2": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 111,
+      "discoveryReads": 1260,
+      "validationReads": 831,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {},
+      "zeroSignalSelections": 587,
+      "totalReads": 2091
+    },
+    "active/transverse/3": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 111,
+      "discoveryReads": 1260,
+      "validationReads": 1191,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {},
+      "zeroSignalSelections": 947,
+      "totalReads": 2451
+    },
+    "active/leverage/1": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 26,
+      "ambiguous": 0,
+      "rejected": 85,
+      "discoveryReads": 1260,
+      "validationReads": 471,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {
+        "outside-dictionary": 26
+      },
+      "zeroSignalSelections": 250,
+      "totalReads": 1731
+    },
+    "active/leverage/2": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 10,
+      "ambiguous": 0,
+      "rejected": 101,
+      "discoveryReads": 1260,
+      "validationReads": 857,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {
+        "outside-dictionary": 10
+      },
+      "zeroSignalSelections": 612,
+      "totalReads": 2117
+    },
+    "active/leverage/3": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 111,
+      "discoveryReads": 1260,
+      "validationReads": 1227,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {},
+      "zeroSignalSelections": 972,
+      "totalReads": 2487
+    },
+    "active/random-validation/1": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 16,
+      "ambiguous": 0,
+      "rejected": 95,
+      "discoveryReads": 1260,
+      "validationReads": 471,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {
+        "outside-dictionary": 16
+      },
+      "zeroSignalSelections": 247,
+      "totalReads": 1731
+    },
+    "active/random-validation/2": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 4,
+      "ambiguous": 0,
+      "rejected": 107,
+      "discoveryReads": 1260,
+      "validationReads": 847,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {
+        "outside-dictionary": 4
+      },
+      "zeroSignalSelections": 601,
+      "totalReads": 2107
+    },
+    "active/random-validation/3": {
+      "cases": 840,
+      "attempts": 471,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 111,
+      "discoveryReads": 1260,
+      "validationReads": 1211,
+      "challengeNonempty": 234,
+      "trueChallengeRetained": 111,
+      "wrongByType": {},
+      "zeroSignalSelections": 960,
+      "totalReads": 2471
+    },
+    "random/historical/1": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 360,
+      "wrongUnique": 8,
+      "ambiguous": 0,
+      "rejected": 83,
+      "discoveryReads": 1534,
+      "validationReads": 451,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {
+        "outside-dictionary": 8
+      },
+      "zeroSignalSelections": 272,
+      "totalReads": 1985
+    },
+    "random/historical/2": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 360,
+      "wrongUnique": 3,
+      "ambiguous": 0,
+      "rejected": 88,
+      "discoveryReads": 1534,
+      "validationReads": 819,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {
+        "outside-dictionary": 3
+      },
+      "zeroSignalSelections": 602,
+      "totalReads": 2353
+    },
+    "random/historical/3": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 91,
+      "discoveryReads": 1534,
+      "validationReads": 1182,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {},
+      "zeroSignalSelections": 954,
+      "totalReads": 2716
+    },
+    "random/adequacy/1": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 359,
+      "wrongUnique": 0,
+      "ambiguous": 1,
+      "rejected": 91,
+      "discoveryReads": 1534,
+      "validationReads": 451,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {},
+      "zeroSignalSelections": 239,
+      "totalReads": 1985
+    },
+    "random/adequacy/2": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 91,
+      "discoveryReads": 1534,
+      "validationReads": 811,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {},
+      "zeroSignalSelections": 599,
+      "totalReads": 2345
+    },
+    "random/adequacy/3": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 91,
+      "discoveryReads": 1534,
+      "validationReads": 1171,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {},
+      "zeroSignalSelections": 959,
+      "totalReads": 2705
+    },
+    "random/transverse/1": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 91,
+      "discoveryReads": 1534,
+      "validationReads": 451,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {},
+      "zeroSignalSelections": 239,
+      "totalReads": 1985
+    },
+    "random/transverse/2": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 91,
+      "discoveryReads": 1534,
+      "validationReads": 811,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {},
+      "zeroSignalSelections": 578,
+      "totalReads": 2345
+    },
+    "random/transverse/3": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 91,
+      "discoveryReads": 1534,
+      "validationReads": 1171,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {},
+      "zeroSignalSelections": 938,
+      "totalReads": 2705
+    },
+    "random/leverage/1": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 354,
+      "wrongUnique": 8,
+      "ambiguous": 6,
+      "rejected": 83,
+      "discoveryReads": 1534,
+      "validationReads": 451,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {
+        "outside-dictionary": 8
+      },
+      "zeroSignalSelections": 278,
+      "totalReads": 1985
+    },
+    "random/leverage/2": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 360,
+      "wrongUnique": 3,
+      "ambiguous": 0,
+      "rejected": 88,
+      "discoveryReads": 1534,
+      "validationReads": 819,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {
+        "outside-dictionary": 3
+      },
+      "zeroSignalSelections": 602,
+      "totalReads": 2353
+    },
+    "random/leverage/3": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 91,
+      "discoveryReads": 1534,
+      "validationReads": 1182,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {},
+      "zeroSignalSelections": 954,
+      "totalReads": 2716
+    },
+    "random/random-validation/1": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 357,
+      "wrongUnique": 13,
+      "ambiguous": 3,
+      "rejected": 78,
+      "discoveryReads": 1534,
+      "validationReads": 451,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {
+        "outside-dictionary": 13
+      },
+      "zeroSignalSelections": 282,
+      "totalReads": 1985
+    },
+    "random/random-validation/2": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 358,
+      "wrongUnique": 3,
+      "ambiguous": 2,
+      "rejected": 88,
+      "discoveryReads": 1534,
+      "validationReads": 824,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {
+        "outside-dictionary": 3
+      },
+      "zeroSignalSelections": 610,
+      "totalReads": 2358
+    },
+    "random/random-validation/3": {
+      "cases": 840,
+      "attempts": 451,
+      "correctUnique": 360,
+      "wrongUnique": 0,
+      "ambiguous": 0,
+      "rejected": 91,
+      "discoveryReads": 1534,
+      "validationReads": 1187,
+      "challengeNonempty": 212,
+      "trueChallengeRetained": 91,
+      "wrongByType": {},
+      "zeroSignalSelections": 958,
+      "totalReads": 2721
+    }
+  },
+  "scope": "Same original 840 authored truths; frozen discovery traces per mode. Identical reserved menu and existing observations. Challenge language: integer affine plus one cubic monomial, coefficient [-3,3] excluding zero. Retrospective and contains archived cubic truth family. Alternative-sensitive score integrates probability of whole proposal-set rejection under equally weighted compatible challenge laws, uniform compatible intercept and bounded uniform noise. Alternative pool updated after readings. Singleton has no internal discriminative signal. Transverse comparator uses public unexcited axis, leverage coordinate norm; seeded deterministic random action ranking. No independent custody or general optimality."
+}

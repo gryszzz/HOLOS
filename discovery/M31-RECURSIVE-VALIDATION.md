@@ -55,3 +55,6 @@ The adaptive policy switched weights during 24 cases but did not outperform fixe
 More reserved readings resolve this finite cubic fixture, but incur cost. Adequacy-sensitive acquisition is worth testing as a way to obtain equivalent refutation with fewer reads and to handle unfamiliar alternatives. The utility cannot directly depend on hidden truth; it must use an explicit alternative response model, a broader challenge language or calibrated residual tests. Compare against the three-read nested baseline on equal access/budget and independently controlled truths, with noise/instrument controls. This round does not claim that comparison completed.
 
 Run `node discovery/m31-recursive-audit.js`. [Evidence](m31-recursive-result.json). Historical expansion archive is preserved byte-identically; new validation option defaults to one. Process separation, not custody.
+
+
+[Validation-induced certainty and adequacy selection](M31-ADEQUACY-VALIDATION.md) resolves case transitions, exact local aliases, residual and boundary controls, and compares same-menu validation selection. Three-read sufficiency is specific to the archived suite; one-read transverse excitation matches its outcomes in retrospective replay.

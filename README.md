@@ -288,3 +288,6 @@ HOLOS is released under the [MIT License](LICENSE). Contributions are welcome, p
 
 <!-- Recursive validation research update -->
 [Recursive representation audit](discovery/M31-RECURSIVE-VALIDATION.md) traces wrong unique extensions to out-of-dictionary cubic truths, tests validation power (26 active errors after one read, 10 after two, zero after three in the archived suite), and measures unresolved ambiguity for nonlocal represented laws under weak observation access. These are conditional authored experiments, not general validation guarantees.
+
+
+[Validation-induced certainty](discovery/M31-ADEQUACY-VALIDATION.md) traces the pre/post-validation inversion to local aliases. On the archived menu, simple transverse excitation matches the historical three-read outcomes with one reserved observation; the broader challenge-sensitive objective needs two. Both are retrospective authored comparisons, not independently held unfamiliar truths.

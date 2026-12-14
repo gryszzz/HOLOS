@@ -113,3 +113,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Recursive representation audit](M31-RECURSIVE-VALIDATION.md): all one-read wrong unique extensions occur in the cubic outside-dictionary stratum; three reserved reads remove them in the archived fixture. Weakly excited represented nonlocal truths show unresolved ambiguity. Exact penalty-disagreement case identities persist at all tested penalties >=1. Adequacy-sensitive acquisition and independent custody remain open.
+
+
+[Validation-induced certainty](M31-ADEQUACY-VALIDATION.md): 14 ambiguous wrong active sets become wrong singletons after first validation. All surviving wrong laws agree exactly at the selected coordinate. Retrospective challenge selection reaches zero wrong extensions in two reads; simple transverse excitation in one. Independent unfamiliar-family evaluation remains open.
