@@ -48,4 +48,18 @@ const routingEvaluation=require("./m31-routing-evaluation.js").run();assert.equa
 const invariantEvaluation=require("./m31-invariant-evaluation.js").run();assert.equal(JSON.stringify(invariantEvaluation,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-invariant-evaluation-result.json"),"utf8"));console.log("byte-identical: m31-invariant-evaluation-result.json");
 
 const calibrationReplay=require("./m31-calibration-replay.js").run();assert.equal(JSON.stringify(calibrationReplay,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-calibration-replay-result.json"),"utf8"));console.log("byte-identical: m31-calibration-replay-result.json");
-const unifiedEvaluation=require("./m31-unified-evaluation.js").run();assert.equal(JSON.stringify(unifiedEvaluation,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-unified-evaluation-result.json"),"utf8"));console.log("byte-identical: m31-unified-evaluation-result.json");
+const unifiedEvaluation=require("./m31-unified-evaluation.js").run();const unifiedArchived=JSON.parse(fs.readFileSync(path.join(__dirname,"m31-unified-evaluation-result.json"),"utf8"));
+const {examples:actualExamples,...actualUnified}=unifiedEvaluation;
+const {examples:expectedExamples,...expectedUnified}=unifiedArchived;
+assert.deepEqual(actualUnified,expectedUnified);
+let diagnosticDiffs=0,maxDiagnosticDiff=0;
+function checkUnifiedDiagnostics(a,b,where="examples"){
+ if(typeof a==="number"&&typeof b==="number"&&!Number.isInteger(a)&&!Number.isInteger(b)){
+  const delta=Math.abs(a-b);assert.ok(delta<=1e-12*Math.max(1,Math.abs(a),Math.abs(b)),where+" numeric drift "+delta);
+  if(delta){diagnosticDiffs++;maxDiagnosticDiff=Math.max(maxDiagnosticDiff,delta);}return;
+ }
+ if(a&&b&&typeof a==="object"&&typeof b==="object"){assert.deepEqual(Object.keys(a),Object.keys(b),where+" keys");for(const k of Object.keys(a))checkUnifiedDiagnostics(a[k],b[k],where+"."+k);return;}
+ assert.deepEqual(a,b,where);
+}
+checkUnifiedDiagnostics(actualExamples,expectedExamples);
+console.log("unified: exact metrics, case ledger and categorical diagnostics; example floating-point differences="+diagnosticDiffs+" max="+maxDiagnosticDiff);

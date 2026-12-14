@@ -6,7 +6,7 @@ function evaluateRepresentation(m){
  const init=()=>({cases:0,correct:0,wrong:0,ambiguity:0,rejection:0,represented:0,representedRejected:0,representedTruthExcluded:0});
  for(const seed of seeds){
   let state=seed;const rng=()=>{state^=state<<13;state^=state>>>17;state^=state<<5;return ((state>>>0)+.5)/4294967296;},pick=a=>a[Math.floor(rng()*a.length)],err=()=>.22*(2*rng()-1);
-  const totals=Object.fromEntries(m.protocol.policies.map(n=>[n,init()])),byRegime={},selection={},coverage={individual:0,any:0,errors:0},represented=0,excluded=0;
+  const totals=Object.fromEntries(m.protocol.policies.map(n=>[n,init()])),byRegime={},selection={},coverage={individual:0,any:0,errors:0};let represented=0,excluded=0;
   for(let i=0;i<240;i++){
    const regime=pick(regimes),base=[pick([-2,-1,0,1,2]),pick([-2,-1,0,1,2]),0,0,0];if(rng()<.5)base[pick([2,3,4])]=pick([-2,-1,1,2]);
    const direction=regime==="capped"?"y":pick(m.protocol.directions),k=pick([-1,1]),q=2*rng()-1,law={base,family:regime==="capped"?"C":regime,direction,k};
