@@ -104,3 +104,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Structural robustness](M31-STRUCTURAL-ROBUSTNESS.md): extended penalty sweep, precision/commitment denominators, per-case selective audit, finite Pareto comparison and false-rejection-eligible statistical/noise-mismatch controls. The conditional audit uses an engineered alternative-sensitive instrument; discovering such instruments without prior alternative knowledge remains open.
+
+
+[Finite grammar expansion](M31-GRAMMAR-EXPANSION.md) tests a generic polynomial dictionary and ordinary observation menu on 840 fresh authored truths, with proposal caps, a reserved validation read, random-acquisition baseline and out-of-dictionary controls. No alternative-specific null instrument, independent custody or unrestricted law discovery claim.

@@ -1,0 +1,1079 @@
+{
+  "schema": "holos.m31-grammar-extension.v1",
+  "seed": 22873191,
+  "baseTruths": 840,
+  "dictionarySize": 1539,
+  "totals": {
+    "active": {
+      "cases": 840,
+      "inside": 120,
+      "outside": 720,
+      "outsideRepresentable": 480,
+      "outsideUnrepresentable": 240,
+      "proposedCases": 471,
+      "proposals": 668,
+      "trueProposalCases": 360,
+      "falseProposals": 308,
+      "allWrongProposalCases": 111,
+      "representableProposalRecallCount": 360,
+      "correctExtensionCases": 360,
+      "wrongExtensionCases": 26,
+      "uniqueCorrectExtension": 360,
+      "uniqueWrongExtension": 26,
+      "refutedOriginal": 600,
+      "falseOriginalRefutations": 0,
+      "abstentionsOutside": 249,
+      "emptyDictionary": 214,
+      "restrictedCertificate": 120,
+      "finalTruthRetained": 600,
+      "reads": 1731,
+      "validationReads": 471,
+      "validationRemoved": 282,
+      "chanceExpectedHits": 3.921052632,
+      "chanceEligibleCases": 360,
+      "proposalCountHistogram": {
+        "0": 369,
+        "1": 360,
+        "2": 68,
+        "4": 43
+      },
+      "stopHistogram": {
+        "extension_ready": 471,
+        "original_only": 120,
+        "dictionary_inadequate": 129,
+        "channel_equivalence": 120
+      },
+      "proposalRecallOutside": 0.5,
+      "proposalRecallRepresentable": 0.75,
+      "falseProposalFraction": 0.461077844,
+      "meanProposalsPerAttempt": 1.418259023
+    },
+    "random": {
+      "cases": 840,
+      "inside": 120,
+      "outside": 720,
+      "outsideRepresentable": 480,
+      "outsideUnrepresentable": 240,
+      "proposedCases": 451,
+      "proposals": 520,
+      "trueProposalCases": 360,
+      "falseProposals": 160,
+      "allWrongProposalCases": 91,
+      "representableProposalRecallCount": 360,
+      "correctExtensionCases": 360,
+      "wrongExtensionCases": 8,
+      "uniqueCorrectExtension": 360,
+      "uniqueWrongExtension": 8,
+      "refutedOriginal": 586,
+      "falseOriginalRefutations": 0,
+      "abstentionsOutside": 269,
+      "emptyDictionary": 218,
+      "restrictedCertificate": 120,
+      "finalTruthRetained": 600,
+      "reads": 1985,
+      "validationReads": 451,
+      "validationRemoved": 152,
+      "chanceExpectedHits": 3.684210526,
+      "chanceEligibleCases": 360,
+      "proposalCountHistogram": {
+        "0": 389,
+        "1": 414,
+        "2": 20,
+        "3": 2,
+        "4": 15
+      },
+      "stopHistogram": {
+        "budget": 201,
+        "extension_ready": 320,
+        "dictionary_inadequate": 124,
+        "channel_equivalence": 120,
+        "original_only": 75
+      },
+      "proposalRecallOutside": 0.5,
+      "proposalRecallRepresentable": 0.75,
+      "falseProposalFraction": 0.307692308,
+      "meanProposalsPerAttempt": 1.152993348
+    }
+  },
+  "byType": {
+    "near": {
+      "active": {
+        "cases": 120,
+        "inside": 0,
+        "outside": 120,
+        "outsideRepresentable": 120,
+        "outsideUnrepresentable": 0,
+        "proposedCases": 120,
+        "proposals": 120,
+        "trueProposalCases": 120,
+        "falseProposals": 0,
+        "allWrongProposalCases": 0,
+        "representableProposalRecallCount": 120,
+        "correctExtensionCases": 120,
+        "wrongExtensionCases": 0,
+        "uniqueCorrectExtension": 120,
+        "uniqueWrongExtension": 0,
+        "refutedOriginal": 120,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 0,
+        "emptyDictionary": 0,
+        "restrictedCertificate": 0,
+        "finalTruthRetained": 120,
+        "reads": 360,
+        "validationReads": 120,
+        "validationRemoved": 0,
+        "chanceExpectedHits": 1.052631579,
+        "chanceEligibleCases": 120,
+        "proposalCountHistogram": {
+          "1": 120
+        },
+        "stopHistogram": {
+          "extension_ready": 120
+        },
+        "proposalRecallOutside": 1,
+        "proposalRecallRepresentable": 1,
+        "falseProposalFraction": 0,
+        "meanProposalsPerAttempt": 1
+      },
+      "random": {
+        "cases": 120,
+        "inside": 0,
+        "outside": 120,
+        "outsideRepresentable": 120,
+        "outsideUnrepresentable": 0,
+        "proposedCases": 120,
+        "proposals": 120,
+        "trueProposalCases": 120,
+        "falseProposals": 0,
+        "allWrongProposalCases": 0,
+        "representableProposalRecallCount": 120,
+        "correctExtensionCases": 120,
+        "wrongExtensionCases": 0,
+        "uniqueCorrectExtension": 120,
+        "uniqueWrongExtension": 0,
+        "refutedOriginal": 120,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 0,
+        "emptyDictionary": 0,
+        "restrictedCertificate": 0,
+        "finalTruthRetained": 120,
+        "reads": 410,
+        "validationReads": 120,
+        "validationRemoved": 0,
+        "chanceExpectedHits": 1.052631579,
+        "chanceEligibleCases": 120,
+        "proposalCountHistogram": {
+          "1": 120
+        },
+        "stopHistogram": {
+          "budget": 50,
+          "extension_ready": 70
+        },
+        "proposalRecallOutside": 1,
+        "proposalRecallRepresentable": 1,
+        "falseProposalFraction": 0,
+        "meanProposalsPerAttempt": 1
+      }
+    },
+    "inside": {
+      "active": {
+        "cases": 120,
+        "inside": 120,
+        "outside": 0,
+        "outsideRepresentable": 0,
+        "outsideUnrepresentable": 0,
+        "proposedCases": 0,
+        "proposals": 0,
+        "trueProposalCases": 0,
+        "falseProposals": 0,
+        "allWrongProposalCases": 0,
+        "representableProposalRecallCount": 0,
+        "correctExtensionCases": 0,
+        "wrongExtensionCases": 0,
+        "uniqueCorrectExtension": 0,
+        "uniqueWrongExtension": 0,
+        "refutedOriginal": 0,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 0,
+        "emptyDictionary": 0,
+        "restrictedCertificate": 0,
+        "finalTruthRetained": 120,
+        "reads": 240,
+        "validationReads": 0,
+        "validationRemoved": 0,
+        "chanceExpectedHits": 0,
+        "chanceEligibleCases": 0,
+        "proposalCountHistogram": {
+          "0": 120
+        },
+        "stopHistogram": {
+          "original_only": 120
+        },
+        "proposalRecallOutside": null,
+        "proposalRecallRepresentable": null,
+        "falseProposalFraction": null,
+        "meanProposalsPerAttempt": null
+      },
+      "random": {
+        "cases": 120,
+        "inside": 120,
+        "outside": 0,
+        "outsideRepresentable": 0,
+        "outsideUnrepresentable": 0,
+        "proposedCases": 0,
+        "proposals": 0,
+        "trueProposalCases": 0,
+        "falseProposals": 0,
+        "allWrongProposalCases": 0,
+        "representableProposalRecallCount": 0,
+        "correctExtensionCases": 0,
+        "wrongExtensionCases": 0,
+        "uniqueCorrectExtension": 0,
+        "uniqueWrongExtension": 0,
+        "refutedOriginal": 0,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 0,
+        "emptyDictionary": 0,
+        "restrictedCertificate": 0,
+        "finalTruthRetained": 120,
+        "reads": 293,
+        "validationReads": 0,
+        "validationRemoved": 0,
+        "chanceExpectedHits": 0,
+        "chanceEligibleCases": 0,
+        "proposalCountHistogram": {
+          "0": 120
+        },
+        "stopHistogram": {
+          "budget": 53,
+          "original_only": 67
+        },
+        "proposalRecallOutside": null,
+        "proposalRecallRepresentable": null,
+        "falseProposalFraction": null,
+        "meanProposalsPerAttempt": null
+      }
+    },
+    "outside-dictionary": {
+      "active": {
+        "cases": 120,
+        "inside": 0,
+        "outside": 120,
+        "outsideRepresentable": 0,
+        "outsideUnrepresentable": 120,
+        "proposedCases": 111,
+        "proposals": 221,
+        "trueProposalCases": 0,
+        "falseProposals": 221,
+        "allWrongProposalCases": 111,
+        "representableProposalRecallCount": 0,
+        "correctExtensionCases": 0,
+        "wrongExtensionCases": 26,
+        "uniqueCorrectExtension": 0,
+        "uniqueWrongExtension": 26,
+        "refutedOriginal": 120,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 9,
+        "emptyDictionary": 94,
+        "restrictedCertificate": 0,
+        "finalTruthRetained": 0,
+        "reads": 310,
+        "validationReads": 111,
+        "validationRemoved": 195,
+        "chanceExpectedHits": 0,
+        "chanceEligibleCases": 0,
+        "proposalCountHistogram": {
+          "0": 9,
+          "1": 49,
+          "2": 38,
+          "4": 24
+        },
+        "stopHistogram": {
+          "extension_ready": 111,
+          "dictionary_inadequate": 9
+        },
+        "proposalRecallOutside": 0,
+        "proposalRecallRepresentable": null,
+        "falseProposalFraction": 1,
+        "meanProposalsPerAttempt": 1.990990991
+      },
+      "random": {
+        "cases": 120,
+        "inside": 0,
+        "outside": 120,
+        "outsideRepresentable": 0,
+        "outsideUnrepresentable": 120,
+        "proposedCases": 91,
+        "proposals": 100,
+        "trueProposalCases": 0,
+        "falseProposals": 100,
+        "allWrongProposalCases": 91,
+        "representableProposalRecallCount": 0,
+        "correctExtensionCases": 0,
+        "wrongExtensionCases": 8,
+        "uniqueCorrectExtension": 0,
+        "uniqueWrongExtension": 8,
+        "refutedOriginal": 106,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 29,
+        "emptyDictionary": 98,
+        "restrictedCertificate": 0,
+        "finalTruthRetained": 0,
+        "reads": 365,
+        "validationReads": 91,
+        "validationRemoved": 92,
+        "chanceExpectedHits": 0,
+        "chanceEligibleCases": 0,
+        "proposalCountHistogram": {
+          "0": 29,
+          "1": 84,
+          "2": 6,
+          "4": 1
+        },
+        "stopHistogram": {
+          "extension_ready": 74,
+          "original_only": 8,
+          "budget": 34,
+          "dictionary_inadequate": 4
+        },
+        "proposalRecallOutside": 0,
+        "proposalRecallRepresentable": null,
+        "falseProposalFraction": 1,
+        "meanProposalsPerAttempt": 1.098901099
+      }
+    },
+    "quadratic": {
+      "active": {
+        "cases": 120,
+        "inside": 0,
+        "outside": 120,
+        "outsideRepresentable": 120,
+        "outsideUnrepresentable": 0,
+        "proposedCases": 120,
+        "proposals": 207,
+        "trueProposalCases": 120,
+        "falseProposals": 87,
+        "allWrongProposalCases": 0,
+        "representableProposalRecallCount": 120,
+        "correctExtensionCases": 120,
+        "wrongExtensionCases": 0,
+        "uniqueCorrectExtension": 120,
+        "uniqueWrongExtension": 0,
+        "refutedOriginal": 120,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 0,
+        "emptyDictionary": 0,
+        "restrictedCertificate": 0,
+        "finalTruthRetained": 120,
+        "reads": 341,
+        "validationReads": 120,
+        "validationRemoved": 87,
+        "chanceExpectedHits": 1.815789474,
+        "chanceEligibleCases": 120,
+        "proposalCountHistogram": {
+          "1": 71,
+          "2": 30,
+          "4": 19
+        },
+        "stopHistogram": {
+          "extension_ready": 120
+        },
+        "proposalRecallOutside": 1,
+        "proposalRecallRepresentable": 1,
+        "falseProposalFraction": 0.420289855,
+        "meanProposalsPerAttempt": 1.725
+      },
+      "random": {
+        "cases": 120,
+        "inside": 0,
+        "outside": 120,
+        "outsideRepresentable": 120,
+        "outsideUnrepresentable": 0,
+        "proposedCases": 120,
+        "proposals": 141,
+        "trueProposalCases": 120,
+        "falseProposals": 21,
+        "allWrongProposalCases": 0,
+        "representableProposalRecallCount": 120,
+        "correctExtensionCases": 120,
+        "wrongExtensionCases": 0,
+        "uniqueCorrectExtension": 120,
+        "uniqueWrongExtension": 0,
+        "refutedOriginal": 120,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 0,
+        "emptyDictionary": 0,
+        "restrictedCertificate": 0,
+        "finalTruthRetained": 120,
+        "reads": 386,
+        "validationReads": 120,
+        "validationRemoved": 21,
+        "chanceExpectedHits": 1.236842105,
+        "chanceEligibleCases": 120,
+        "proposalCountHistogram": {
+          "1": 103,
+          "2": 14,
+          "3": 2,
+          "4": 1
+        },
+        "stopHistogram": {
+          "extension_ready": 92,
+          "budget": 28
+        },
+        "proposalRecallOutside": 1,
+        "proposalRecallRepresentable": 1,
+        "falseProposalFraction": 0.14893617,
+        "meanProposalsPerAttempt": 1.175
+      }
+    },
+    "fractional": {
+      "active": {
+        "cases": 120,
+        "inside": 0,
+        "outside": 120,
+        "outsideRepresentable": 0,
+        "outsideUnrepresentable": 120,
+        "proposedCases": 0,
+        "proposals": 0,
+        "trueProposalCases": 0,
+        "falseProposals": 0,
+        "allWrongProposalCases": 0,
+        "representableProposalRecallCount": 0,
+        "correctExtensionCases": 0,
+        "wrongExtensionCases": 0,
+        "uniqueCorrectExtension": 0,
+        "uniqueWrongExtension": 0,
+        "refutedOriginal": 120,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 120,
+        "emptyDictionary": 120,
+        "restrictedCertificate": 0,
+        "finalTruthRetained": 0,
+        "reads": 120,
+        "validationReads": 0,
+        "validationRemoved": 0,
+        "chanceExpectedHits": 0,
+        "chanceEligibleCases": 0,
+        "proposalCountHistogram": {
+          "0": 120
+        },
+        "stopHistogram": {
+          "dictionary_inadequate": 120
+        },
+        "proposalRecallOutside": 0,
+        "proposalRecallRepresentable": null,
+        "falseProposalFraction": null,
+        "meanProposalsPerAttempt": null
+      },
+      "random": {
+        "cases": 120,
+        "inside": 0,
+        "outside": 120,
+        "outsideRepresentable": 0,
+        "outsideUnrepresentable": 120,
+        "proposedCases": 0,
+        "proposals": 0,
+        "trueProposalCases": 0,
+        "falseProposals": 0,
+        "allWrongProposalCases": 0,
+        "representableProposalRecallCount": 0,
+        "correctExtensionCases": 0,
+        "wrongExtensionCases": 0,
+        "uniqueCorrectExtension": 0,
+        "uniqueWrongExtension": 0,
+        "refutedOriginal": 120,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 120,
+        "emptyDictionary": 120,
+        "restrictedCertificate": 0,
+        "finalTruthRetained": 0,
+        "reads": 135,
+        "validationReads": 0,
+        "validationRemoved": 0,
+        "chanceExpectedHits": 0,
+        "chanceEligibleCases": 0,
+        "proposalCountHistogram": {
+          "0": 120
+        },
+        "stopHistogram": {
+          "dictionary_inadequate": 120
+        },
+        "proposalRecallOutside": 0,
+        "proposalRecallRepresentable": null,
+        "falseProposalFraction": null,
+        "meanProposalsPerAttempt": null
+      }
+    },
+    "restricted": {
+      "active": {
+        "cases": 120,
+        "inside": 0,
+        "outside": 120,
+        "outsideRepresentable": 120,
+        "outsideUnrepresentable": 0,
+        "proposedCases": 0,
+        "proposals": 0,
+        "trueProposalCases": 0,
+        "falseProposals": 0,
+        "allWrongProposalCases": 0,
+        "representableProposalRecallCount": 0,
+        "correctExtensionCases": 0,
+        "wrongExtensionCases": 0,
+        "uniqueCorrectExtension": 0,
+        "uniqueWrongExtension": 0,
+        "refutedOriginal": 0,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 120,
+        "emptyDictionary": 0,
+        "restrictedCertificate": 120,
+        "finalTruthRetained": 120,
+        "reads": 0,
+        "validationReads": 0,
+        "validationRemoved": 0,
+        "chanceExpectedHits": 0,
+        "chanceEligibleCases": 0,
+        "proposalCountHistogram": {
+          "0": 120
+        },
+        "stopHistogram": {
+          "channel_equivalence": 120
+        },
+        "proposalRecallOutside": 0,
+        "proposalRecallRepresentable": 0,
+        "falseProposalFraction": null,
+        "meanProposalsPerAttempt": null
+      },
+      "random": {
+        "cases": 120,
+        "inside": 0,
+        "outside": 120,
+        "outsideRepresentable": 120,
+        "outsideUnrepresentable": 0,
+        "proposedCases": 0,
+        "proposals": 0,
+        "trueProposalCases": 0,
+        "falseProposals": 0,
+        "allWrongProposalCases": 0,
+        "representableProposalRecallCount": 0,
+        "correctExtensionCases": 0,
+        "wrongExtensionCases": 0,
+        "uniqueCorrectExtension": 0,
+        "uniqueWrongExtension": 0,
+        "refutedOriginal": 0,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 120,
+        "emptyDictionary": 0,
+        "restrictedCertificate": 120,
+        "finalTruthRetained": 120,
+        "reads": 0,
+        "validationReads": 0,
+        "validationRemoved": 0,
+        "chanceExpectedHits": 0,
+        "chanceEligibleCases": 0,
+        "proposalCountHistogram": {
+          "0": 120
+        },
+        "stopHistogram": {
+          "channel_equivalence": 120
+        },
+        "proposalRecallOutside": 0,
+        "proposalRecallRepresentable": 0,
+        "falseProposalFraction": null,
+        "meanProposalsPerAttempt": null
+      }
+    },
+    "far": {
+      "active": {
+        "cases": 120,
+        "inside": 0,
+        "outside": 120,
+        "outsideRepresentable": 120,
+        "outsideUnrepresentable": 0,
+        "proposedCases": 120,
+        "proposals": 120,
+        "trueProposalCases": 120,
+        "falseProposals": 0,
+        "allWrongProposalCases": 0,
+        "representableProposalRecallCount": 120,
+        "correctExtensionCases": 120,
+        "wrongExtensionCases": 0,
+        "uniqueCorrectExtension": 120,
+        "uniqueWrongExtension": 0,
+        "refutedOriginal": 120,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 0,
+        "emptyDictionary": 0,
+        "restrictedCertificate": 0,
+        "finalTruthRetained": 120,
+        "reads": 360,
+        "validationReads": 120,
+        "validationRemoved": 0,
+        "chanceExpectedHits": 1.052631579,
+        "chanceEligibleCases": 120,
+        "proposalCountHistogram": {
+          "1": 120
+        },
+        "stopHistogram": {
+          "extension_ready": 120
+        },
+        "proposalRecallOutside": 1,
+        "proposalRecallRepresentable": 1,
+        "falseProposalFraction": 0,
+        "meanProposalsPerAttempt": 1
+      },
+      "random": {
+        "cases": 120,
+        "inside": 0,
+        "outside": 120,
+        "outsideRepresentable": 120,
+        "outsideUnrepresentable": 0,
+        "proposedCases": 120,
+        "proposals": 159,
+        "trueProposalCases": 120,
+        "falseProposals": 39,
+        "allWrongProposalCases": 0,
+        "representableProposalRecallCount": 120,
+        "correctExtensionCases": 120,
+        "wrongExtensionCases": 0,
+        "uniqueCorrectExtension": 120,
+        "uniqueWrongExtension": 0,
+        "refutedOriginal": 120,
+        "falseOriginalRefutations": 0,
+        "abstentionsOutside": 0,
+        "emptyDictionary": 0,
+        "restrictedCertificate": 0,
+        "finalTruthRetained": 120,
+        "reads": 396,
+        "validationReads": 120,
+        "validationRemoved": 39,
+        "chanceExpectedHits": 1.394736842,
+        "chanceEligibleCases": 120,
+        "proposalCountHistogram": {
+          "1": 107,
+          "4": 13
+        },
+        "stopHistogram": {
+          "extension_ready": 84,
+          "budget": 36
+        },
+        "proposalRecallOutside": 1,
+        "proposalRecallRepresentable": 1,
+        "falseProposalFraction": 0.245283019,
+        "meanProposalsPerAttempt": 1.325
+      }
+    }
+  },
+  "examples": {
+    "near": {
+      "id": "g0000",
+      "truthLaw": [
+        1,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "initialPool": 117,
+      "initialExtensions": 114,
+      "stop": "extension_ready",
+      "proposed": [
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "final": [
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "finalCount": 1,
+      "trace": [
+        {
+          "phase": "discovery",
+          "id": "a11",
+          "u": [
+            -2,
+            -2
+          ],
+          "cost": 1,
+          "before": 117,
+          "after": 7,
+          "oldBefore": 3,
+          "oldAfter": 0
+        },
+        {
+          "phase": "discovery",
+          "id": "a5",
+          "u": [
+            0,
+            1
+          ],
+          "cost": 1,
+          "before": 7,
+          "after": 1,
+          "oldBefore": 0,
+          "oldAfter": 0
+        },
+        {
+          "phase": "validation",
+          "id": "v0",
+          "u": [
+            -1,
+            -3
+          ],
+          "cost": 1,
+          "before": 1,
+          "after": 1,
+          "oldBefore": 0,
+          "oldAfter": 0
+        }
+      ]
+    },
+    "inside": {
+      "id": "g0001",
+      "truthLaw": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "initialPool": 117,
+      "initialExtensions": 114,
+      "stop": "original_only",
+      "proposed": [],
+      "final": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "finalCount": 1,
+      "trace": [
+        {
+          "phase": "discovery",
+          "id": "a1",
+          "u": [
+            -2,
+            -2
+          ],
+          "cost": 1,
+          "before": 117,
+          "after": 9,
+          "oldBefore": 3,
+          "oldAfter": 1
+        },
+        {
+          "phase": "discovery",
+          "id": "a2",
+          "u": [
+            0,
+            1
+          ],
+          "cost": 1,
+          "before": 9,
+          "after": 1,
+          "oldBefore": 1,
+          "oldAfter": 1
+        }
+      ]
+    },
+    "outside-dictionary": {
+      "id": "g0002",
+      "truthLaw": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        -2
+      ],
+      "initialPool": 117,
+      "initialExtensions": 114,
+      "stop": "extension_ready",
+      "proposed": [
+        [
+          1,
+          -3,
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          1,
+          -3,
+          0,
+          0,
+          -2,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          -3,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          -3,
+          0
+        ]
+      ],
+      "final": [],
+      "finalCount": 0,
+      "trace": [
+        {
+          "phase": "discovery",
+          "id": "a10",
+          "u": [
+            2,
+            2
+          ],
+          "cost": 1,
+          "before": 117,
+          "after": 4,
+          "oldBefore": 3,
+          "oldAfter": 0
+        },
+        {
+          "phase": "validation",
+          "id": "v0",
+          "u": [
+            -3,
+            1
+          ],
+          "cost": 1,
+          "before": 4,
+          "after": 0,
+          "oldBefore": 0,
+          "oldAfter": 0
+        }
+      ]
+    },
+    "quadratic": {
+      "id": "g0003",
+      "truthLaw": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      "initialPool": 117,
+      "initialExtensions": 114,
+      "stop": "extension_ready",
+      "proposed": [
+        [
+          1,
+          2,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "final": [
+        [
+          1,
+          2,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "finalCount": 1,
+      "trace": [
+        {
+          "phase": "discovery",
+          "id": "a1",
+          "u": [
+            2,
+            2
+          ],
+          "cost": 1,
+          "before": 117,
+          "after": 7,
+          "oldBefore": 3,
+          "oldAfter": 0
+        },
+        {
+          "phase": "discovery",
+          "id": "a0",
+          "u": [
+            0,
+            -1
+          ],
+          "cost": 1,
+          "before": 7,
+          "after": 1,
+          "oldBefore": 0,
+          "oldAfter": 0
+        },
+        {
+          "phase": "validation",
+          "id": "v0",
+          "u": [
+            3,
+            1
+          ],
+          "cost": 1,
+          "before": 1,
+          "after": 1,
+          "oldBefore": 0,
+          "oldAfter": 0
+        }
+      ]
+    },
+    "fractional": {
+      "id": "g0004",
+      "truthLaw": [
+        1,
+        0.5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "initialPool": 117,
+      "initialExtensions": 114,
+      "stop": "dictionary_inadequate",
+      "proposed": [],
+      "final": [],
+      "finalCount": 0,
+      "trace": [
+        {
+          "phase": "discovery",
+          "id": "a4",
+          "u": [
+            -2,
+            2
+          ],
+          "cost": 1,
+          "before": 117,
+          "after": 0,
+          "oldBefore": 3,
+          "oldAfter": 0
+        }
+      ]
+    },
+    "restricted": {
+      "id": "g0011",
+      "truthLaw": [
+        1,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "initialPool": 117,
+      "initialExtensions": 114,
+      "stop": "channel_equivalence",
+      "proposed": [],
+      "final": null,
+      "finalCount": 117,
+      "trace": []
+    },
+    "far": {
+      "id": "g0014",
+      "truthLaw": [
+        1,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "initialPool": 117,
+      "initialExtensions": 114,
+      "stop": "extension_ready",
+      "proposed": [
+        [
+          1,
+          4,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "final": [
+        [
+          1,
+          4,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "finalCount": 1,
+      "trace": [
+        {
+          "phase": "discovery",
+          "id": "a0",
+          "u": [
+            2,
+            2
+          ],
+          "cost": 1,
+          "before": 117,
+          "after": 7,
+          "oldBefore": 3,
+          "oldAfter": 0
+        },
+        {
+          "phase": "discovery",
+          "id": "a1",
+          "u": [
+            0,
+            -2
+          ],
+          "cost": 1,
+          "before": 7,
+          "after": 1,
+          "oldBefore": 0,
+          "oldAfter": 0
+        },
+        {
+          "phase": "validation",
+          "id": "v0",
+          "u": [
+            3,
+            1
+          ],
+          "cost": 1,
+          "before": 1,
+          "after": 1,
+          "oldBefore": 0,
+          "oldAfter": 0
+        }
+      ]
+    }
+  },
+  "scope": "Fresh authored finite dictionary search, not arbitrary law discovery or independent custody. Candidate coefficients integer [-4,4] with at most one quadratic term, coefficient [-3,3], continuous intercept. Fixed ordinary polynomial response menu independent of hidden law; restricted cases x-only. Investigator only queries authorized observations, at most three discovery reads plus one reserved validation. Random positive-separation acquisition comparator shares maximum budget, not necessarily identical spent cost. Chance baseline is expected truth inclusion by uniformly drawing the same number of proposals from initially compatible non-grammar dictionary; it does not use acquired data and is not an equal-information competitor. No extension while original grammar remains compatible; no arbitrary truncation if more than four feasible proposals. All structural assertions remain conditional on declared dictionary and bound. False proposal means coefficient vector differs from true one, not that it was incompatible at proposal time."
+}
