@@ -294,3 +294,6 @@ HOLOS is released under the [MIT License](LICENSE). Contributions are welcome, p
 
 
 [Frozen validation designs](discovery/M31-DESIGN-CHALLENGE.md) compare regularized greedy D-optimal design and challenge-sensitive selection on 1,200 fresh authored singleton-validation fixtures. Classical D-design matches the archived one-read result; unfamiliar alias geometries expose complementary failures and limited challenge-relative abstention. All 14 historical certainty creations excluded truth and selected aliases through discrimination-score ties. No independent custody or general dominance claim.
+
+
+[Regime and ambiguity witnesses](discovery/M31-REGIME-WITNESSES.md) quantify the policy-routing opportunity (296 vs 572 one-read rejections) and construct exact polynomial kernel witnesses for all 120 capped aliases. Higher-degree spaces also witness ambiguity for correctly specified controls, showing why class-relative nonidentifiability is distinct from model rejection. No independent custody or universal identifiability claim.

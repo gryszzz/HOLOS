@@ -207,3 +207,6 @@ All policies fail to reject the capped exact aliases as required, but guard dete
 No independent validation, universal abstention, global D-optimality or dominance claim. Need a richer challenge representation, genuine custody and noise calibration. Recurrence sites have distinct proximate causes: coarse representation, within-space acquisition, within-dictionary extension and local aliasing of validation observables; causes can overlap. Finding an explanation, distinguishing it from competitors, and establishing confidence are three different computational problems.
 
 Run `node discovery/m31-design-challenge.js`. [Evidence](m31-design-challenge-result.json).
+
+
+[Regime and witness audit](M31-REGIME-WITNESSES.md) adds a regime-conditioned oracle, tie-break controls and exact full-channel polynomial witnesses for all 120 capped aliases; the result is class-relative, not a universal model-adequacy certificate.

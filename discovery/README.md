@@ -119,3 +119,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Frozen design challenge](M31-DESIGN-CHALLENGE.md): explicit classical D-design and 1,200 fresh singleton-validation fixtures with rotated, boundary, capped, high-degree and rational alternatives. All 14 historical certainty creations were tie-break decisions among equally discriminative measurements. No selector dominates; shared challenge guard detects only 55/120 exact capped aliases at one read. Independent custody remains open.
+
+
+[Regime and constructive ambiguity witnesses](M31-REGIME-WITNESSES.md): one-read regime oracle 572 vs best fixed 296; adequacy tie-break 26→8 wrong extensions at unchanged cost. Exact degree-three observation kernels witness 120/120 capped aliases, including all 65 missed by the earlier finite challenge. Degree enlargement exposes class-relative ambiguity even for correct nominal laws. Retrospective, no independent custody.
