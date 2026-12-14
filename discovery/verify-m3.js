@@ -30,3 +30,5 @@ const structural=require("./m31-structural-audit.js").run();assert.equal(JSON.st
 const robustness=require("./m31-robustness-audit.js").run();assert.equal(JSON.stringify(robustness,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-robustness-result.json"),"utf8"));console.log("byte-identical: m31-robustness-result.json");
 
 const expansion=require("./m31-grammar-expansion.js").run();assert.equal(JSON.stringify(expansion,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-grammar-expansion-result.json"),"utf8"));console.log("byte-identical: m31-grammar-expansion-result.json");
+
+const allocation=require("./m31-allocation-audit.js").run();assert.equal(JSON.stringify(allocation,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-allocation-result.json"),"utf8"));console.log("byte-identical: m31-allocation-result.json");

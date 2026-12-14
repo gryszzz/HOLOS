@@ -107,3 +107,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Finite grammar expansion](M31-GRAMMAR-EXPANSION.md) tests a generic polynomial dictionary and ordinary observation menu on 840 fresh authored truths, with proposal caps, a reserved validation read, random-acquisition baseline and out-of-dictionary controls. No alternative-specific null instrument, independent custody or unrestricted law discovery claim.
+
+
+[Commitment and allocation audit](M31-ALLOCATION-AUDIT.md) records two-sided disagreement, audit targeting precision, randomized endpoint mixtures and two-step adaptive lambda controls. New finite grammar expansion is a distinct experiment without an engineered null probe; wrong extensions on cubic truths remain explicit.

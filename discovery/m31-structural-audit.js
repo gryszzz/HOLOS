@@ -1,5 +1,5 @@
 "use strict";
-function audit(createCases,chooseRegime,reference,investigate,oldChoose,generate,penaltyGrid=[1,3,10]){
+function audit(createCases,chooseRegime,reference,investigate,oldChoose,generate,penaltyGrid=[1,3,10],diagnostics=false){
  const {rows}=createCases(),same=(a,b)=>a.length===b.length&&a.every((v,i)=>v===b[i]),dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0),round=x=>Number(x.toFixed(9)),assert=(x,m)=>{if(!x)throw Error(m)};
  const init=()=>({cases:0,correctUnique:0,wrongUnique:0,correctReject:0,falseReject:0,ambiguous:0,reads:0,cost:0,zeroEliminationReads:0,eliminations:0,inGrammar:0,outside:0,nullReads:0,informativeNullReads:0,expectedTruthValue:0,oracleRegret:0,oracleOptimal:0});
  const names=["utility","randomPositive","randomEligible","fixedFirst","oldGuaranteed"];
@@ -76,26 +76,45 @@ function audit(createCases,chooseRegime,reference,investigate,oldChoose,generate
   assert(p.grammar.every(l=>extra.every(a=>a.shift(l)===0)),"not a shared prediction");
   return {ordinary,extra,alternatives,axis,roots};
  }
- let firstCase=null;
+ let firstCase=null;const detail=[];const sequential={};
  for(const {packet:p,truth:t} of rows){
   const inside=p.grammar.some(l=>same(l,t.law)),candidates=p.grammar.map(l=>fit(p,l)).filter(Boolean);
   const ref=reference(p),out=chooseRegime(p,investigate),old=oldChoose(p,investigate),positive=ref.actions.filter(a=>a.utility>1e-8),eligible=ref.actions.filter(a=>a.utility>=p.threshold);
   const random=(a,u)=>a.length?a[Math.floor(a.length*u)].id:null;
   const decisions={utility:out.action||null,randomPositive:random(positive,t.baselineRandom),randomEligible:random(eligible,t.baselineEligible),fixedFirst:p.menu[0].id,oldGuaranteed:old.action||null};
   const ch=addChannels(p,t),acts=ch.ordinary,all=[...acts,...ch.extra],alts=ch.alternatives.map(l=>fit(p,l)).filter(Boolean);
-  const best=oracle(candidates,acts,p,t,inside,3);
+  const best=oracle(candidates,acts,p,t,inside,3);const trace={id:p.id,inside,decisions:[],costs:[],publicOrdinaryCount:acts.length};
   for(const [key,id] of Object.entries(decisions)){const a=acts.find(x=>x.id===id)||null;record(original[key],candidates,a,a?.y,p,t,inside,best);}
   const chosen=acts.find(x=>x.id===decisions.utility)||null;
   for(const penalty of penalties){
    const o=oracle(candidates,acts,p,t,inside,penalty);
    record(originalOracle[penalty],candidates,o.a,o.a?.y,p,t,inside,o,penalty);
-   const v=truthExpected(candidates,chosen,p,t,inside,penalty),s=originalSensitivity[penalty];s.policyValue+=v;s.oracleValue+=o.value;s.regret+=o.value-v;s.optimal+=+(Math.abs(o.value-v)<1e-8);
+   const v=truthExpected(candidates,chosen,p,t,inside,penalty),s=originalSensitivity[penalty];if(diagnostics){const prob=a=>{const yes=truthExpected(candidates,a,p,t,inside,0)+.02*(a?.cost||0),no=yes-(truthExpected(candidates,a,p,t,inside,1)+.02*(a?.cost||0));return yes+no;};trace.decisions.push({penalty,regret:o.value-v,policyRead:!!chosen,oracleRead:!!o.a,policyCommit:prob(chosen),oracleCommit:prob(o.a)});}s.policyValue+=v;s.oracleValue+=o.value;s.regret+=o.value-v;s.optimal+=+(Math.abs(o.value-v)<1e-8);
   }
   const bestAug=oracle(candidates,all,p,t,inside,3),rank=objective(p,candidates,alts,all,.5);
   nullControls.cases++;nullControls.sharedPrediction+=+ch.extra.every(a=>candidates.every(l=>a.shift(l.law)===0));
   nullControls.zeroSensitivity+=+(rank.find(x=>x.a.id==="null-control").refute<1e-9);
   nullControls.positiveSensitivity+=+(rank.find(x=>x.a.id==="null-strong").refute>.999999);
-  for(const w of weights){const v=objective(p,candidates,alts,all,w)[0],a=v.utility>=.06?v.a:null;record(augmented["lambda"+w],candidates,a,a?.y,p,t,inside,bestAug);}
+  for(const w of weights){const v=objective(p,candidates,alts,all,w)[0],a=v.utility>=.06?v.a:null;record(augmented["lambda"+w],candidates,a,a?.y,p,t,inside,bestAug);if(diagnostics)trace.costs.push({lambda:w,id:a?.id||null,cost:a?.cost||0,gross:truthExpected(candidates,a,p,t,inside,3)+.02*(a?.cost||0),realized:lossValue(category(a?compatible(ranges(candidates,a,p.bound),a.y):candidates,t,inside),3)});}
+ if(diagnostics){
+  detail.push(trace);
+  const update=(rs,a,y)=>rs.flatMap(r=>{const z=y-a.shift(r.law),lo=Math.max(r.lo,z-p.bound),hi=Math.min(r.hi,z+p.bound);return lo<=hi?[{law:r.law,lo,hi}]:[];});
+  for(const mode of ["fixed0","fixed0.5","fixed1","adaptive"]){
+   const z=sequential[mode]||(sequential[mode]={cases:0,cost:0,reads:0,secondReads:0,lambdaSwitches:0,correctUnique:0,wrongUnique:0,correctReject:0,falseReject:0,ambiguous:0});
+   let cs=candidates,as=alts,remaining=[...all],cost=0,prev=null;
+   for(let step=0;step<2;step++){
+    if(!cs.length||cs.length===1&&!as.length)break;
+    const available=remaining.filter(a=>a.cost<=3-cost);if(!available.length)break;
+    const pure=objective(p,cs,as,available,1)[0];
+    const lambda=mode==="adaptive"?(cs.length>1&&pure&&pure.utility>=.75?1:0):Number(mode.slice(5));
+    const v=objective(p,cs,as,available,lambda)[0];if(!v||v.utility<.06)break;
+    if(prev!==null&&prev!==lambda)z.lambdaSwitches++;
+    prev=lambda;const a=v.a;cost+=a.cost;z.reads++;z.secondReads+=+(step===1);remaining=remaining.filter(x=>x.id!==a.id);
+    cs=update(cs,a,a.y);as=update(as,a,a.y);
+   }
+   z.cases++;z.cost+=cost;z[category(cs,t,inside)]++;
+  }
+ }
   const eligibleAug=rank.filter(x=>x.utility>=.06),rnd=eligibleAug.length?eligibleAug[Math.floor(t.baselineEligible*eligibleAug.length)].a:null;
   record(augmented.randomEligible,candidates,rnd,rnd?.y,p,t,inside,bestAug);
   record(augmented.fixedFirst,candidates,all[0],all[0].y,p,t,inside,bestAug);
@@ -124,7 +143,7 @@ function audit(createCases,chooseRegime,reference,investigate,oldChoose,generate
  assert(nullControls.zeroSensitivity===600&&nullControls.positiveSensitivity===600&&nullControls.sharedPrediction===600,"null control");
  assert(follow.cases===143&&follow.initialWrong===42,"singleton replay");
  const p=generate().truth.filter(t=>t.scenario==="narrow-prior");
- return {schema:"holos.m31-structural-objective.v1",cases:rows.length,original,originalOracle,originalSensitivity,augmented,followUp:follow,nullControls,example:firstCase,prior:{trials:p.length,excluded:p.filter(t=>!t.priorContainsTruth).length,correctConditionalSingletonsWithExcludedTruth:4},partialBatch:{reads:120,eliminations:110,zeroEliminationReads:55,eliminationsPerRead:round(110/120),fractionReadsWithElimination:round(65/120)},scope:"Same 600 authored truths, same original outcomes. Augmented menu introduces a hypothetical calibrated nonlinear coefficient-probe instrument, not available in original channel. New potential outputs use seed 64193827 and bounded noise. Null probe is engineered to share grammar predictions and distinguish specified adjacent coefficient alternatives; no claim for unparameterized outside models. Original and augmented truth oracle knows actual law and intercept, integrates future noise rather than peeking at outcome, and includes abstain; it is an unattainable comparator, not a policy. Score +1 correct unique/reject, -penalty wrong unique/false reject, 0 ambiguity, -0.02 per cost. Main penalty 3, sensitivity 1/3/10. Utility normalized expected elimination + explicit finite-alternative refutation, lambda sweep 0/.25/.5/.75/1, threshold .06, no tuned winning lambda or universal correctness. One read per menu, common cost cap 3; follow-up allows one extra null read after historical acquisition. Process separation, not custody; this extension is in-process."};
+ return {...(diagnostics?{detail,sequential}:{}),schema:"holos.m31-structural-objective.v1",cases:rows.length,original,originalOracle,originalSensitivity,augmented,followUp:follow,nullControls,example:firstCase,prior:{trials:p.length,excluded:p.filter(t=>!t.priorContainsTruth).length,correctConditionalSingletonsWithExcludedTruth:4},partialBatch:{reads:120,eliminations:110,zeroEliminationReads:55,eliminationsPerRead:round(110/120),fractionReadsWithElimination:round(65/120)},scope:"Same 600 authored truths, same original outcomes. Augmented menu introduces a hypothetical calibrated nonlinear coefficient-probe instrument, not available in original channel. New potential outputs use seed 64193827 and bounded noise. Null probe is engineered to share grammar predictions and distinguish specified adjacent coefficient alternatives; no claim for unparameterized outside models. Original and augmented truth oracle knows actual law and intercept, integrates future noise rather than peeking at outcome, and includes abstain; it is an unattainable comparator, not a policy. Score +1 correct unique/reject, -penalty wrong unique/false reject, 0 ambiguity, -0.02 per cost. Main penalty 3, sensitivity 1/3/10. Utility normalized expected elimination + explicit finite-alternative refutation, lambda sweep 0/.25/.5/.75/1, threshold .06, no tuned winning lambda or universal correctness. One read per menu, common cost cap 3; follow-up allows one extra null read after historical acquisition. Process separation, not custody; this extension is in-process."};
 }
 function run(){const r=require("./m31-regime-audit.js"),{investigate}=require("./m31-investigator.js"),{choose}=require("./m31-channel-audit.js"),{generate}=require("./m31-generator.js");return audit(r.createCases,r.chooseRegime,r.reference,investigate,choose,generate);}
 if(require.main===module)console.log(JSON.stringify(run(),null,2));

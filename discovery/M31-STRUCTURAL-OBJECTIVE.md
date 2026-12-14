@@ -58,3 +58,6 @@ Run `node discovery/m31-structural-audit.js`. [Evidence](m31-structural-result.j
 ## Extended audit
 
 [Structural robustness](M31-STRUCTURAL-ROBUSTNESS.md) reports precision and commitment, penalty sensitivity from 0–100, cost–value Pareto points, selective audit accounting, prior rejection decomposition and fresh false-rejection-eligible controls. This supplements, rather than rewrites, the historical archive.
+
+
+Audit selection precision is 42/63 (66.67%); perfect sensitivity is conditional on the constructed nearby alternatives. See [allocation audit](M31-ALLOCATION-AUDIT.md) and [grammar expansion](M31-GRAMMAR-EXPANSION.md) for new tests without an alternative-specific measurement operator.

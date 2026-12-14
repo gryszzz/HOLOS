@@ -1,0 +1,237 @@
+{
+  "schema": "holos.m31-decision-allocation.v1",
+  "direction": [
+    {
+      "penalty": 0,
+      "optimal": 419,
+      "overCommit": 5,
+      "underCommit": 90,
+      "equalCommit": 86,
+      "policyReadsOracleAbstains": 31,
+      "policyAbstainsOracleReads": 0,
+      "bothRead": 150,
+      "bothAbstain": 0
+    },
+    {
+      "penalty": 0.25,
+      "optimal": 416,
+      "overCommit": 8,
+      "underCommit": 90,
+      "equalCommit": 86,
+      "policyReadsOracleAbstains": 33,
+      "policyAbstainsOracleReads": 0,
+      "bothRead": 151,
+      "bothAbstain": 0
+    },
+    {
+      "penalty": 1,
+      "optimal": 377,
+      "overCommit": 62,
+      "underCommit": 75,
+      "equalCommit": 86,
+      "policyReadsOracleAbstains": 92,
+      "policyAbstainsOracleReads": 0,
+      "bothRead": 131,
+      "bothAbstain": 0
+    },
+    {
+      "penalty": 3,
+      "optimal": 377,
+      "overCommit": 62,
+      "underCommit": 75,
+      "equalCommit": 86,
+      "policyReadsOracleAbstains": 92,
+      "policyAbstainsOracleReads": 0,
+      "bothRead": 131,
+      "bothAbstain": 0
+    },
+    {
+      "penalty": 100,
+      "optimal": 377,
+      "overCommit": 62,
+      "underCommit": 75,
+      "equalCommit": 86,
+      "policyReadsOracleAbstains": 92,
+      "policyAbstainsOracleReads": 0,
+      "bothRead": 131,
+      "bothAbstain": 0
+    }
+  ],
+  "costs": [
+    {
+      "lambda": 0,
+      "histogram": {
+        "1": 236,
+        "2": 364
+      }
+    },
+    {
+      "lambda": 0.25,
+      "histogram": {
+        "1": 240,
+        "2": 360
+      }
+    },
+    {
+      "lambda": 0.5,
+      "histogram": {
+        "1": 271,
+        "2": 329
+      }
+    },
+    {
+      "lambda": 0.75,
+      "histogram": {
+        "1": 351,
+        "2": 249
+      }
+    },
+    {
+      "lambda": 1,
+      "histogram": {
+        "0": 240,
+        "1": 360
+      }
+    }
+  ],
+  "sameAll": 236,
+  "sameActionAll": 236,
+  "allocation": [
+    {
+      "cutoff": 0,
+      "cost": 360,
+      "gross": 96.277701274,
+      "refutationCases": 0,
+      "endpointChord": 96.277701274,
+      "aboveChord": 0
+    },
+    {
+      "cutoff": 1,
+      "cost": 360,
+      "gross": 96.277701274,
+      "refutationCases": 0,
+      "endpointChord": 96.277701274,
+      "aboveChord": 0
+    },
+    {
+      "cutoff": 2,
+      "cost": 600,
+      "gross": 155.277701274,
+      "refutationCases": 120,
+      "endpointChord": 188.442818209,
+      "aboveChord": -33.165116935
+    },
+    {
+      "cutoff": 3,
+      "cost": 960,
+      "gross": 322.065257465,
+      "refutationCases": 480,
+      "endpointChord": 326.690493611,
+      "aboveChord": -4.625236146
+    },
+    {
+      "cutoff": 4,
+      "cost": 964,
+      "gross": 328.226578893,
+      "refutationCases": 600,
+      "endpointChord": 328.226578893,
+      "aboveChord": 0
+    }
+  ],
+  "mixture": [
+    {
+      "refutationProbability": 0.25,
+      "reps": 1000,
+      "targetExpectedCost": 511,
+      "theoreticalExpectedReward": 154.264920679,
+      "meanCost": 510.21,
+      "meanTruthExpectedReward": 153.961049639,
+      "meanRealizedReward": 137.273,
+      "runsAboveExpectedCost": 471
+    },
+    {
+      "refutationProbability": 0.5,
+      "reps": 1000,
+      "targetExpectedCost": 662,
+      "theoreticalExpectedReward": 212.252140084,
+      "meanCost": 661.493,
+      "meanTruthExpectedReward": 211.889459455,
+      "meanRealizedReward": 194.742,
+      "runsAboveExpectedCost": 472
+    },
+    {
+      "refutationProbability": 0.75,
+      "reps": 1000,
+      "targetExpectedCost": 813,
+      "theoreticalExpectedReward": 270.239359488,
+      "meanCost": 813.343,
+      "meanTruthExpectedReward": 270.241719798,
+      "meanRealizedReward": 252.553,
+      "runsAboveExpectedCost": 497
+    }
+  ],
+  "sequential": {
+    "fixed0": {
+      "cases": 600,
+      "cost": 1046,
+      "reads": 641,
+      "secondReads": 41,
+      "lambdaSwitches": 0,
+      "correctUnique": 97,
+      "wrongUnique": 0,
+      "correctReject": 309,
+      "falseReject": 0,
+      "ambiguous": 194,
+      "realizedReward": 406,
+      "realizedNet": 385.08
+    },
+    "fixed0.5": {
+      "cases": 600,
+      "cost": 1136,
+      "reads": 738,
+      "secondReads": 138,
+      "lambdaSwitches": 0,
+      "correctUnique": 110,
+      "wrongUnique": 0,
+      "correctReject": 309,
+      "falseReject": 0,
+      "ambiguous": 181,
+      "realizedReward": 419,
+      "realizedNet": 396.28
+    },
+    "fixed1": {
+      "cases": 600,
+      "cost": 552,
+      "reads": 468,
+      "secondReads": 108,
+      "lambdaSwitches": 0,
+      "correctUnique": 119,
+      "wrongUnique": 48,
+      "correctReject": 110,
+      "falseReject": 0,
+      "ambiguous": 323,
+      "realizedReward": 85,
+      "realizedNet": 73.96
+    },
+    "adaptive": {
+      "cases": 600,
+      "cost": 1046,
+      "reads": 641,
+      "secondReads": 41,
+      "lambdaSwitches": 24,
+      "correctUnique": 97,
+      "wrongUnique": 0,
+      "correctReject": 309,
+      "falseReject": 0,
+      "ambiguous": 194,
+      "realizedReward": 406,
+      "realizedNet": 385.08
+    }
+  },
+  "auditSelection": {
+    "sensitivity": 1,
+    "precision": 0.666666667,
+    "correctSelectedRate": 0.207920792
+  },
+  "scope": "Commitment is expected probability of unique or rejection outcome under hidden truth and future uniform noise, compared to selected oracle among ties; acquisition disagreement is separate. Endpoint mixtures independently assign per-case endpoint policy, use repeated simulations over same 600 truths, not new independent cases or hard budget guarantee. Contextual menu-size cutoffs are one-step policies, not adaptive learning. Two-step experiment uses same engineered historical channel and potential outcomes, cost cap 3 per case, at most two readings; dynamic lambda switches with compatible-set updates, compared against fixed lambda with identical cap. Realized rewards are not the one-step expected reward chord. No independently held truth or general optimality."
+}

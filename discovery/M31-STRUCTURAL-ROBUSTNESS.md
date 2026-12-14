@@ -92,3 +92,6 @@ Across the 120 borderline one-read cases, 110 candidate eliminations yield 0.916
 ## Reproduction and open problem
 
 Run `node discovery/m31-robustness-audit.js`. [Evidence](m31-robustness-result.json). Historical structural archive replay remains byte-identical. Independent truth custody, physically justified instruments, generation of unknown alternatives, and multi-step budget optimization remain open. Process separation, not custody.
+
+
+[Commitment and allocation audit](M31-ALLOCATION-AUDIT.md) adds disagreement direction, per-case cost histograms, random mixture and two-step adaptive lambda comparisons, audit selection precision, and the noise-model design constraint. The endpoint chord is an achievable expected-cost lower bound, not a global frontier.
