@@ -1,0 +1,50 @@
+{
+  "uniform/1": {
+    "cases": 1200,
+    "individualErrors": 21600,
+    "individualExceedances": 43,
+    "anyExceedance": 41,
+    "trueLawExcluded": 3,
+    "exceedanceWithoutExclusion": 38
+  },
+  "uniform/1.25": {
+    "cases": 1200,
+    "individualErrors": 21600,
+    "individualExceedances": 47,
+    "anyExceedance": 44,
+    "trueLawExcluded": 3,
+    "exceedanceWithoutExclusion": 41
+  },
+  "uniform/2": {
+    "cases": 1200,
+    "individualErrors": 21600,
+    "individualExceedances": 64,
+    "anyExceedance": 61,
+    "trueLawExcluded": 4,
+    "exceedanceWithoutExclusion": 57
+  },
+  "gaussian/1": {
+    "cases": 1200,
+    "individualErrors": 21600,
+    "individualExceedances": 64,
+    "anyExceedance": 58,
+    "trueLawExcluded": 8,
+    "exceedanceWithoutExclusion": 50
+  },
+  "gaussian/1.25": {
+    "cases": 1200,
+    "individualErrors": 21600,
+    "individualExceedances": 67,
+    "anyExceedance": 62,
+    "trueLawExcluded": 10,
+    "exceedanceWithoutExclusion": 52
+  },
+  "gaussian/2": {
+    "cases": 1200,
+    "individualErrors": 21600,
+    "individualExceedances": 47,
+    "anyExceedance": 43,
+    "trueLawExcluded": 7,
+    "exceedanceWithoutExclusion": 36
+  }
+}
