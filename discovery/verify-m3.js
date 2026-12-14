@@ -48,20 +48,22 @@ const routingEvaluation=require("./m31-routing-evaluation.js").run();assert.equa
 const invariantEvaluation=require("./m31-invariant-evaluation.js").run();assert.equal(JSON.stringify(invariantEvaluation,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-invariant-evaluation-result.json"),"utf8"));console.log("byte-identical: m31-invariant-evaluation-result.json");
 
 const calibrationReplay=require("./m31-calibration-replay.js").run();assert.equal(JSON.stringify(calibrationReplay,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-calibration-replay-result.json"),"utf8"));console.log("byte-identical: m31-calibration-replay-result.json");
-const unifiedEvaluation=require("./m31-unified-evaluation.js").run();const unifiedArchived=JSON.parse(fs.readFileSync(path.join(__dirname,"m31-unified-evaluation-result.json"),"utf8"));
-const {examples:actualExamples,...actualUnified}=unifiedEvaluation;
-const {examples:expectedExamples,...expectedUnified}=unifiedArchived;
-assert.deepEqual(actualUnified,expectedUnified);
-let diagnosticDiffs=0,maxDiagnosticDiff=0;
-function checkUnifiedDiagnostics(a,b,where="examples"){
- if(typeof a==="number"&&typeof b==="number"&&!Number.isInteger(a)&&!Number.isInteger(b)){
-  const delta=Math.abs(a-b);assert.ok(delta<=1e-12*Math.max(1,Math.abs(a),Math.abs(b)),where+" numeric drift "+delta);
-  if(delta){diagnosticDiffs++;maxDiagnosticDiff=Math.max(maxDiagnosticDiff,delta);}return;
+// Compare the serialized JSON domain, not in-memory negative zero against parsed positive zero.
+// Report every difference before failing; no numerical tolerance applied.
+function strictArchiveDiff(label,actual,archived){
+ const serialized=JSON.stringify(actual,null,2)+"\n",a=JSON.parse(serialized),b=JSON.parse(archived),diff=[];
+ function walk(x,y,p){
+  if(x===y)return;
+  if(x!==null&&y!==null&&typeof x==="object"&&typeof y==="object"&&Array.isArray(x)===Array.isArray(y)){
+   const keys=new Set([...Object.keys(x),...Object.keys(y)]);
+   for(const k of keys){if(!Object.prototype.hasOwnProperty.call(x,k)||!Object.prototype.hasOwnProperty.call(y,k))diff.push({path:p+"/"+k,kind:"missing_or_extra",actual:x[k],expected:y[k]});else walk(x[k],y[k],p+"/"+k);}
+  }else diff.push({path:p,kind:typeof x==="number"&&typeof y==="number"?"numeric_value":"value_or_type",actual:x,expected:y});
  }
- if(a&&b&&typeof a==="object"&&typeof b==="object"){assert.deepEqual(Object.keys(a),Object.keys(b),where+" keys");for(const k of Object.keys(a))checkUnifiedDiagnostics(a[k],b[k],where+"."+k);return;}
- assert.deepEqual(a,b,where);
+ walk(a,b,"");
+ console.log("archive-diff "+label+" "+JSON.stringify({byteIdentical:serialized===archived,fieldDifferences:diff.length,formattingOnly:diff.length===0&&serialized!==archived}));
+ for(const d of diff)console.log("archive-field "+label+" "+JSON.stringify(d));
+ return serialized===archived;
 }
-checkUnifiedDiagnostics(actualExamples,expectedExamples);
-console.log("unified: exact metrics, case ledger and categorical diagnostics; example floating-point differences="+diagnosticDiffs+" max="+maxDiagnosticDiff);
-
-const representationEvaluation=require("./m31-representation-evaluation.js").run();const representationArchived=JSON.parse(fs.readFileSync(path.join(__dirname,"m31-representation-evaluation-result.json"),"utf8"));const {examples:representationExamples,...representationCore}=representationEvaluation;const {examples:representationExpectedExamples,...representationExpectedCore}=representationArchived;assert.deepEqual(representationCore,representationExpectedCore);checkUnifiedDiagnostics(representationExamples,representationExpectedExamples,"representation examples");console.log("representation: exact metrics and case records; cumulative example numeric differences="+diagnosticDiffs+" max="+maxDiagnosticDiff);
+const unifiedOk=strictArchiveDiff("unified",require("./m31-unified-evaluation.js").run(),fs.readFileSync(path.join(__dirname,"m31-unified-evaluation-result.json"),"utf8"));
+const representationOk=strictArchiveDiff("representation",require("./m31-representation-evaluation.js").run(),fs.readFileSync(path.join(__dirname,"m31-representation-evaluation-result.json"),"utf8"));
+assert.ok(unifiedOk&&representationOk,"strict JSON archive replay discrepancy; see archive-field diagnostics");

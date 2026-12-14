@@ -1,0 +1,3 @@
+# Replay diagnosis
+
+Archive frozen at eff6d1d4521ddc3d74e1a42ce8423b6a8ea0c2dc. The original strict JSON check failed. The interim object comparator then failed at examples.future_drift/conditional_commitment.decision.log.canonicalCoordinates.history.1.1 (actual -0, expected 0). JSON serialization maps both to 0, so this explains the interim comparator failure but not the original byte mismatch. Restore strict serialized replay; enumerate every field difference and classify formatting versus numeric values versus missing/extra. No tolerance currently allowed. Original archive is unmodified. CI diagnosis pending.
