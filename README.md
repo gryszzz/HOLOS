@@ -297,3 +297,6 @@ HOLOS is released under the [MIT License](LICENSE). Contributions are welcome, p
 
 
 [Regime and ambiguity witnesses](discovery/M31-REGIME-WITNESSES.md) quantify the policy-routing opportunity (296 vs 572 one-read rejections) and construct exact polynomial kernel witnesses for all 120 capped aliases. Higher-degree spaces also witness ambiguity for correctly specified controls, showing why class-relative nonidentifiability is distinct from model rejection. No independent custody or universal identifiability claim.
+
+
+[Prospective geometry routing](discovery/M31-ROUTING-EVALUATION.md) matches the tested regime oracle on fresh draws with familiar observation geometries, but exact-coordinate lookup fails on paired axis swaps. A scoped acceptance policy distinguishes finite conditional identification, witnessed ambiguity, unresolved adequacy and joint-model rejection. External custody and invariant routing remain open.

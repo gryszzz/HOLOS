@@ -122,3 +122,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Regime and constructive ambiguity witnesses](M31-REGIME-WITNESSES.md): one-read regime oracle 572 vs best fixed 296; adequacy tie-break 26→8 wrong extensions at unchanged cost. Exact degree-three observation kernels witness 120/120 capped aliases, including all 65 missed by the earlier finite challenge. Degree enlargement exposes class-relative ambiguity even for correct nominal laws. Retrospective, no independent custody.
+
+
+[Prospective geometry routing and acceptance](M31-ROUTING-EVALUATION.md): frozen lookup matches the four-policy regime oracle on 600 fresh same-geometry truths; paired coordinate swaps give zero lookup coverage. Four scoped outcomes, exact capped witnesses, conditional wrong-law counts and noise-bound stress are archived. No independent custody or transformation-invariant router claim.
