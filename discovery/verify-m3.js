@@ -63,3 +63,5 @@ function checkUnifiedDiagnostics(a,b,where="examples"){
 }
 checkUnifiedDiagnostics(actualExamples,expectedExamples);
 console.log("unified: exact metrics, case ledger and categorical diagnostics; example floating-point differences="+diagnosticDiffs+" max="+maxDiagnosticDiff);
+
+const representationEvaluation=require("./m31-representation-evaluation.js").run();const representationArchived=JSON.parse(fs.readFileSync(path.join(__dirname,"m31-representation-evaluation-result.json"),"utf8"));const {examples:representationExamples,...representationCore}=representationEvaluation;const {examples:representationExpectedExamples,...representationExpectedCore}=representationArchived;assert.deepEqual(representationCore,representationExpectedCore);checkUnifiedDiagnostics(representationExamples,representationExpectedExamples,"representation examples");console.log("representation: exact metrics and case records; cumulative example numeric differences="+diagnosticDiffs+" max="+maxDiagnosticDiff);

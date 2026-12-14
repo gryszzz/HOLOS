@@ -131,3 +131,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Unified decision procedure](M31-UNIFIED-EVALUATION.md): 300 fresh base truths, matched and nonexchangeable noise scenarios, exact orbit logs, verified finite search and predeclared sensitivity-based commitment. Stable primary commitments remain wrong in 22/52 uniform and 39/69 Gaussian cases. Extended audit eliminates all commitments. Calibration denominators reconciled; independent custody remains open.
+
+
+[Representation selection](M31-REPRESENTATION-EVALUATION.md): frozen 9,339-law union, two 240-case cohorts; family selection recovers 284 correct and 71 wrong provisionals, union guard preserves 284 correct and reduces wrong to four. Neither cohort passes the predeclared 5% simultaneous upper-risk gate. No external structural validation.

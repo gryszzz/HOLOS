@@ -306,3 +306,6 @@ HOLOS is released under the [MIT License](LICENSE). Contributions are welcome, p
 
 
 [Unified decision procedure](discovery/M31-UNIFIED-EVALUATION.md) integrates declared symmetry, finite enumeration, known-reference calibration and sensitivity-based conditional commitment. Fresh tests show stable commitments can still be structurally wrong and wider audit spaces can eliminate correct as well as incorrect commitments. No unrestricted identifiability or independent custody claim.
+
+
+[Representation selection and provisional risk](discovery/M31-REPRESENTATION-EVALUATION.md) compares four finite languages using held-out interventions and a frozen risk gate. Union-wide uniqueness exposes cross-representation ambiguity, preserves 284 correct provisionals and leaves four wrong. Neither cohort passes the multiplicity-adjusted 5% upper-risk gate; no structural commitment claim.
