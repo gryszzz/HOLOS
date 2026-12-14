@@ -44,4 +44,6 @@ Full-rank tensor grids at d=3,4,5 give ranks 10,15,21 and nullity zero. All 120 
 
 ## Status
 
-Reproduce with node discovery/m31-design-ties.js, node discovery/m31-kernel-audit.js and node discovery/m31-regime-audit.js. Numerical archives checked by discovery verifier. Source freeze precedes the prior fresh generation, not these retrospective extensions. Independent truth custody and independently frozen regime router remain open. Next evaluate geometry routing and witness-informed acquisition on independently authored menus, including physical admissibility and noise assumptions. Keep safety, class-relative witness coverage and refutation efficiency separate.
+Reproduce with node discovery/m31-design-ties.js, node discovery/m31-kernel-audit.js and node discovery/m31-regime-witness-audit.js. Numerical archives checked by discovery verifier. Source freeze precedes the prior fresh generation, not these retrospective extensions. Independent truth custody and independently frozen regime router remain open. Next evaluate geometry routing and witness-informed acquisition on independently authored menus, including physical admissibility and noise assumptions. Keep safety, class-relative witness coverage and refutation efficiency separate.
+
+The initial integration check caught a filename and verifier identifier collision with the historical regime benchmark. The historical source and archive were restored byte-for-byte; the new audit uses distinct names. No historical results were changed.

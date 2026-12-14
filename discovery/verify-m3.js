@@ -41,4 +41,4 @@ const designChallenge=require("./m31-design-challenge.js").run();assert.equal(JS
 
 const designTies=require("./m31-design-ties.js").run();assert.equal(JSON.stringify(designTies,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-design-ties-result.json"),"utf8"));console.log("byte-identical: m31-design-ties-result.json");
 const kernel=require("./m31-kernel-audit.js").run();assert.equal(JSON.stringify(kernel,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-kernel-result.json"),"utf8"));console.log("byte-identical: m31-kernel-result.json");
-const regime=require("./m31-regime-audit.js").run();assert.equal(JSON.stringify(regime,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-regime-result.json"),"utf8"));console.log("byte-identical: m31-regime-result.json");
+const regimeWitness=require("./m31-regime-witness-audit.js").run();assert.equal(JSON.stringify(regimeWitness,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-regime-witness-result.json"),"utf8"));console.log("byte-identical: m31-regime-witness-result.json");

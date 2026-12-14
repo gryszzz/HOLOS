@@ -1,0 +1,785 @@
+{
+  "schema": "holos.m31.regime-witness-summary.v1",
+  "budgets": [
+    {
+      "reads": 1,
+      "fixed": {
+        "historical": 296,
+        "challenge": 258,
+        "doptimal": 120,
+        "transverse": 282
+      },
+      "bestPolicy": "historical",
+      "bestFixed": 296,
+      "oracle": 572,
+      "geometryOracle": 572,
+      "gap": 276
+    },
+    {
+      "reads": 2,
+      "fixed": {
+        "historical": 533,
+        "challenge": 640,
+        "doptimal": 120,
+        "transverse": 373
+      },
+      "bestPolicy": "challenge",
+      "bestFixed": 640,
+      "oracle": 744,
+      "geometryOracle": 744,
+      "gap": 104
+    },
+    {
+      "reads": 3,
+      "fixed": {
+        "historical": 702,
+        "challenge": 770,
+        "doptimal": 524,
+        "transverse": 546
+      },
+      "bestPolicy": "challenge",
+      "bestFixed": 770,
+      "oracle": 870,
+      "geometryOracle": 870,
+      "gap": 100
+    }
+  ],
+  "gains": [
+    {
+      "regime": "interior-alias",
+      "challenge": 108,
+      "historical": 86,
+      "delta": 22
+    },
+    {
+      "regime": "axis",
+      "challenge": 113,
+      "historical": 95,
+      "delta": 18
+    },
+    {
+      "regime": "rational",
+      "challenge": 112,
+      "historical": 94,
+      "delta": 18
+    },
+    {
+      "regime": "capped-exact",
+      "challenge": 0,
+      "historical": 0,
+      "delta": 0
+    },
+    {
+      "regime": "high-degree",
+      "challenge": 90,
+      "historical": 91,
+      "delta": -1
+    },
+    {
+      "regime": "diagonal",
+      "challenge": 101,
+      "historical": 101,
+      "delta": 0
+    },
+    {
+      "regime": "boundary-alias",
+      "challenge": 101,
+      "historical": 94,
+      "delta": 7
+    },
+    {
+      "regime": "sum-direction",
+      "challenge": 103,
+      "historical": 103,
+      "delta": 0
+    },
+    {
+      "regime": "inside-control",
+      "challenge": 0,
+      "historical": 0,
+      "delta": 0
+    },
+    {
+      "regime": "weak-contrast",
+      "challenge": 42,
+      "historical": 38,
+      "delta": 4
+    }
+  ],
+  "degreeSweep": [
+    {
+      "degree": 3,
+      "cases": 1200,
+      "fullWitness": 120,
+      "exactAliasWitness": 120,
+      "insideWitness": 0,
+      "invalidFullWitness": 0,
+      "zeroKernel": 1080,
+      "historyWitnessFailsMenu": 1200,
+      "samplingMiss": 0
+    },
+    {
+      "degree": 4,
+      "cases": 1200,
+      "fullWitness": 1080,
+      "exactAliasWitness": 120,
+      "insideWitness": 120,
+      "invalidFullWitness": 0,
+      "zeroKernel": 120,
+      "historyWitnessFailsMenu": 1200,
+      "samplingMiss": 0
+    },
+    {
+      "degree": 5,
+      "cases": 1200,
+      "fullWitness": 1200,
+      "exactAliasWitness": 120,
+      "insideWitness": 120,
+      "invalidFullWitness": 0,
+      "zeroKernel": 0,
+      "historyWitnessFailsMenu": 1200,
+      "samplingMiss": 0
+    }
+  ],
+  "guarded": [
+    {
+      "policy": "historical",
+      "reads": 1,
+      "degree": 3,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 0,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "historical",
+      "reads": 1,
+      "degree": 4,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "historical",
+      "reads": 1,
+      "degree": 5,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "challenge",
+      "reads": 1,
+      "degree": 3,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 0,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "challenge",
+      "reads": 1,
+      "degree": 4,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "challenge",
+      "reads": 1,
+      "degree": 5,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "doptimal",
+      "reads": 1,
+      "degree": 3,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 0,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "doptimal",
+      "reads": 1,
+      "degree": 4,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "doptimal",
+      "reads": 1,
+      "degree": 5,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "transverse",
+      "reads": 1,
+      "degree": 3,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 0,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "transverse",
+      "reads": 1,
+      "degree": 4,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "transverse",
+      "reads": 1,
+      "degree": 5,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "historical",
+      "reads": 2,
+      "degree": 3,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 0,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "historical",
+      "reads": 2,
+      "degree": 4,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "historical",
+      "reads": 2,
+      "degree": 5,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "challenge",
+      "reads": 2,
+      "degree": 3,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 0,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "challenge",
+      "reads": 2,
+      "degree": 4,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "challenge",
+      "reads": 2,
+      "degree": 5,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "doptimal",
+      "reads": 2,
+      "degree": 3,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 0,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "doptimal",
+      "reads": 2,
+      "degree": 4,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "doptimal",
+      "reads": 2,
+      "degree": 5,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "transverse",
+      "reads": 2,
+      "degree": 3,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 0,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "transverse",
+      "reads": 2,
+      "degree": 4,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "transverse",
+      "reads": 2,
+      "degree": 5,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "historical",
+      "reads": 3,
+      "degree": 3,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 0,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "historical",
+      "reads": 3,
+      "degree": 4,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "historical",
+      "reads": 3,
+      "degree": 5,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "challenge",
+      "reads": 3,
+      "degree": 3,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 0,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "challenge",
+      "reads": 3,
+      "degree": 4,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "challenge",
+      "reads": 3,
+      "degree": 5,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "doptimal",
+      "reads": 3,
+      "degree": 3,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 0,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "doptimal",
+      "reads": 3,
+      "degree": 4,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "doptimal",
+      "reads": 3,
+      "degree": 5,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "transverse",
+      "reads": 3,
+      "degree": 3,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 0,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "transverse",
+      "reads": 3,
+      "degree": 4,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    },
+    {
+      "policy": "transverse",
+      "reads": 3,
+      "degree": 5,
+      "exactAliasWitnessedAbstentions": 120,
+      "exactAliasUnwitnessedSingletons": 0,
+      "insideFalseRejections": 0,
+      "insideWitnessedAbstentions": 120,
+      "insideRawCorrectSingletons": 120,
+      "scope": "Post-hoc application of shared full-menu structural guard to existing frozen decisions; no acquisition policy change."
+    }
+  ],
+  "interior": {
+    "cases": 120,
+    "emptyChallenges": 49,
+    "nonemptyChallenges": 71,
+    "chosenAlias": 76,
+    "chosenRobust": 44,
+    "byPool": {
+      "0": {
+        "cases": 49,
+        "robust": 13,
+        "alias": 36
+      },
+      "10": {
+        "cases": 10,
+        "robust": 6,
+        "alias": 4
+      },
+      "11": {
+        "cases": 33,
+        "robust": 13,
+        "alias": 20
+      },
+      "12": {
+        "cases": 28,
+        "robust": 12,
+        "alias": 16
+      }
+    },
+    "allScoresTied": 49,
+    "zeroBest": 49
+  },
+  "tie": {
+    "attempts": 471,
+    "correctUnique": 360,
+    "wrongUnique": 8,
+    "rejected": 103,
+    "ambiguous": 0,
+    "changedAction": 350,
+    "originalCreationCases": 14,
+    "creationCasesRefuted": 8,
+    "creationCasesWrongUnique": 6,
+    "originalWrongSurvivorsRefuted": 12,
+    "zeroChallengeSignal": 237,
+    "details": [
+      {
+        "id": "g0090",
+        "old": [
+          3,
+          1
+        ],
+        "selected": [
+          -1,
+          -3
+        ],
+        "primary": 1,
+        "contrast": 1,
+        "remaining": 0
+      },
+      {
+        "id": "g0228",
+        "old": [
+          3,
+          1
+        ],
+        "selected": [
+          -3,
+          1
+        ],
+        "primary": 1,
+        "contrast": 0.7777777777777778,
+        "remaining": 1
+      },
+      {
+        "id": "g0231",
+        "old": [
+          -3,
+          1
+        ],
+        "selected": [
+          -1,
+          -3
+        ],
+        "primary": 1,
+        "contrast": 1,
+        "remaining": 0
+      },
+      {
+        "id": "g0263",
+        "old": [
+          -3,
+          1
+        ],
+        "selected": [
+          -1,
+          -3
+        ],
+        "primary": 1,
+        "contrast": 1,
+        "remaining": 0
+      },
+      {
+        "id": "g0356",
+        "old": [
+          3,
+          1
+        ],
+        "selected": [
+          -3,
+          1
+        ],
+        "primary": 1,
+        "contrast": 0.7777777777777778,
+        "remaining": 1
+      },
+      {
+        "id": "g0438",
+        "old": [
+          -3,
+          1
+        ],
+        "selected": [
+          -3,
+          1
+        ],
+        "primary": 1,
+        "contrast": 0.8333333333333334,
+        "remaining": 1
+      },
+      {
+        "id": "g0444",
+        "old": [
+          -3,
+          1
+        ],
+        "selected": [
+          -1,
+          -3
+        ],
+        "primary": 1,
+        "contrast": 1,
+        "remaining": 0
+      },
+      {
+        "id": "g0497",
+        "old": [
+          3,
+          1
+        ],
+        "selected": [
+          -3,
+          1
+        ],
+        "primary": 1,
+        "contrast": 0.7777777777777779,
+        "remaining": 1
+      },
+      {
+        "id": "g0587",
+        "old": [
+          3,
+          1
+        ],
+        "selected": [
+          -1,
+          -3
+        ],
+        "primary": 1,
+        "contrast": 1,
+        "remaining": 0
+      },
+      {
+        "id": "g0592",
+        "old": [
+          -3,
+          1
+        ],
+        "selected": [
+          -3,
+          1
+        ],
+        "primary": 1,
+        "contrast": 0.8333333333333334,
+        "remaining": 1
+      },
+      {
+        "id": "g0618",
+        "old": [
+          -3,
+          1
+        ],
+        "selected": [
+          -3,
+          1
+        ],
+        "primary": 1,
+        "contrast": 0.7777777777777778,
+        "remaining": 1
+      },
+      {
+        "id": "g0659",
+        "old": [
+          -3,
+          1
+        ],
+        "selected": [
+          -1,
+          -3
+        ],
+        "primary": 1,
+        "contrast": 1,
+        "remaining": 0
+      },
+      {
+        "id": "g0757",
+        "old": [
+          3,
+          1
+        ],
+        "selected": [
+          1,
+          3
+        ],
+        "primary": 1,
+        "contrast": 0.8888888888888891,
+        "remaining": 0
+      },
+      {
+        "id": "g0769",
+        "old": [
+          -3,
+          1
+        ],
+        "selected": [
+          1,
+          3
+        ],
+        "primary": 1,
+        "contrast": 0.8888888888888888,
+        "remaining": 0
+      }
+    ]
+  },
+  "scope": "Retrospective oracle over tested policy set, not deployable classifier or universal bound. Geometry groups use public history/menu coordinate sets only, but best group policy selected using scored truth. No learned router validated. Guard outcomes are post-hoc scoring of exact full-channel witnesses, not new independent runs. No absence-of-witness claim beyond certified rank within declared polynomial degree."
+}
