@@ -42,7 +42,7 @@ function kernelModule(){
    witness={degree,coefficients:a.map(String),externalPoint:ext,externalValue:String(evaluate(a,ext,terms))};
    if(!verify(points,witness))throw Error("sampled witness invalid");break;
   }
-  // Exhaustive basis fallback separates an empty kernel from random sampling failure.
+  // Exact nullity separates an empty kernel from random sampling failure.
   return {degree,rank,nullity:basis.length,draws,witness,completeForClass:true};
  }
  return {powers,features,evaluate,nullBasis,verify,sample};

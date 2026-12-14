@@ -1,0 +1,5186 @@
+{
+  "schema": "holos.m31-kernel-witness.v1",
+  "baseTruths": 1200,
+  "degrees": [
+    3,
+    4,
+    5
+  ],
+  "metrics": {
+    "interior-alias/3": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 0,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 120,
+      "samplingMiss": 0,
+      "draws": 0,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "10": 120
+      },
+      "nullityHistogram": {
+        "0": 120
+      }
+    },
+    "interior-alias/4": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "12": 120
+      },
+      "nullityHistogram": {
+        "3": 120
+      }
+    },
+    "interior-alias/5": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "12": 120
+      },
+      "nullityHistogram": {
+        "9": 120
+      }
+    },
+    "axis/3": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 0,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 120,
+      "samplingMiss": 0,
+      "draws": 0,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "10": 120
+      },
+      "nullityHistogram": {
+        "0": 120
+      }
+    },
+    "axis/4": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "14": 120
+      },
+      "nullityHistogram": {
+        "1": 120
+      }
+    },
+    "axis/5": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "14": 120
+      },
+      "nullityHistogram": {
+        "7": 120
+      }
+    },
+    "rational/3": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 0,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 120,
+      "samplingMiss": 0,
+      "draws": 0,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "10": 120
+      },
+      "nullityHistogram": {
+        "0": 120
+      }
+    },
+    "rational/4": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "14": 120
+      },
+      "nullityHistogram": {
+        "1": 120
+      }
+    },
+    "rational/5": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "14": 120
+      },
+      "nullityHistogram": {
+        "7": 120
+      }
+    },
+    "capped-exact/3": {
+      "cases": 120,
+      "truthAliasCases": 120,
+      "fullWitness": 120,
+      "truthAliasWitness": 120,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "9": 120
+      },
+      "nullityHistogram": {
+        "1": 120
+      }
+    },
+    "capped-exact/4": {
+      "cases": 120,
+      "truthAliasCases": 120,
+      "fullWitness": 120,
+      "truthAliasWitness": 120,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "12": 120
+      },
+      "nullityHistogram": {
+        "3": 120
+      }
+    },
+    "capped-exact/5": {
+      "cases": 120,
+      "truthAliasCases": 120,
+      "fullWitness": 120,
+      "truthAliasWitness": 120,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "13": 120
+      },
+      "nullityHistogram": {
+        "8": 120
+      }
+    },
+    "high-degree/3": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 0,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 120,
+      "samplingMiss": 0,
+      "draws": 0,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "10": 120
+      },
+      "nullityHistogram": {
+        "0": 120
+      }
+    },
+    "high-degree/4": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 0,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 120,
+      "samplingMiss": 0,
+      "draws": 0,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "15": 120
+      },
+      "nullityHistogram": {
+        "0": 120
+      }
+    },
+    "high-degree/5": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "18": 120
+      },
+      "nullityHistogram": {
+        "3": 120
+      }
+    },
+    "diagonal/3": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 0,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 120,
+      "samplingMiss": 0,
+      "draws": 0,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "10": 120
+      },
+      "nullityHistogram": {
+        "0": 120
+      }
+    },
+    "diagonal/4": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "14": 120
+      },
+      "nullityHistogram": {
+        "1": 120
+      }
+    },
+    "diagonal/5": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "14": 120
+      },
+      "nullityHistogram": {
+        "7": 120
+      }
+    },
+    "boundary-alias/3": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 0,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 120,
+      "samplingMiss": 0,
+      "draws": 0,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "10": 120
+      },
+      "nullityHistogram": {
+        "0": 120
+      }
+    },
+    "boundary-alias/4": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "13": 120
+      },
+      "nullityHistogram": {
+        "2": 120
+      }
+    },
+    "boundary-alias/5": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "13": 120
+      },
+      "nullityHistogram": {
+        "8": 120
+      }
+    },
+    "sum-direction/3": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 0,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 120,
+      "samplingMiss": 0,
+      "draws": 0,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "10": 120
+      },
+      "nullityHistogram": {
+        "0": 120
+      }
+    },
+    "sum-direction/4": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "14": 120
+      },
+      "nullityHistogram": {
+        "1": 120
+      }
+    },
+    "sum-direction/5": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "14": 120
+      },
+      "nullityHistogram": {
+        "7": 120
+      }
+    },
+    "inside-control/3": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 0,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 120,
+      "samplingMiss": 0,
+      "draws": 0,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "10": 120
+      },
+      "nullityHistogram": {
+        "0": 120
+      }
+    },
+    "inside-control/4": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 120,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "14": 120
+      },
+      "nullityHistogram": {
+        "1": 120
+      }
+    },
+    "inside-control/5": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 120,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "14": 120
+      },
+      "nullityHistogram": {
+        "7": 120
+      }
+    },
+    "weak-contrast/3": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 0,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 120,
+      "samplingMiss": 0,
+      "draws": 0,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "10": 120
+      },
+      "nullityHistogram": {
+        "0": 120
+      }
+    },
+    "weak-contrast/4": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "14": 120
+      },
+      "nullityHistogram": {
+        "1": 120
+      }
+    },
+    "weak-contrast/5": {
+      "cases": 120,
+      "truthAliasCases": 0,
+      "fullWitness": 120,
+      "truthAliasWitness": 0,
+      "insideWitness": 0,
+      "zeroKernel": 0,
+      "samplingMiss": 0,
+      "draws": 120,
+      "invalidFullWitness": 0,
+      "historyWitness": 120,
+      "historyWitnessFailsMenu": 120,
+      "rankHistogram": {
+        "14": 120
+      },
+      "nullityHistogram": {
+        "7": 120
+      }
+    }
+  },
+  "guard": {
+    "recognized": 55,
+    "missed": 65,
+    "recognizedQuadratic": 0,
+    "missedQuadratic": 65,
+    "recognizedAffine": 55,
+    "missedAffine": 0
+  },
+  "examples": {
+    "interior-alias/4": {
+      "id": "n0000",
+      "nominal": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 12,
+      "nullity": 3,
+      "witness": {
+        "degree": 4,
+        "coefficients": [
+          "0",
+          "0",
+          "0",
+          "8",
+          "-28",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-2",
+          "4",
+          "0",
+          "3",
+          "0"
+        ],
+        "externalPoint": [
+          0.5,
+          0
+        ],
+        "externalValue": "6"
+      }
+    },
+    "interior-alias/5": {
+      "id": "n0000",
+      "nominal": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 12,
+      "nullity": 9,
+      "witness": {
+        "degree": 5,
+        "coefficients": [
+          "0",
+          "176",
+          "112",
+          "8",
+          "-4",
+          "-4",
+          "-52",
+          "8",
+          "-12",
+          "-36",
+          "-2",
+          "4",
+          "0",
+          "-3",
+          "1",
+          "2",
+          "1",
+          "1",
+          "-3",
+          "2",
+          "2"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "75"
+      }
+    },
+    "axis/4": {
+      "id": "n0001",
+      "nominal": [
+        1,
+        -1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "rank": 14,
+      "nullity": 1,
+      "witness": {
+        "degree": 4,
+        "coefficients": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "8",
+          "-4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-2",
+          "1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "-3"
+      }
+    },
+    "axis/5": {
+      "id": "n0001",
+      "nominal": [
+        1,
+        -1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "rank": 14,
+      "nullity": 7,
+      "witness": {
+        "degree": 5,
+        "coefficients": [
+          "0",
+          "392",
+          "144",
+          "-16",
+          "44",
+          "-8",
+          "-110",
+          "20",
+          "-12",
+          "-44",
+          "4",
+          "-7",
+          "0",
+          "-4",
+          "2",
+          "3",
+          "-2",
+          "1",
+          "-3",
+          "2",
+          "2"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "96"
+      }
+    },
+    "rational/4": {
+      "id": "n0002",
+      "nominal": [
+        -1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 14,
+      "nullity": 1,
+      "witness": {
+        "degree": 4,
+        "coefficients": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "8",
+          "-4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-2",
+          "1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "-3"
+      }
+    },
+    "rational/5": {
+      "id": "n0002",
+      "nominal": [
+        -1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 14,
+      "nullity": 7,
+      "witness": {
+        "degree": 5,
+        "coefficients": [
+          "0",
+          "344",
+          "-160",
+          "0",
+          "76",
+          "-8",
+          "-98",
+          "0",
+          "-12",
+          "52",
+          "0",
+          "-15",
+          "0",
+          "-4",
+          "2",
+          "3",
+          "0",
+          "2",
+          "0",
+          "1",
+          "-3"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "-117"
+      }
+    },
+    "capped-exact/3": {
+      "id": "n0004",
+      "nominal": [
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 9,
+      "nullity": 1,
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    "capped-exact/4": {
+      "id": "n0004",
+      "nominal": [
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 12,
+      "nullity": 3,
+      "witness": {
+        "degree": 4,
+        "coefficients": [
+          "0",
+          "0",
+          "8",
+          "0",
+          "12",
+          "12",
+          "0",
+          "0",
+          "0",
+          "-2",
+          "0",
+          "0",
+          "0",
+          "-3",
+          "-3"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "15"
+      }
+    },
+    "capped-exact/5": {
+      "id": "n0004",
+      "nominal": [
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 13,
+      "nullity": 8,
+      "witness": {
+        "degree": 5,
+        "coefficients": [
+          "0",
+          "64",
+          "8",
+          "0",
+          "-12",
+          "12",
+          "-20",
+          "-12",
+          "32",
+          "2",
+          "0",
+          "0",
+          "0",
+          "3",
+          "-3",
+          "1",
+          "0",
+          "-5",
+          "3",
+          "-3",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "18"
+      }
+    },
+    "high-degree/5": {
+      "id": "n0005",
+      "nominal": [
+        -1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 18,
+      "nullity": 3,
+      "witness": {
+        "degree": 5,
+        "coefficients": [
+          "0",
+          "640",
+          "0",
+          "276",
+          "-276",
+          "0",
+          "-176",
+          "-24",
+          "0",
+          "0",
+          "-69",
+          "69",
+          "0",
+          "0",
+          "0",
+          "4",
+          "6",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "externalPoint": [
+          0.5,
+          0
+        ],
+        "externalValue": "675"
+      }
+    },
+    "diagonal/4": {
+      "id": "n0007",
+      "nominal": [
+        -1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 14,
+      "nullity": 1,
+      "witness": {
+        "degree": 4,
+        "coefficients": [
+          "0",
+          "0",
+          "0",
+          "4",
+          "0",
+          "-4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "2",
+          "0",
+          "-2",
+          "1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "-3"
+      }
+    },
+    "diagonal/5": {
+      "id": "n0007",
+      "nominal": [
+        -1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 14,
+      "nullity": 7,
+      "witness": {
+        "degree": 5,
+        "coefficients": [
+          "0",
+          "208",
+          "176",
+          "-32",
+          "40",
+          "-8",
+          "-64",
+          "0",
+          "0",
+          "-56",
+          "8",
+          "-16",
+          "0",
+          "6",
+          "2",
+          "3",
+          "2",
+          "-3",
+          "-2",
+          "3",
+          "3"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "117"
+      }
+    },
+    "boundary-alias/4": {
+      "id": "n0010",
+      "nominal": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 13,
+      "nullity": 2,
+      "witness": {
+        "degree": 4,
+        "coefficients": [
+          "0",
+          "0",
+          "32",
+          "4",
+          "-36",
+          "-16",
+          "0",
+          "0",
+          "0",
+          "-2",
+          "-1",
+          "1",
+          "0",
+          "2",
+          "1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "15"
+      }
+    },
+    "boundary-alias/5": {
+      "id": "n0010",
+      "nominal": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank": 13,
+      "nullity": 8,
+      "witness": {
+        "degree": 5,
+        "coefficients": [
+          "0",
+          "64",
+          "128",
+          "8",
+          "120",
+          "-32",
+          "-24",
+          "-44",
+          "48",
+          "-24",
+          "-2",
+          "2",
+          "0",
+          "-8",
+          "2",
+          "2",
+          "-1",
+          "0",
+          "3",
+          "-3",
+          "1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "75"
+      }
+    },
+    "sum-direction/4": {
+      "id": "n0011",
+      "nominal": [
+        1,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "rank": 14,
+      "nullity": 1,
+      "witness": {
+        "degree": 4,
+        "coefficients": [
+          "0",
+          "0",
+          "0",
+          "4",
+          "0",
+          "-4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1",
+          "-2",
+          "0",
+          "2",
+          "1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "-3"
+      }
+    },
+    "sum-direction/5": {
+      "id": "n0011",
+      "nominal": [
+        1,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "rank": 14,
+      "nullity": 7,
+      "witness": {
+        "degree": 5,
+        "coefficients": [
+          "0",
+          "64",
+          "576",
+          "-160",
+          "-168",
+          "-8",
+          "-24",
+          "-16",
+          "16",
+          "-152",
+          "40",
+          "80",
+          "0",
+          "-38",
+          "2",
+          "2",
+          "1",
+          "-2",
+          "3",
+          "-2",
+          "2"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "420"
+      }
+    },
+    "inside-control/4": {
+      "id": "n0014",
+      "nominal": [
+        1,
+        2,
+        0,
+        0,
+        -2,
+        0
+      ],
+      "rank": 14,
+      "nullity": 1,
+      "witness": {
+        "degree": 4,
+        "coefficients": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "8",
+          "-4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-2",
+          "1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "-3"
+      }
+    },
+    "inside-control/5": {
+      "id": "n0014",
+      "nominal": [
+        1,
+        2,
+        0,
+        0,
+        -2,
+        0
+      ],
+      "rank": 14,
+      "nullity": 7,
+      "witness": {
+        "degree": 5,
+        "coefficients": [
+          "0",
+          "224",
+          "-64",
+          "0",
+          "56",
+          "-8",
+          "-64",
+          "-8",
+          "-8",
+          "24",
+          "0",
+          "-10",
+          "0",
+          "-4",
+          "2",
+          "2",
+          "0",
+          "1",
+          "2",
+          "1",
+          "-2"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "-48"
+      }
+    },
+    "weak-contrast/4": {
+      "id": "n0017",
+      "nominal": [
+        1,
+        -2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "rank": 14,
+      "nullity": 1,
+      "witness": {
+        "degree": 4,
+        "coefficients": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "8",
+          "-4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-2",
+          "1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "-3"
+      }
+    },
+    "weak-contrast/5": {
+      "id": "n0017",
+      "nominal": [
+        1,
+        -2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "rank": 14,
+      "nullity": 7,
+      "witness": {
+        "degree": 5,
+        "coefficients": [
+          "0",
+          "128",
+          "-32",
+          "24",
+          "104",
+          "-8",
+          "-40",
+          "-20",
+          "-12",
+          "16",
+          "-6",
+          "-22",
+          "0",
+          "-4",
+          "2",
+          "2",
+          "3",
+          "1",
+          "2",
+          "2",
+          "-2"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "-24"
+      }
+    }
+  },
+  "witnessRecords": [
+    {
+      "id": "n0004",
+      "nominal": [
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0009",
+      "nominal": [
+        -2,
+        1,
+        0,
+        -2,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0037",
+      "nominal": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0044",
+      "nominal": [
+        -1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0051",
+      "nominal": [
+        2,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0059",
+      "nominal": [
+        -2,
+        -1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0061",
+      "nominal": [
+        -1,
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0066",
+      "nominal": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0073",
+      "nominal": [
+        -1,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0092",
+      "nominal": [
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0098",
+      "nominal": [
+        -2,
+        2,
+        -2,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0132",
+      "nominal": [
+        -1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0143",
+      "nominal": [
+        2,
+        -1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0147",
+      "nominal": [
+        1,
+        2,
+        0,
+        0,
+        -2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0155",
+      "nominal": [
+        1,
+        -2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0159",
+      "nominal": [
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0169",
+      "nominal": [
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0227",
+      "nominal": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0240",
+      "nominal": [
+        2,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0252",
+      "nominal": [
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0254",
+      "nominal": [
+        -1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0280",
+      "nominal": [
+        2,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0295",
+      "nominal": [
+        -1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0307",
+      "nominal": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0311",
+      "nominal": [
+        1,
+        -2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0318",
+      "nominal": [
+        -2,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0332",
+      "nominal": [
+        -1,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0343",
+      "nominal": [
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0348",
+      "nominal": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0364",
+      "nominal": [
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0367",
+      "nominal": [
+        -2,
+        -1,
+        -2,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0371",
+      "nominal": [
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0377",
+      "nominal": [
+        1,
+        -2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0383",
+      "nominal": [
+        1,
+        -1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0388",
+      "nominal": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0399",
+      "nominal": [
+        2,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0407",
+      "nominal": [
+        2,
+        -1,
+        0,
+        0,
+        -2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0456",
+      "nominal": [
+        -1,
+        -2,
+        0,
+        0,
+        -2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0468",
+      "nominal": [
+        -1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0471",
+      "nominal": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0472",
+      "nominal": [
+        -2,
+        0,
+        0,
+        -2,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0485",
+      "nominal": [
+        2,
+        -2,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0489",
+      "nominal": [
+        -2,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0496",
+      "nominal": [
+        -2,
+        -2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0507",
+      "nominal": [
+        2,
+        -1,
+        0,
+        0,
+        2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0509",
+      "nominal": [
+        1,
+        -2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0516",
+      "nominal": [
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0523",
+      "nominal": [
+        2,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0530",
+      "nominal": [
+        2,
+        -2,
+        0,
+        0,
+        -2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0535",
+      "nominal": [
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0558",
+      "nominal": [
+        -2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0584",
+      "nominal": [
+        -2,
+        2,
+        -2,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0611",
+      "nominal": [
+        -1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0623",
+      "nominal": [
+        2,
+        -1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0636",
+      "nominal": [
+        -1,
+        2,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0639",
+      "nominal": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0640",
+      "nominal": [
+        -1,
+        -1,
+        0,
+        0,
+        -2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0641",
+      "nominal": [
+        -1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0652",
+      "nominal": [
+        -2,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0653",
+      "nominal": [
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0657",
+      "nominal": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0662",
+      "nominal": [
+        -2,
+        -1,
+        0,
+        0,
+        2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0666",
+      "nominal": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0682",
+      "nominal": [
+        2,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0687",
+      "nominal": [
+        -1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0688",
+      "nominal": [
+        -2,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0691",
+      "nominal": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0702",
+      "nominal": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0709",
+      "nominal": [
+        -1,
+        -2,
+        0,
+        -2,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0712",
+      "nominal": [
+        -2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0717",
+      "nominal": [
+        -1,
+        -1,
+        0,
+        0,
+        -2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0761",
+      "nominal": [
+        1,
+        -2,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0768",
+      "nominal": [
+        1,
+        2,
+        -2,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0798",
+      "nominal": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0800",
+      "nominal": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0809",
+      "nominal": [
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0811",
+      "nominal": [
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0817",
+      "nominal": [
+        -1,
+        2,
+        0,
+        0,
+        2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0834",
+      "nominal": [
+        -2,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0842",
+      "nominal": [
+        2,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0847",
+      "nominal": [
+        -2,
+        0,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0874",
+      "nominal": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0884",
+      "nominal": [
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0888",
+      "nominal": [
+        2,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0898",
+      "nominal": [
+        -2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0916",
+      "nominal": [
+        1,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0918",
+      "nominal": [
+        1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0919",
+      "nominal": [
+        -1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0940",
+      "nominal": [
+        -1,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0943",
+      "nominal": [
+        1,
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0959",
+      "nominal": [
+        -2,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n0961",
+      "nominal": [
+        1,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1014",
+      "nominal": [
+        2,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1015",
+      "nominal": [
+        1,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1016",
+      "nominal": [
+        -1,
+        1,
+        0,
+        0,
+        -2,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1018",
+      "nominal": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1023",
+      "nominal": [
+        2,
+        2,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1024",
+      "nominal": [
+        2,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1039",
+      "nominal": [
+        2,
+        -2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1051",
+      "nominal": [
+        -2,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1057",
+      "nominal": [
+        -1,
+        -2,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1062",
+      "nominal": [
+        2,
+        -2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1066",
+      "nominal": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1090",
+      "nominal": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1092",
+      "nominal": [
+        -2,
+        2,
+        -2,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1094",
+      "nominal": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1104",
+      "nominal": [
+        2,
+        -1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1110",
+      "nominal": [
+        2,
+        -2,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1119",
+      "nominal": [
+        -1,
+        1,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1123",
+      "nominal": [
+        -1,
+        -2,
+        2,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1133",
+      "nominal": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1148",
+      "nominal": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1152",
+      "nominal": [
+        -1,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1153",
+      "nominal": [
+        -1,
+        1,
+        -2,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1159",
+      "nominal": [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1162",
+      "nominal": [
+        2,
+        -2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1167",
+      "nominal": [
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1178",
+      "nominal": [
+        -2,
+        1,
+        0,
+        -2,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1197",
+      "nominal": [
+        2,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    },
+    {
+      "id": "n1199",
+      "nominal": [
+        -1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witness": {
+        "degree": 3,
+        "coefficients": [
+          "0",
+          "0",
+          "4",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "-1"
+        ],
+        "externalPoint": [
+          0,
+          0.5
+        ],
+        "externalValue": "3"
+      }
+    }
+  ],
+  "controls": {
+    "fullRank": [
+      {
+        "degree": 3,
+        "points": 16,
+        "rank": 10,
+        "nullity": 0
+      },
+      {
+        "degree": 4,
+        "points": 25,
+        "rank": 15,
+        "nullity": 0
+      },
+      {
+        "degree": 5,
+        "points": 36,
+        "rank": 21,
+        "nullity": 0
+      }
+    ],
+    "mutations": {
+      "zeroRejected": 120,
+      "observedOnlyRejected": 1,
+      "expandedChannelBreaks": 120
+    },
+    "blindSampling": {
+      "draws": 4096,
+      "hits": 0
+    }
+  },
+  "geometryGroups": [
+    {
+      "interior-alias": 120
+    },
+    {
+      "axis": 120,
+      "rational": 120,
+      "inside-control": 120,
+      "weak-contrast": 120
+    },
+    {
+      "capped-exact": 120
+    },
+    {
+      "high-degree": 120
+    },
+    {
+      "diagonal": 120
+    },
+    {
+      "boundary-alias": 120
+    },
+    {
+      "sum-direction": 120
+    }
+  ],
+  "scope": "Polynomial class P_d in scaled integer coordinates X=2x,Y=2y. Exact BigInt rank and null basis on complete public finite channel; randomized small integer combinations conditioned on kernel. A witness is c+epsilon*g with nonzero g vanishing on every allowed observation, same feasible intercept and noise; external point verifies distinct function. Epsilon any nonzero real; no coefficient bound or physical admissibility beyond P_d. No need to represent exact generating truth. All valid witnesses establish class-relative nonidentifiability, including true nominal controls; they do not establish model inadequacy or identify hidden law. A witness separated by expanded channel is not false on original channel. Zero kernel certifies injectivity only within P_d, never across all functions. Random sampling failure not absence proof; rank establishes class-relative existence. All archived truths reused, not independent custody."
+}
