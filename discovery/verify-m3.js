@@ -46,3 +46,6 @@ const regimeWitness=require("./m31-regime-witness-audit.js").run();assert.equal(
 const routingEvaluation=require("./m31-routing-evaluation.js").run();assert.equal(JSON.stringify(routingEvaluation,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-routing-evaluation-result.json"),"utf8"));console.log("byte-identical: m31-routing-evaluation-result.json");
 
 const invariantEvaluation=require("./m31-invariant-evaluation.js").run();assert.equal(JSON.stringify(invariantEvaluation,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-invariant-evaluation-result.json"),"utf8"));console.log("byte-identical: m31-invariant-evaluation-result.json");
+
+const calibrationReplay=require("./m31-calibration-replay.js").run();assert.equal(JSON.stringify(calibrationReplay,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-calibration-replay-result.json"),"utf8"));console.log("byte-identical: m31-calibration-replay-result.json");
+const unifiedEvaluation=require("./m31-unified-evaluation.js").run();assert.equal(JSON.stringify(unifiedEvaluation,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-unified-evaluation-result.json"),"utf8"));console.log("byte-identical: m31-unified-evaluation-result.json");

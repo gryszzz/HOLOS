@@ -303,3 +303,6 @@ HOLOS is released under the [MIT License](LICENSE). Contributions are welcome, p
 
 
 [Symmetry-orbit routing and sensitivity](discovery/M31-INVARIANT-EVALUATION.md) demonstrates acquisition equivariance under tested signed coordinate permutations, not general geometric invariance. Finite completeness certificates, nested degree/noise sensitivity and simultaneous calibration controls make identification and rejection assumptions explicit.
+
+
+[Unified decision procedure](discovery/M31-UNIFIED-EVALUATION.md) integrates declared symmetry, finite enumeration, known-reference calibration and sensitivity-based conditional commitment. Fresh tests show stable commitments can still be structurally wrong and wider audit spaces can eliminate correct as well as incorrect commitments. No unrestricted identifiability or independent custody claim.

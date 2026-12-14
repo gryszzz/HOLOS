@@ -73,3 +73,8 @@ Calibrated true-law exclusion ranges from 3 to 10/1200, versus up to 1200/1200 u
 
 ## Reproduction
 Run node discovery/m31-invariant-evaluation.js. [Numerical evidence](m31-invariant-evaluation-result.json). Prior archives unchanged. Independent custody remains open. Next test justified model classes, noisy continuous alternatives, calibration with unknown reference response, and invariant features beyond exact orbit matching.
+
+
+## Calibration accounting follow-up
+
+[Exact calibration replay and unified decision evaluation](M31-UNIFIED-EVALUATION.md) separately count individual residual exceedances, any exceedance in 18 errors, and free-intercept true-law exclusion. The 4.3165% joint rank probability refers to any exceedance; the smaller true-law exclusion rates measure a subset of that event. Historical numerical results are unchanged.

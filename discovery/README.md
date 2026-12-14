@@ -128,3 +128,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Symmetry-orbit routing](M31-INVARIANT-EVALUATION.md): 300 fresh paired cases preserve action IDs under axis swap, reflection and quarter rotation; non-orbit scaling falls back. Verified finite enumeration, degree/bound sensitivity and known-reference simultaneous calibration controls. No independent custody or global multiplicity claim.
+
+
+[Unified decision procedure](M31-UNIFIED-EVALUATION.md): 300 fresh base truths, matched and nonexchangeable noise scenarios, exact orbit logs, verified finite search and predeclared sensitivity-based commitment. Stable primary commitments remain wrong in 22/52 uniform and 39/69 Gaussian cases. Extended audit eliminates all commitments. Calibration denominators reconciled; independent custody remains open.
