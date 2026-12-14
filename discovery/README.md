@@ -110,3 +110,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Commitment and allocation audit](M31-ALLOCATION-AUDIT.md) records two-sided disagreement, audit targeting precision, randomized endpoint mixtures and two-step adaptive lambda controls. New finite grammar expansion is a distinct experiment without an engineered null probe; wrong extensions on cubic truths remain explicit.
+
+
+[Recursive representation audit](M31-RECURSIVE-VALIDATION.md): all one-read wrong unique extensions occur in the cubic outside-dictionary stratum; three reserved reads remove them in the archived fixture. Weakly excited represented nonlocal truths show unresolved ambiguity. Exact penalty-disagreement case identities persist at all tested penalties >=1. Adequacy-sensitive acquisition and independent custody remain open.

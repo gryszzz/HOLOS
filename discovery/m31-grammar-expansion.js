@@ -36,7 +36,7 @@ function makeDictionary(){
  }
  return rows;
 }
-function proposeAndTest(p,observe,dictionary,mode="active"){
+function proposeAndTest(p,observe,dictionary,mode="active",validationLimit=1){
  const phi=([x,y])=>[x,y,x*x,x*y,y*y,y*y*y],dot=(a,b)=>a.reduce((v,x,i)=>v+x*b[i],0),key=a=>a.join(","),oldKeys=new Set(p.grammar.map(key));
  const fit=(l,samples)=>{const residual=samples.map(s=>s.y-dot(l,phi(s.u)));const lo=Math.max(...residual)-p.bound,hi=Math.min(...residual)+p.bound;return lo<=hi+1e-10?{law:l,lo,hi}:null;};
  let samples=[...p.initial],candidates=dictionary.map(l=>fit(l,samples)).filter(Boolean);
@@ -84,10 +84,13 @@ function proposeAndTest(p,observe,dictionary,mode="active"){
  if(!oldRemaining&&candidates.length>0&&candidates.length<=p.proposalCap){
   extensionAttempted=true;proposals=candidates.map(r=>r.law);
   // Reserved generic measurement, independent noise and not used to construct proposed set.
-  const ranked=rank(candidates,p.hold),chosen=ranked[0];
+  for(let v=0;v<validationLimit&&candidates.length;v++){
+  const available=p.hold.filter(a=>!used.has(a.id));
+  const ranked=rank(candidates,available),chosen=ranked[0];
   if(chosen&&!ranked.every(x=>x.equality)&&chosen.utility>0){consume(p.hold.find(a=>a.id===chosen.id),"validation");}
   else if(chosen&&p.hold.length&&candidates.length===1){consume(p.hold.find(a=>a.id===chosen.id),"validation");}
   else if(chosen&&p.hold.length){consume(p.hold.find(a=>a.id===chosen.id),"validation");}
+  }
   validation={performed:trace.some(x=>x.phase==="validation"),remaining:candidates.map(r=>r.law)};
  }
  return {id:p.id,initialPool,initialExtensions,initialOld,oldRemaining,stop,extensionAttempted,proposals,validation,final:candidates.map(r=>r.law),trace,claimScope:"conditional on finite polynomial dictionary and noise bound; no claim of absolute truth"};

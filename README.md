@@ -284,3 +284,7 @@ HOLOS is released under the [MIT License](LICENSE). Contributions are welcome, p
 ---
 
 <p align="center"><strong>Observe what is available. Infer only what is justified. Test what remains uncertain.</strong></p>
+
+
+<!-- Recursive validation research update -->
+[Recursive representation audit](discovery/M31-RECURSIVE-VALIDATION.md) traces wrong unique extensions to out-of-dictionary cubic truths, tests validation power (26 active errors after one read, 10 after two, zero after three in the archived suite), and measures unresolved ambiguity for nonlocal represented laws under weak observation access. These are conditional authored experiments, not general validation guarantees.

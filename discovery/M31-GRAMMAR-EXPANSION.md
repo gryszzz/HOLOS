@@ -29,3 +29,8 @@ In-grammar truth retention is a bounded-noise construction guarantee, not noise 
 ## Reproduction
 
 Run `node discovery/m31-grammar-expansion.js`. [Evidence](m31-grammar-expansion-result.json). The dictionary is fixed and authored with the generator in the same repository. No independent custody, continuous coefficient inference, arbitrary symbolic equation invention, or general optimality. This is a first executable finite grammar-expansion loop; the frontier is moving from hardcoded alternative probes to data-conditioned hypotheses under ordinary observations.
+
+
+## Recursive failure and validation extension
+
+[Recursive validation audit](M31-RECURSIVE-VALIDATION.md) partitions all 26 vs 8 wrong unique extensions into the unrepresented cubic regime, reports simultaneous proposal sets and precision/cost, and tests nested validation up to four reserved reads. Three suffice on the original archived suite. New nonlocal represented controls with weak access expose unresolved ambiguity. No claim of universal validation adequacy.

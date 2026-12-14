@@ -58,3 +58,8 @@ All false rejections remain zero by the valid bounded-support construction, not 
 A prediction rejection is jointly about the equation, instrument and noise assumptions. [Noise stress evidence](M31-STRUCTURAL-ROBUSTNESS.md) shows hard support fails sharply when noise support is wrong, and calibrated statistical tests also fail when their distributions are wrong. The 1.25x actual-bound mismatch is actual bound 25% greater than assumed (assumed 20% below actual); the 2x mismatch is assumed 50% below actual. No inference from a small percentage-point difference at 1.25x should be treated as significant without a paired uncertainty analysis. Require independent noise calibration/control measurements before assigning structural blame. The four correct prior-excluded cases preserve equation form despite excluded intercept truth; this is not a general theorem of ancillary parameters.
 
 Run `node discovery/m31-allocation-audit.js`. [Evidence](m31-allocation-result.json). Process separation, not custody.
+
+
+## Case identity check
+
+[Recursive validation audit](M31-RECURSIVE-VALIDATION.md) verifies that the exact same 62 over-commit, 75 under-commit, 86 equal-commit suboptimal and 377 optimal cases persist at penalties 1,2,3,5,10,25,100. These are expected commitment categories, not measurement decisions. The adaptive policy switched weights during 24 cases but did not outperform fixed pure refutation. We have not established an adaptive advantage over the expected-cost chord.
