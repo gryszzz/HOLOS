@@ -73,3 +73,6 @@ assert.ok(strictArchiveDiff("m32-exact-library-audit",require("./m32-exact-libra
 console.log("M3.2 public-prefix exact kernel certificate verified: "+JSON.stringify({rank:m32k.rank,dimension:m32k.dimension,nodes:m32k.nodes,nonzero:m32k.nonzero}));
 
 assert.ok(strictArchiveDiff("m32-difficulty-noise-audit",require("./m32-difficulty-noise-audit.js").run(),fs.readFileSync(path.join(__dirname,"m32-difficulty-noise-audit-result.json"),"utf8")),"M3.2 difficulty/noise audit discrepancy");
+
+// Public-only exact generator/scorer unit fixtures; no hidden case generation.
+console.log("M3.2 public core smoke: "+JSON.stringify(require("./m32-public-core-smoke.js").run()));
