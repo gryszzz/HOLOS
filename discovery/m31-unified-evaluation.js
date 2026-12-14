@@ -1,9 +1,9 @@
 "use strict";
-function evaluateUnified(u,inv,p,k,g){
+function evaluateUnified(u,inv,p,k,g,frozenNoise){
  const seed=61283917,generated=g.heldoutCases(seed),counts={},rows=generated.rows.filter(({truth:t})=>{counts[t.regime]=(counts[t.regime]||0)+1;return counts[t.regime]<=30;});
  const assert=(x,m)=>{if(!x)throw Error(m)},key=x=>x.join(","),round=x=>Number(x.toFixed(9));
  let state=18362917;const rng=()=>{state^=state<<13;state^=state>>>17;state^=state<<5;return ((state>>>0)+.5)/4294967296;};
- const normal=()=>Math.sqrt(-2*Math.log(rng()))*Math.cos(2*Math.PI*rng()),err=family=>family==="gaussian"?.22/Math.sqrt(3)*normal():.22*(2*rng()-1);
+ let noiseIndex=0;const err=family=>{if(family!=="gaussian")return .22*(2*rng()-1);rng();rng();if(noiseIndex>=frozenNoise.length)throw Error("frozen noise exhausted");return frozenNoise[noiseIndex++];};
  const outcomes=()=>({conditional_commitment:0,certified_ambiguity:0,unresolved_adequacy:0,rejection:0,wrongCommitment:0,correctCommitment:0,insideFalseRejection:0,correctOutsideRejection:0,insideWitnessedAmbiguity:0,outsideWitnessedAmbiguity:0,invalidWitnesses:0});
  const init=()=>({cases:0,inside:0,outside:0,calibrationCount:0,observedErrors:0,observedExceedances:0,observedAnyExceedance:0,full18Errors:0,full18Exceedances:0,full18AnyExceedance:0,insideTrueLawExcluded:0,insideExcludedWithoutExceedance:0,baseEmpty:0,baseSingleton:0,wrongBaseSingleton:0,baseMultiple:0,baseDegree3Conditional:0,wrongBaseDegree3Conditional:0,unstableSingleton:0,reads:0,meanBound:0,certificateChecks:0,primary:outcomes(),extended:outcomes()});
  const metrics={},examples={},caseLedger=[];
@@ -59,8 +59,9 @@ function evaluateUnified(u,inv,p,k,g){
  const groupControls={cases:0,transforms:inv.transforms.length,known:0,canonicalFrameAgreement:0,scaledFallback:0};
  for(const {packet:q} of rows){const base=u.frame(q);for(const t of inv.transforms){const z=u.frame(inv.packet(q,t));groupControls.cases++;groupControls.known+=+z.log.matchedOrbit;groupControls.canonicalFrameAgreement+=+(JSON.stringify(base.log.canonicalCoordinates)===JSON.stringify(z.log.canonicalCoordinates));}const z=u.frame({...q,history:q.history.map(a=>({...a,u:a.u.map(x=>x*1.001)})),menu:q.menu.map(a=>({...a,u:a.u.map(x=>x*1.001)}))});groupControls.scaledFallback+=+z.log.outsideStoredOrbit;}
  assert(groupControls.known===groupControls.cases&&groupControls.canonicalFrameAgreement===groupControls.cases,"group controls");
+ assert(noiseIndex===frozenNoise.length,"unused frozen noise");
  return {schema:"holos.m31.unified-evaluation.v1",freeze:"7a35c0265dd4f94729dbf3521bcc84e97a4a17f3",seed,noiseSeed:18362917,baseTruths:rows.length,protocol:u.protocol,metrics,geometry,groupControls,caseLedger,examples,scope:"Same-author fresh seed, 30 per ten authored families; five paired truth scenarios, independent noise draws, not 1500 independent truths. Primary degrees 2–3, extended 2–5; no physical justification. Fixed sensitivity bounds >= calibrated base, not reacquisition. Matched noise coverage includes an independent pre-generated 18-error stream including unused errors, plus actual acquired subset whose length is adaptive. Drift doubles future-only amplitude, heteroscedasticity scales by reported coordinates, grouped stress (extra exploratory, not part of original frozen primary protocol) adds a shared ±.5 future-only offset; calibration remains uniform .22 for these three stresses. These are intentionally nonexchangeable with reference. True law exclusion only measured for inside controls. Per-case simultaneous noise guarantee, not calibration of correctness or false inclusion. Jitter test is detector-only, no claim of robustness to errors in measured coordinates. Full finite search relative to declared grammar, floating tolerance; exact kernel on lattice. Same-author source freeze; external custody pending."};
 }
-function run(){return evaluateUnified(require("./m31-unified-decision.js"),require("./m31-invariant-routing.js"),require("./m31-frozen-design.js"),require("./m31-kernel-witness.js"),require("./m31-routing-evaluation.js"));}
+function run(){return evaluateUnified(require("./m31-unified-decision.js"),require("./m31-invariant-routing.js"),require("./m31-frozen-design.js"),require("./m31-kernel-witness.js"),require("./m31-routing-evaluation.js"),require("./m31-unified-noise.js").load());}
 if(require.main===module)console.log(JSON.stringify(run(),null,2));
 module.exports={run,evaluateUnified};

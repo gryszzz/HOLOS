@@ -65,9 +65,7 @@ function strictArchiveDiff(label,actual,archived){
  return serialized===archived;
 }
 const unifiedRaw=require("./m31-unified-evaluation.js").run(),unifiedArchive=fs.readFileSync(path.join(__dirname,"m31-unified-evaluation-result.json"),"utf8");
-strictArchiveDiff("unified",unifiedRaw,unifiedArchive);
-const replayDiagnosis=require("./m31-replay-diagnosis.js").compare(unifiedRaw,unifiedArchive,require("./m31-routing-evaluation.js").heldoutCases);
-console.log("unified scoped replay "+JSON.stringify(replayDiagnosis));
+const unifiedOk=strictArchiveDiff("unified",unifiedRaw,unifiedArchive);
 const representationOk=strictArchiveDiff("representation",require("./m31-representation-evaluation.js").run(),fs.readFileSync(path.join(__dirname,"m31-representation-evaluation-result.json"),"utf8"));
 const probeOk=strictArchiveDiff("representation-probes",require("./m31-representation-probe-evaluation.js").run(),fs.readFileSync(path.join(__dirname,"m31-representation-probe-result.json"),"utf8"));
-assert.ok(replayDiagnosis.normalizedByteIdentical&&representationOk&&probeOk,"archive replay discrepancy; see archive-field diagnostics");
+assert.ok(unifiedOk&&representationOk&&probeOk,"archive replay discrepancy; see archive-field diagnostics");

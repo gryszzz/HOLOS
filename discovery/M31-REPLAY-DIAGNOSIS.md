@@ -12,3 +12,9 @@ Run 49197703498 found precisely four numeric differences in raw observed Gaussia
 | matched_gaussian/certified_ambiguity/observed/5/error | -0.08221268212909211 | -0.0822126821290921 |
 | matched_gaussian/unresolved_adequacy/observed/0/error | 0.08868253113010562 | 0.0886825311301056 |
 | matched_gaussian/unresolved_adequacy/observed/6/error | 0.08012709853320961 | 0.08012709853320962 |
+
+## Frozen-input replacement
+
+The four-value diagnostic waiver passed run 49198423149 but is retired, not extended. All 125,100 matched-Gaussian innovations (300 cases × 417 errors, including calibration and unused future draws) are reconstructed in the original authoring runtime and archived as IEEE-754 binary64 big-endian bit patterns, losslessly base64 encoded in 30 JSON chunks of 4,170 draws. This is a post hoc reconstruction of the original inputs, not independent preservation at the time of first generation. Before committing, full pipeline replay with those frozen inputs reproduced the unchanged original result archive byte-for-byte. Replay consumes exactly the archived draws; the integer RNG advances twice per Gaussian draw to preserve subsequent uniform scenarios. No Box–Muller regeneration during verification, no field exemptions and no numeric tolerance. Earlier diagnostic code remains historical but is no longer invoked. The input archive is pinned by Git content identity. CI must still independently confirm strict replay. This verifies deterministic processing of fixed inputs, not cross-runtime bit-exact transcendental RNG generation or statistical independence.
+
+Absolute differences in order above: 3.469446951953614e-18, 1.3877787807814457e-17, 1.3877787807814457e-17, 1.3877787807814457e-17.
