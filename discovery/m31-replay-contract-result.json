@@ -1,0 +1,192 @@
+{
+  "schema": "holos.m31.replay-contract-audit.v1",
+  "routing": {
+    "cases": 14400,
+    "frameDifferences": 0,
+    "policyDifferences": 0,
+    "canonicalDifferences": 0,
+    "exactEquivariance": 14400,
+    "certificateVerified": 14400,
+    "unsupportedFallbacks": 600,
+    "certificateMutationRejected": true,
+    "example": {
+      "id": "n0000",
+      "budget": 1,
+      "certificate": {
+        "scale": 2,
+        "preimage": {
+          "history": [
+            [
+              "-2",
+              "-2"
+            ],
+            [
+              "0",
+              "-2"
+            ],
+            [
+              "2",
+              "-2"
+            ],
+            [
+              "-2",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "2",
+              "0"
+            ],
+            [
+              "-2",
+              "2"
+            ],
+            [
+              "0",
+              "2"
+            ],
+            [
+              "2",
+              "2"
+            ]
+          ],
+          "menu": [
+            [
+              "2",
+              "4"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "-2",
+              "-4"
+            ],
+            [
+              "-6",
+              "2"
+            ],
+            [
+              "4",
+              "-2"
+            ],
+            [
+              "6",
+              "2"
+            ]
+          ]
+        },
+        "image": {
+          "history": [
+            [
+              "-2",
+              "-2"
+            ],
+            [
+              "0",
+              "-2"
+            ],
+            [
+              "2",
+              "-2"
+            ],
+            [
+              "-2",
+              "0"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "2",
+              "0"
+            ],
+            [
+              "-2",
+              "2"
+            ],
+            [
+              "0",
+              "2"
+            ],
+            [
+              "2",
+              "2"
+            ]
+          ],
+          "menu": [
+            [
+              "2",
+              "4"
+            ],
+            [
+              "0",
+              "0"
+            ],
+            [
+              "-2",
+              "-4"
+            ],
+            [
+              "-6",
+              "2"
+            ],
+            [
+              "4",
+              "-2"
+            ],
+            [
+              "6",
+              "2"
+            ]
+          ]
+        },
+        "representative": "[[\"-1,-1\",\"-1,0\",\"-1,1\",\"0,-1\",\"0,0\",\"0,1\",\"1,-1\",\"1,0\",\"1,1\"],[\"-1,-2\",\"-3,1\",\"0,0\",\"1,2\",\"2,-1\",\"3,1\"]]",
+        "transform": "identity:1:1"
+      }
+    }
+  },
+  "reporter": {
+    "nestedMutations": 7,
+    "reported": 7,
+    "paths": [
+      {
+        "path": "/examples/future_drift~1conditional_commitment/decision/log/canonicalCoordinates/history/1/1",
+        "kind": "numeric_value"
+      },
+      {
+        "path": "/examples/future_drift~1conditional_commitment/decision/log/canonicalCoordinates/menu/0",
+        "kind": "value_or_type"
+      },
+      {
+        "path": "/examples/future_drift~1conditional_commitment/decision/log/extra",
+        "kind": "extra"
+      },
+      {
+        "path": "/examples/future_drift~1conditional_commitment/decision/log/frame/id",
+        "kind": "value_or_type"
+      },
+      {
+        "path": "/examples/future_drift~1conditional_commitment/decision/log/group",
+        "kind": "missing"
+      },
+      {
+        "path": "/examples/future_drift~1conditional_commitment/observed/0/error",
+        "kind": "numeric_value"
+      },
+      {
+        "path": "/examples/matched_gaussian~1rejection/observed/1/error",
+        "kind": "numeric_value"
+      }
+    ],
+    "signedZeroByteIdentical": true,
+    "formattingClassified": true,
+    "unmodifiedArchiveByteIdentical": true
+  },
+  "scope": "Exact half-integer design coordinates encoded as scaled integer strings; no snapping. Canonicalization uses explicit code-unit order and fixed transform index; all 600 existing authored cases x 8 group elements x 3 read caps compared to historical selector, not independent fresh scientific evaluation. Reporter tested on deliberately modified nested fields in unchanged historical archive. Historical route retained as reference. No tolerance in archive comparison."
+}

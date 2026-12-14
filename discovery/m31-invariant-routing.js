@@ -5,7 +5,7 @@ function invariantModule(legacy){
  const inverse=t=>t.swap?{swap:true,sx:t.sy,sy:t.sx}:t;
  const packet=(p,t)=>({...p,history:p.history.map(a=>({...a,u:point(a.u,t)})),menu:p.menu.map(a=>({...a,u:point(a.u,t)}))});
  // Select a stored representative, with a public, orientation-invariant tie key on ordered coordinates.
- function route(p,budget){
+ function legacyRoute(p,budget){
   const candidates=transforms.map(t=>{const q=packet(p,t),key=legacy.geometryKey(q),policy=legacy.routes[key]?.[budget];return {t,q,key,policy,order:JSON.stringify([q.history.map(a=>a.u),[...q.menu].sort((a,b)=>a.id.localeCompare(b.id)).map(a=>a.u)])};}).filter(x=>x.policy);
   candidates.sort((a,b)=>a.key.localeCompare(b.key)||a.order.localeCompare(b.order));
   if(!candidates.length)return {known:false,policy:"challenge",transform:transforms[0],matches:0,distinctPolicies:0};
@@ -48,6 +48,8 @@ function invariantModule(legacy){
   const a=legacy.acceptance({history,menu,bound,dictionary:z.ledger.map(x=>x.law),complete:true},solver,kernel,degree,seed);
   return {...a,finiteSearchCertificate:z.certificate,criticalBound:Math.min(...z.ledger.map(x=>x.minimumBound))};
  }
- return {transforms,point,inverse,packet,route,coefficients,scan,verifyScan,acceptance};
+ const symbolic=require("./m31-exact-frame.js").exactRouter(legacy,transforms);
+ function route(p,budget){const {certificate,...result}=symbolic.route(p,budget);return result;}
+ return {transforms,point,inverse,packet,route,legacyRoute,certifiedRoute:symbolic.route,verifyRouteCertificate:symbolic.verify,coefficients,scan,verifyScan,acceptance};
 }
 module.exports=invariantModule(require("./m31-routing-policy.js"));

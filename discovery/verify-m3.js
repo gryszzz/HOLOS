@@ -50,20 +50,7 @@ const invariantEvaluation=require("./m31-invariant-evaluation.js").run();assert.
 const calibrationReplay=require("./m31-calibration-replay.js").run();assert.equal(JSON.stringify(calibrationReplay,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-calibration-replay-result.json"),"utf8"));console.log("byte-identical: m31-calibration-replay-result.json");
 // Compare the serialized JSON domain, not in-memory negative zero against parsed positive zero.
 // Report every difference before failing; no numerical tolerance applied.
-function strictArchiveDiff(label,actual,archived){
- const serialized=JSON.stringify(actual,null,2)+"\n",a=JSON.parse(serialized),b=JSON.parse(archived),diff=[];
- function walk(x,y,p){
-  if(x===y)return;
-  if(x!==null&&y!==null&&typeof x==="object"&&typeof y==="object"&&Array.isArray(x)===Array.isArray(y)){
-   const keys=new Set([...Object.keys(x),...Object.keys(y)]);
-   for(const k of keys){if(!Object.prototype.hasOwnProperty.call(x,k)||!Object.prototype.hasOwnProperty.call(y,k))diff.push({path:p+"/"+k,kind:"missing_or_extra",actual:x[k],expected:y[k]});else walk(x[k],y[k],p+"/"+k);}
-  }else diff.push({path:p,kind:typeof x==="number"&&typeof y==="number"?"numeric_value":"value_or_type",actual:x,expected:y});
- }
- walk(a,b,"");
- console.log("archive-diff "+label+" "+JSON.stringify({byteIdentical:serialized===archived,fieldDifferences:diff.length,formattingOnly:diff.length===0&&serialized!==archived}));
- for(const d of diff)console.log("archive-field "+label+" "+JSON.stringify(d));
- return serialized===archived;
-}
+const {strictArchiveDiff}=require("./m31-archive-diff.js");
 const unifiedRaw=require("./m31-unified-evaluation.js").run(),unifiedArchive=fs.readFileSync(path.join(__dirname,"m31-unified-evaluation-result.json"),"utf8");
 const unifiedOk=strictArchiveDiff("unified",unifiedRaw,unifiedArchive);
 const representationOk=strictArchiveDiff("representation",require("./m31-representation-evaluation.js").run(),fs.readFileSync(path.join(__dirname,"m31-representation-evaluation-result.json"),"utf8"));
@@ -73,3 +60,5 @@ assert.ok(unifiedOk&&representationOk&&probeOk,"archive replay discrepancy; see 
 const factorialOk=strictArchiveDiff("acquisition-grammar-factorial",require("./m31-acquisition-grammar-factorial.js").run(),fs.readFileSync(path.join(__dirname,"m31-acquisition-grammar-factorial-result.json"),"utf8"));
 const acquisitionAuditOk=strictArchiveDiff("acquisition-design-audit",require("./m31-acquisition-design-audit.js").run(),fs.readFileSync(path.join(__dirname,"m31-acquisition-design-audit-result.json"),"utf8"));
 assert.ok(factorialOk&&acquisitionAuditOk,"acquisition archive discrepancy");
+
+assert.ok(strictArchiveDiff("replay-contract",require("./m31-replay-contract-audit.js").run(),fs.readFileSync(path.join(__dirname,"m31-replay-contract-result.json"),"utf8")),"replay contract audit discrepancy");
