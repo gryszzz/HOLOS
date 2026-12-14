@@ -1,0 +1,1535 @@
+{
+  "schema": "holos.m31.routing-evaluation.v1",
+  "seed": 92317631,
+  "baseTruths": 600,
+  "pairedMenuStress": true,
+  "summary": {
+    "same_geometry/1": {
+      "cases": 600,
+      "known": 600,
+      "totals": {
+        "historical": {
+          "rejected": 151,
+          "reads": 600,
+          "falseReject": 0
+        },
+        "challenge": {
+          "rejected": 134,
+          "reads": 600,
+          "falseReject": 0
+        },
+        "doptimal": {
+          "rejected": 60,
+          "reads": 600,
+          "falseReject": 0
+        },
+        "transverse": {
+          "rejected": 139,
+          "reads": 600,
+          "falseReject": 0
+        },
+        "router": {
+          "rejected": 273,
+          "reads": 600,
+          "falseReject": 0
+        }
+      },
+      "oracle": 273,
+      "oracleGap": 0,
+      "heldoutBestPolicyAgreement": 600,
+      "regime": {
+        "axis": {
+          "cases": 60,
+          "fixed": {
+            "historical": 25,
+            "challenge": 33,
+            "doptimal": 0,
+            "transverse": 60
+          },
+          "oracle": 60,
+          "winners": [
+            "transverse"
+          ],
+          "routerRejected": 60,
+          "routerReads": 60,
+          "known": 60
+        },
+        "high-degree": {
+          "cases": 60,
+          "fixed": {
+            "historical": 16,
+            "challenge": 9,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 16,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 16,
+          "routerReads": 60,
+          "known": 60
+        },
+        "capped-exact": {
+          "cases": 60,
+          "fixed": {
+            "historical": 0,
+            "challenge": 0,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 0,
+          "winners": [
+            "historical",
+            "challenge",
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 0,
+          "routerReads": 60,
+          "known": 60
+        },
+        "weak-contrast": {
+          "cases": 60,
+          "fixed": {
+            "historical": 10,
+            "challenge": 9,
+            "doptimal": 0,
+            "transverse": 19
+          },
+          "oracle": 19,
+          "winners": [
+            "transverse"
+          ],
+          "routerRejected": 19,
+          "routerReads": 60,
+          "known": 60
+        },
+        "diagonal": {
+          "cases": 60,
+          "fixed": {
+            "historical": 15,
+            "challenge": 7,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 15,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 15,
+          "routerReads": 60,
+          "known": 60
+        },
+        "interior-alias": {
+          "cases": 60,
+          "fixed": {
+            "historical": 19,
+            "challenge": 25,
+            "doptimal": 60,
+            "transverse": 0
+          },
+          "oracle": 60,
+          "winners": [
+            "doptimal"
+          ],
+          "routerRejected": 60,
+          "routerReads": 60,
+          "known": 60
+        },
+        "sum-direction": {
+          "cases": 60,
+          "fixed": {
+            "historical": 20,
+            "challenge": 12,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 20,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 20,
+          "routerReads": 60,
+          "known": 60
+        },
+        "rational": {
+          "cases": 60,
+          "fixed": {
+            "historical": 23,
+            "challenge": 29,
+            "doptimal": 0,
+            "transverse": 60
+          },
+          "oracle": 60,
+          "winners": [
+            "transverse"
+          ],
+          "routerRejected": 60,
+          "routerReads": 60,
+          "known": 60
+        },
+        "boundary-alias": {
+          "cases": 60,
+          "fixed": {
+            "historical": 23,
+            "challenge": 10,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 23,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 23,
+          "routerReads": 60,
+          "known": 60
+        },
+        "inside-control": {
+          "cases": 60,
+          "fixed": {
+            "historical": 0,
+            "challenge": 0,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 0,
+          "winners": [
+            "historical",
+            "challenge",
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 0,
+          "routerReads": 60,
+          "known": 60
+        }
+      },
+      "pairedComparison": {
+        "comparator": "historical",
+        "mean": 0.20333333,
+        "approx95": [
+          0.17110148,
+          0.23556519
+        ],
+        "positive": 122,
+        "negative": 0
+      }
+    },
+    "same_geometry/2": {
+      "cases": 600,
+      "known": 600,
+      "totals": {
+        "historical": {
+          "rejected": 268,
+          "reads": 1049,
+          "falseReject": 0
+        },
+        "challenge": {
+          "rejected": 306,
+          "reads": 1066,
+          "falseReject": 0
+        },
+        "doptimal": {
+          "rejected": 60,
+          "reads": 1140,
+          "falseReject": 0
+        },
+        "transverse": {
+          "rejected": 183,
+          "reads": 1061,
+          "falseReject": 0
+        },
+        "router": {
+          "rejected": 362,
+          "reads": 940,
+          "falseReject": 0
+        }
+      },
+      "oracle": 362,
+      "oracleGap": 0,
+      "heldoutBestPolicyAgreement": 600,
+      "regime": {
+        "axis": {
+          "cases": 60,
+          "fixed": {
+            "historical": 40,
+            "challenge": 46,
+            "doptimal": 0,
+            "transverse": 60
+          },
+          "oracle": 60,
+          "winners": [
+            "transverse"
+          ],
+          "routerRejected": 60,
+          "routerReads": 60,
+          "known": 60
+        },
+        "high-degree": {
+          "cases": 60,
+          "fixed": {
+            "historical": 37,
+            "challenge": 31,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 37,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 37,
+          "routerReads": 104,
+          "known": 60
+        },
+        "capped-exact": {
+          "cases": 60,
+          "fixed": {
+            "historical": 0,
+            "challenge": 0,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 0,
+          "winners": [
+            "historical",
+            "challenge",
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 0,
+          "routerReads": 120,
+          "known": 60
+        },
+        "weak-contrast": {
+          "cases": 60,
+          "fixed": {
+            "historical": 15,
+            "challenge": 17,
+            "doptimal": 0,
+            "transverse": 28
+          },
+          "oracle": 28,
+          "winners": [
+            "transverse"
+          ],
+          "routerRejected": 28,
+          "routerReads": 101,
+          "known": 60
+        },
+        "diagonal": {
+          "cases": 60,
+          "fixed": {
+            "historical": 34,
+            "challenge": 33,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 34,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 34,
+          "routerReads": 105,
+          "known": 60
+        },
+        "interior-alias": {
+          "cases": 60,
+          "fixed": {
+            "historical": 34,
+            "challenge": 49,
+            "doptimal": 60,
+            "transverse": 35
+          },
+          "oracle": 60,
+          "winners": [
+            "doptimal"
+          ],
+          "routerRejected": 60,
+          "routerReads": 60,
+          "known": 60
+        },
+        "sum-direction": {
+          "cases": 60,
+          "fixed": {
+            "historical": 35,
+            "challenge": 33,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 35,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 35,
+          "routerReads": 100,
+          "known": 60
+        },
+        "rational": {
+          "cases": 60,
+          "fixed": {
+            "historical": 37,
+            "challenge": 49,
+            "doptimal": 0,
+            "transverse": 60
+          },
+          "oracle": 60,
+          "winners": [
+            "transverse"
+          ],
+          "routerRejected": 60,
+          "routerReads": 60,
+          "known": 60
+        },
+        "boundary-alias": {
+          "cases": 60,
+          "fixed": {
+            "historical": 36,
+            "challenge": 48,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 48,
+          "winners": [
+            "challenge"
+          ],
+          "routerRejected": 48,
+          "routerReads": 110,
+          "known": 60
+        },
+        "inside-control": {
+          "cases": 60,
+          "fixed": {
+            "historical": 0,
+            "challenge": 0,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 0,
+          "winners": [
+            "historical",
+            "challenge",
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 0,
+          "routerReads": 120,
+          "known": 60
+        }
+      },
+      "pairedComparison": {
+        "comparator": "challenge",
+        "mean": 0.09333333,
+        "approx95": [
+          0.07003714,
+          0.11662952
+        ],
+        "positive": 56,
+        "negative": 0
+      }
+    },
+    "same_geometry/3": {
+      "cases": 600,
+      "known": 600,
+      "totals": {
+        "historical": {
+          "rejected": 349,
+          "reads": 1381,
+          "falseReject": 0
+        },
+        "challenge": {
+          "rejected": 373,
+          "reads": 1360,
+          "falseReject": 0
+        },
+        "doptimal": {
+          "rejected": 256,
+          "reads": 1680,
+          "falseReject": 0
+        },
+        "transverse": {
+          "rejected": 268,
+          "reads": 1478,
+          "falseReject": 0
+        },
+        "router": {
+          "rejected": 423,
+          "reads": 1289,
+          "falseReject": 0
+        }
+      },
+      "oracle": 423,
+      "oracleGap": 0,
+      "heldoutBestPolicyAgreement": 600,
+      "regime": {
+        "axis": {
+          "cases": 60,
+          "fixed": {
+            "historical": 47,
+            "challenge": 51,
+            "doptimal": 60,
+            "transverse": 60
+          },
+          "oracle": 60,
+          "winners": [
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 60,
+          "routerReads": 60,
+          "known": 60
+        },
+        "high-degree": {
+          "cases": 60,
+          "fixed": {
+            "historical": 49,
+            "challenge": 47,
+            "doptimal": 0,
+            "transverse": 60
+          },
+          "oracle": 60,
+          "winners": [
+            "transverse"
+          ],
+          "routerRejected": 60,
+          "routerReads": 180,
+          "known": 60
+        },
+        "capped-exact": {
+          "cases": 60,
+          "fixed": {
+            "historical": 0,
+            "challenge": 0,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 0,
+          "winners": [
+            "historical",
+            "challenge",
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 0,
+          "routerReads": 180,
+          "known": 60
+        },
+        "weak-contrast": {
+          "cases": 60,
+          "fixed": {
+            "historical": 16,
+            "challenge": 17,
+            "doptimal": 16,
+            "transverse": 28
+          },
+          "oracle": 28,
+          "winners": [
+            "transverse"
+          ],
+          "routerRejected": 28,
+          "routerReads": 133,
+          "known": 60
+        },
+        "diagonal": {
+          "cases": 60,
+          "fixed": {
+            "historical": 48,
+            "challenge": 48,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 48,
+          "winners": [
+            "historical",
+            "challenge"
+          ],
+          "routerRejected": 48,
+          "routerReads": 131,
+          "known": 60
+        },
+        "interior-alias": {
+          "cases": 60,
+          "fixed": {
+            "historical": 46,
+            "challenge": 53,
+            "doptimal": 60,
+            "transverse": 60
+          },
+          "oracle": 60,
+          "winners": [
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 60,
+          "routerReads": 60,
+          "known": 60
+        },
+        "sum-direction": {
+          "cases": 60,
+          "fixed": {
+            "historical": 47,
+            "challenge": 47,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 47,
+          "winners": [
+            "historical",
+            "challenge"
+          ],
+          "routerRejected": 47,
+          "routerReads": 125,
+          "known": 60
+        },
+        "rational": {
+          "cases": 60,
+          "fixed": {
+            "historical": 48,
+            "challenge": 56,
+            "doptimal": 60,
+            "transverse": 60
+          },
+          "oracle": 60,
+          "winners": [
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 60,
+          "routerReads": 60,
+          "known": 60
+        },
+        "boundary-alias": {
+          "cases": 60,
+          "fixed": {
+            "historical": 48,
+            "challenge": 54,
+            "doptimal": 60,
+            "transverse": 0
+          },
+          "oracle": 60,
+          "winners": [
+            "doptimal"
+          ],
+          "routerRejected": 60,
+          "routerReads": 180,
+          "known": 60
+        },
+        "inside-control": {
+          "cases": 60,
+          "fixed": {
+            "historical": 0,
+            "challenge": 0,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 0,
+          "winners": [
+            "historical",
+            "challenge",
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 0,
+          "routerReads": 180,
+          "known": 60
+        }
+      },
+      "pairedComparison": {
+        "comparator": "challenge",
+        "mean": 0.08333333,
+        "approx95": [
+          0.06119944,
+          0.10546722
+        ],
+        "positive": 50,
+        "negative": 0
+      }
+    },
+    "swapped/1": {
+      "cases": 600,
+      "known": 0,
+      "totals": {
+        "historical": {
+          "rejected": 151,
+          "reads": 600,
+          "falseReject": 0
+        },
+        "challenge": {
+          "rejected": 134,
+          "reads": 600,
+          "falseReject": 0
+        },
+        "doptimal": {
+          "rejected": 60,
+          "reads": 600,
+          "falseReject": 0
+        },
+        "transverse": {
+          "rejected": 60,
+          "reads": 600,
+          "falseReject": 0
+        },
+        "router": {
+          "rejected": 134,
+          "reads": 600,
+          "falseReject": 0
+        }
+      },
+      "oracle": 206,
+      "oracleGap": 72,
+      "heldoutBestPolicyAgreement": 240,
+      "regime": {
+        "axis": {
+          "cases": 60,
+          "fixed": {
+            "historical": 25,
+            "challenge": 33,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 33,
+          "winners": [
+            "challenge"
+          ],
+          "routerRejected": 33,
+          "routerReads": 60,
+          "known": 0
+        },
+        "high-degree": {
+          "cases": 60,
+          "fixed": {
+            "historical": 16,
+            "challenge": 9,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 16,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 9,
+          "routerReads": 60,
+          "known": 0
+        },
+        "capped-exact": {
+          "cases": 60,
+          "fixed": {
+            "historical": 0,
+            "challenge": 0,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 0,
+          "winners": [
+            "historical",
+            "challenge",
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 0,
+          "routerReads": 60,
+          "known": 0
+        },
+        "weak-contrast": {
+          "cases": 60,
+          "fixed": {
+            "historical": 10,
+            "challenge": 9,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 10,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 9,
+          "routerReads": 60,
+          "known": 0
+        },
+        "diagonal": {
+          "cases": 60,
+          "fixed": {
+            "historical": 15,
+            "challenge": 7,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 15,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 7,
+          "routerReads": 60,
+          "known": 0
+        },
+        "interior-alias": {
+          "cases": 60,
+          "fixed": {
+            "historical": 19,
+            "challenge": 25,
+            "doptimal": 60,
+            "transverse": 60
+          },
+          "oracle": 60,
+          "winners": [
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 25,
+          "routerReads": 60,
+          "known": 0
+        },
+        "sum-direction": {
+          "cases": 60,
+          "fixed": {
+            "historical": 20,
+            "challenge": 12,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 20,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 12,
+          "routerReads": 60,
+          "known": 0
+        },
+        "rational": {
+          "cases": 60,
+          "fixed": {
+            "historical": 23,
+            "challenge": 29,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 29,
+          "winners": [
+            "challenge"
+          ],
+          "routerRejected": 29,
+          "routerReads": 60,
+          "known": 0
+        },
+        "boundary-alias": {
+          "cases": 60,
+          "fixed": {
+            "historical": 23,
+            "challenge": 10,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 23,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 10,
+          "routerReads": 60,
+          "known": 0
+        },
+        "inside-control": {
+          "cases": 60,
+          "fixed": {
+            "historical": 0,
+            "challenge": 0,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 0,
+          "winners": [
+            "historical",
+            "challenge",
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 0,
+          "routerReads": 60,
+          "known": 0
+        }
+      },
+      "pairedComparison": {
+        "comparator": "historical",
+        "mean": -0.02833333,
+        "approx95": [
+          -0.05459417,
+          -0.00207249
+        ],
+        "positive": 24,
+        "negative": 41
+      }
+    },
+    "swapped/2": {
+      "cases": 600,
+      "known": 0,
+      "totals": {
+        "historical": {
+          "rejected": 268,
+          "reads": 1049,
+          "falseReject": 0
+        },
+        "challenge": {
+          "rejected": 306,
+          "reads": 1066,
+          "falseReject": 0
+        },
+        "doptimal": {
+          "rejected": 60,
+          "reads": 1140,
+          "falseReject": 0
+        },
+        "transverse": {
+          "rejected": 60,
+          "reads": 1140,
+          "falseReject": 0
+        },
+        "router": {
+          "rejected": 306,
+          "reads": 1066,
+          "falseReject": 0
+        }
+      },
+      "oracle": 326,
+      "oracleGap": 20,
+      "heldoutBestPolicyAgreement": 360,
+      "regime": {
+        "axis": {
+          "cases": 60,
+          "fixed": {
+            "historical": 40,
+            "challenge": 46,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 46,
+          "winners": [
+            "challenge"
+          ],
+          "routerRejected": 46,
+          "routerReads": 87,
+          "known": 0
+        },
+        "high-degree": {
+          "cases": 60,
+          "fixed": {
+            "historical": 37,
+            "challenge": 31,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 37,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 31,
+          "routerReads": 111,
+          "known": 0
+        },
+        "capped-exact": {
+          "cases": 60,
+          "fixed": {
+            "historical": 0,
+            "challenge": 0,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 0,
+          "winners": [
+            "historical",
+            "challenge",
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 0,
+          "routerReads": 120,
+          "known": 0
+        },
+        "weak-contrast": {
+          "cases": 60,
+          "fixed": {
+            "historical": 15,
+            "challenge": 17,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 17,
+          "winners": [
+            "challenge"
+          ],
+          "routerRejected": 17,
+          "routerReads": 111,
+          "known": 0
+        },
+        "diagonal": {
+          "cases": 60,
+          "fixed": {
+            "historical": 34,
+            "challenge": 33,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 34,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 33,
+          "routerReads": 113,
+          "known": 0
+        },
+        "interior-alias": {
+          "cases": 60,
+          "fixed": {
+            "historical": 34,
+            "challenge": 49,
+            "doptimal": 60,
+            "transverse": 60
+          },
+          "oracle": 60,
+          "winners": [
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 49,
+          "routerReads": 95,
+          "known": 0
+        },
+        "sum-direction": {
+          "cases": 60,
+          "fixed": {
+            "historical": 35,
+            "challenge": 33,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 35,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 33,
+          "routerReads": 108,
+          "known": 0
+        },
+        "rational": {
+          "cases": 60,
+          "fixed": {
+            "historical": 37,
+            "challenge": 49,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 49,
+          "winners": [
+            "challenge"
+          ],
+          "routerRejected": 49,
+          "routerReads": 91,
+          "known": 0
+        },
+        "boundary-alias": {
+          "cases": 60,
+          "fixed": {
+            "historical": 36,
+            "challenge": 48,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 48,
+          "winners": [
+            "challenge"
+          ],
+          "routerRejected": 48,
+          "routerReads": 110,
+          "known": 0
+        },
+        "inside-control": {
+          "cases": 60,
+          "fixed": {
+            "historical": 0,
+            "challenge": 0,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 0,
+          "winners": [
+            "historical",
+            "challenge",
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 0,
+          "routerReads": 120,
+          "known": 0
+        }
+      },
+      "pairedComparison": {
+        "comparator": "challenge",
+        "mean": 0,
+        "approx95": [
+          0,
+          0
+        ],
+        "positive": 0,
+        "negative": 0
+      }
+    },
+    "swapped/3": {
+      "cases": 600,
+      "known": 0,
+      "totals": {
+        "historical": {
+          "rejected": 349,
+          "reads": 1381,
+          "falseReject": 0
+        },
+        "challenge": {
+          "rejected": 373,
+          "reads": 1360,
+          "falseReject": 0
+        },
+        "doptimal": {
+          "rejected": 256,
+          "reads": 1680,
+          "falseReject": 0
+        },
+        "transverse": {
+          "rejected": 85,
+          "reads": 1680,
+          "falseReject": 0
+        },
+        "router": {
+          "rejected": 373,
+          "reads": 1360,
+          "falseReject": 0
+        }
+      },
+      "oracle": 401,
+      "oracleGap": 28,
+      "heldoutBestPolicyAgreement": 300,
+      "regime": {
+        "axis": {
+          "cases": 60,
+          "fixed": {
+            "historical": 47,
+            "challenge": 51,
+            "doptimal": 60,
+            "transverse": 0
+          },
+          "oracle": 60,
+          "winners": [
+            "doptimal"
+          ],
+          "routerRejected": 51,
+          "routerReads": 101,
+          "known": 0
+        },
+        "high-degree": {
+          "cases": 60,
+          "fixed": {
+            "historical": 49,
+            "challenge": 47,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 49,
+          "winners": [
+            "historical"
+          ],
+          "routerRejected": 47,
+          "routerReads": 140,
+          "known": 0
+        },
+        "capped-exact": {
+          "cases": 60,
+          "fixed": {
+            "historical": 0,
+            "challenge": 0,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 0,
+          "winners": [
+            "historical",
+            "challenge",
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 0,
+          "routerReads": 180,
+          "known": 0
+        },
+        "weak-contrast": {
+          "cases": 60,
+          "fixed": {
+            "historical": 16,
+            "challenge": 17,
+            "doptimal": 16,
+            "transverse": 0
+          },
+          "oracle": 17,
+          "winners": [
+            "challenge"
+          ],
+          "routerRejected": 17,
+          "routerReads": 154,
+          "known": 0
+        },
+        "diagonal": {
+          "cases": 60,
+          "fixed": {
+            "historical": 48,
+            "challenge": 48,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 48,
+          "winners": [
+            "historical",
+            "challenge"
+          ],
+          "routerRejected": 48,
+          "routerReads": 140,
+          "known": 0
+        },
+        "interior-alias": {
+          "cases": 60,
+          "fixed": {
+            "historical": 46,
+            "challenge": 53,
+            "doptimal": 60,
+            "transverse": 60
+          },
+          "oracle": 60,
+          "winners": [
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 53,
+          "routerReads": 106,
+          "known": 0
+        },
+        "sum-direction": {
+          "cases": 60,
+          "fixed": {
+            "historical": 47,
+            "challenge": 47,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 47,
+          "winners": [
+            "historical",
+            "challenge"
+          ],
+          "routerRejected": 47,
+          "routerReads": 135,
+          "known": 0
+        },
+        "rational": {
+          "cases": 60,
+          "fixed": {
+            "historical": 48,
+            "challenge": 56,
+            "doptimal": 60,
+            "transverse": 0
+          },
+          "oracle": 60,
+          "winners": [
+            "doptimal"
+          ],
+          "routerRejected": 56,
+          "routerReads": 102,
+          "known": 0
+        },
+        "boundary-alias": {
+          "cases": 60,
+          "fixed": {
+            "historical": 48,
+            "challenge": 54,
+            "doptimal": 60,
+            "transverse": 25
+          },
+          "oracle": 60,
+          "winners": [
+            "doptimal"
+          ],
+          "routerRejected": 54,
+          "routerReads": 122,
+          "known": 0
+        },
+        "inside-control": {
+          "cases": 60,
+          "fixed": {
+            "historical": 0,
+            "challenge": 0,
+            "doptimal": 0,
+            "transverse": 0
+          },
+          "oracle": 0,
+          "winners": [
+            "historical",
+            "challenge",
+            "doptimal",
+            "transverse"
+          ],
+          "routerRejected": 0,
+          "routerReads": 180,
+          "known": 0
+        }
+      },
+      "pairedComparison": {
+        "comparator": "challenge",
+        "mean": 0,
+        "approx95": [
+          0,
+          0
+        ],
+        "positive": 0,
+        "negative": 0
+      }
+    }
+  },
+  "acceptance": {
+    "same_geometry": {
+      "axis": {
+        "cases": 60,
+        "conditional_identification": 0,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 60,
+        "wrongConditional": 0,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "high-degree": {
+        "cases": 60,
+        "conditional_identification": 0,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 60,
+        "wrongConditional": 0,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "capped-exact": {
+        "cases": 60,
+        "conditional_identification": 0,
+        "certified_ambiguity": 60,
+        "unresolved_adequacy": 0,
+        "rejection": 0,
+        "wrongConditional": 0,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "weak-contrast": {
+        "cases": 60,
+        "conditional_identification": 32,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 28,
+        "wrongConditional": 32,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "diagonal": {
+        "cases": 60,
+        "conditional_identification": 12,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 48,
+        "wrongConditional": 12,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "interior-alias": {
+        "cases": 60,
+        "conditional_identification": 0,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 60,
+        "wrongConditional": 0,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "sum-direction": {
+        "cases": 60,
+        "conditional_identification": 13,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 47,
+        "wrongConditional": 13,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "rational": {
+        "cases": 60,
+        "conditional_identification": 0,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 60,
+        "wrongConditional": 0,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "boundary-alias": {
+        "cases": 60,
+        "conditional_identification": 0,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 60,
+        "wrongConditional": 0,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "inside-control": {
+        "cases": 60,
+        "conditional_identification": 60,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 0,
+        "wrongConditional": 0,
+        "falseReject": 0,
+        "invalidWitness": 0
+      }
+    },
+    "swapped": {
+      "axis": {
+        "cases": 60,
+        "conditional_identification": 9,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 51,
+        "wrongConditional": 9,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "high-degree": {
+        "cases": 60,
+        "conditional_identification": 13,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 47,
+        "wrongConditional": 13,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "capped-exact": {
+        "cases": 60,
+        "conditional_identification": 0,
+        "certified_ambiguity": 60,
+        "unresolved_adequacy": 0,
+        "rejection": 0,
+        "wrongConditional": 0,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "weak-contrast": {
+        "cases": 60,
+        "conditional_identification": 43,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 17,
+        "wrongConditional": 43,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "diagonal": {
+        "cases": 60,
+        "conditional_identification": 12,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 48,
+        "wrongConditional": 12,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "interior-alias": {
+        "cases": 60,
+        "conditional_identification": 7,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 53,
+        "wrongConditional": 7,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "sum-direction": {
+        "cases": 60,
+        "conditional_identification": 13,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 47,
+        "wrongConditional": 13,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "rational": {
+        "cases": 60,
+        "conditional_identification": 4,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 56,
+        "wrongConditional": 4,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "boundary-alias": {
+        "cases": 60,
+        "conditional_identification": 6,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 54,
+        "wrongConditional": 6,
+        "falseReject": 0,
+        "invalidWitness": 0
+      },
+      "inside-control": {
+        "cases": 60,
+        "conditional_identification": 60,
+        "certified_ambiguity": 0,
+        "unresolved_adequacy": 0,
+        "rejection": 0,
+        "wrongConditional": 0,
+        "falseReject": 0,
+        "invalidWitness": 0
+      }
+    }
+  },
+  "noiseStress": {
+    "1": {
+      "cases": 60,
+      "initialEmpty": 0,
+      "falseReject": 0,
+      "conditionalIdentification": 60,
+      "ambiguity": 0,
+      "unresolved": 0,
+      "reads": 180
+    },
+    "2": {
+      "cases": 60,
+      "initialEmpty": 60,
+      "falseReject": 60,
+      "conditionalIdentification": 0,
+      "ambiguity": 0,
+      "unresolved": 0,
+      "reads": 0
+    },
+    "1.25": {
+      "cases": 60,
+      "initialEmpty": 38,
+      "falseReject": 47,
+      "conditionalIdentification": 13,
+      "ambiguity": 0,
+      "unresolved": 0,
+      "reads": 58
+    }
+  },
+  "controls": {
+    "kernel": "certified_ambiguity",
+    "finite_pair": "certified_ambiguity",
+    "empty_complete": "rejection",
+    "empty_incomplete": "unresolved_adequacy",
+    "sampling_failure": "unresolved_adequacy",
+    "full_rank_finite": "conditional_identification",
+    "full_rank_incomplete": "unresolved_adequacy"
+  },
+  "scope": "Frozen archive-trained exact geometry lookup, tested on fresh same-author random draws from same ten families (60 each) and paired coordinate swaps. No hidden labels at routing time, no independent custody or novel-family guarantee. Router chooses among four fixed policies at initial time, not dynamic regime learning. Held-out regime oracle selects best policy retrospectively, not global upper bound. Best-policy agreement is not hidden-family classification accuracy. Paired normal intervals descriptive, pooled stratified cases, not multiplicity-adjusted; same-geometry and swapped cases are paired, not independent. Noise stress scales actual errors relative to fixed assumed bound on 60 matched inside-control truths, and applies complete finite acceptance; does not establish structural blame. Acceptance scope complete original finite dictionary; exact kernel rank refers to noiseless polynomial evaluation, not continuous noisy parameter uniqueness. Zero false rejection conditional on valid bounds. No external custody."
+}
