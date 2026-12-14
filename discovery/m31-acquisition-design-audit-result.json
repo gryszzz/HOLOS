@@ -1,0 +1,165 @@
+{
+  "schema": "holos.m31.acquisition-design-audit.v1",
+  "power": {
+    "definition": "one-sided exact binomial lower tail at p0=.05, largest k with tail <=1/120; pass probability under p=.014; recompute k at each n; no approximation or continuity correction",
+    "alpha": 0.008333333333333333,
+    "points": [
+      {
+        "n": 142,
+        "k": 1,
+        "nullTail": 0.005818676683,
+        "nextTail": 0.024861099785,
+        "power": 0.407367118328
+      },
+      {
+        "n": 146,
+        "k": 1,
+        "nullTail": 0.004857096314,
+        "nextTail": 0.021256574619,
+        "power": 0.392279212676
+      },
+      {
+        "n": 169,
+        "k": 1,
+        "nullTail": 0.001700957812,
+        "nextTail": 0.008460979396,
+        "power": 0.313780333373
+      },
+      {
+        "n": 170,
+        "k": 2,
+        "nullTail": 0.008122978316,
+        "nextTail": 0.027276372804,
+        "power": 0.574241974203
+      },
+      {
+        "n": 173,
+        "k": 2,
+        "nullTail": 0.007185519508,
+        "nextTail": 0.024497323336,
+        "power": 0.56319839437
+      },
+      {
+        "n": 174,
+        "k": 2,
+        "nullTail": 0.006896989444,
+        "nextTail": 0.023631733144,
+        "power": 0.559535021572
+      },
+      {
+        "n": 264,
+        "k": 5,
+        "nullTail": 0.008188751821,
+        "nextTail": 0.020603910658,
+        "power": 0.831977075809
+      },
+      {
+        "n": 322,
+        "k": 7,
+        "nullTail": 0.008167011549,
+        "nextTail": 0.018547962906,
+        "power": 0.914207573366
+      },
+      {
+        "n": 378,
+        "k": 9,
+        "nullTail": 0.008107221807,
+        "nextTail": 0.017122962105,
+        "power": 0.957481194613
+      }
+    ],
+    "first": [
+      {
+        "n": 264,
+        "k": 5,
+        "nullTail": 0.008188751821,
+        "nextTail": 0.020603910658,
+        "power": 0.831977075809
+      },
+      {
+        "n": 322,
+        "k": 7,
+        "nullTail": 0.008167011549,
+        "nextTail": 0.018547962906,
+        "power": 0.914207573366
+      },
+      {
+        "n": 378,
+        "k": 9,
+        "nullTail": 0.008107221807,
+        "nextTail": 0.017122962105,
+        "power": 0.957481194613
+      }
+    ]
+  },
+  "cohorts": {
+    "original": {
+      "cases": 480,
+      "represented": 351,
+      "wrong": 4,
+      "issued": 288,
+      "weak": 62,
+      "sinusoid": 67,
+      "weakWrong": 4,
+      "regimes": {
+        "capped": 67,
+        "R": 79,
+        "sinusoid": 67,
+        "C": 79,
+        "Q": 59,
+        "weak": 62,
+        "H": 67
+      }
+    },
+    "fresh": {
+      "cases": 1280,
+      "represented": 942,
+      "wrong": 3,
+      "issued": 750,
+      "weak": 165,
+      "sinusoid": 173,
+      "weakWrong": 3,
+      "regimes": {
+        "weak": 165,
+        "C": 183,
+        "capped": 195,
+        "R": 185,
+        "sinusoid": 173,
+        "H": 189,
+        "Q": 190
+      }
+    },
+    "conditionalErrorFisher": {
+      "twoSided": 0.097975091441,
+      "oneSided": 0.097975091441
+    },
+    "weakErrorFisher": {
+      "twoSided": 0.090555636943,
+      "oneSided": 0.090555636943
+    },
+    "freshTailAtFixed014": 0.006871074907,
+    "scope": "Exploratory comparison; same generator distribution, reference noise, observation protocol, pseudorandom algorithm; independent seeds do not prove statistical independence or physical exchangeability. Observed error .014 used as fixed sensitivity point, not independently known population rate. No new inferential gate."
+  },
+  "falseRejectCases": [
+    {
+      "i": 220,
+      "regime": "Q",
+      "bound": 0.219178380105,
+      "residualSpread": 0.438675287804,
+      "twiceBound": 0.438356760209,
+      "exceedances": 1,
+      "law": {
+        "base": [
+          -1,
+          2,
+          -2,
+          0,
+          0
+        ],
+        "dir": "sum",
+        "kk": 1
+      },
+      "intercept": 0.919198424323
+    }
+  ]
+}

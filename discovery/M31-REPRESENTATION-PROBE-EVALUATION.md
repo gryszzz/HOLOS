@@ -39,3 +39,6 @@ The old gate was possible, but underpowered at the hypothesized actual error .01
 Completeness: all finite declared laws visited. Coverage: represented truth survives the noise assumptions. Identification: a unique compatible law within the declared covered union. Adequacy: whether the relevant generating law is represented and experimentally discriminable. Adequacy and identifiability are distinct; an adequate union may be ambiguous. Stronger interventions can improve discrimination and expose inadequacy, but cannot establish unrestricted completeness of a representation. These are synthetic same-author results, not independent custody, physical verification, or universal necessary conditions for correctness.
 
 Reproduce: node discovery/m31-representation-probe-evaluation.js; [evidence](m31-representation-probe-result.json).
+
+
+[Factorial and power follow-up](M31-ACQUISITION-GRAMMAR-EVALUATION.md) states exact one-sided power definition (alpha = 1/120), checks generator comparability, enumerates exact alias classes and isolates acquisition vs sixth-degree and weak-cubic additions. Expanded access detects inadequacy through rejection; only a suitable extension can repair it. Historical data unchanged. Frozen Gaussian input replay replaces the diagnostic waiver and passed CI.

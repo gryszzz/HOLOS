@@ -137,3 +137,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Confirmation probes](M31-REPRESENTATION-PROBE-EVALUATION.md): one expanded observation resolves all 67 original aliases and rejects four residual wrong equations, whereas two repeats do neither. Two fresh 640-case cohorts pass the provisional-risk gate with the baseline and expanded access. Expanded access yields 942 correct and zero wrong provisionals. No external validation.
+
+
+[Acquisition × grammar factorial](M31-ACQUISITION-GRAMMAR-EVALUATION.md): exact capped signature classes, independent power calculation and cohort audit; sixth-degree extension alone does not repair weak cubic residuals, while explicit weak extension plus expanded access does. Fresh 640-case authored mixture includes one false rejection from calibration. No external custody.

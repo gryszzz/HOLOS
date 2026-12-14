@@ -312,3 +312,6 @@ HOLOS is released under the [MIT License](LICENSE). Contributions are welcome, p
 
 
 [Acquisition-conditioned adequacy](discovery/M31-REPRESENTATION-PROBE-EVALUATION.md) tests untouched interventions after representation selection and reports the original gate's power. Expanded access resolves exact aliases and exposes weak unrepresented equations on this authored population; two new cohorts pass the declared conditional-risk gate. No general structural validation claim.
+
+
+[Acquisition and representation factorial](discovery/M31-ACQUISITION-GRAMMAR-EVALUATION.md) separates detectability from repair. Exact alias classes, power and cohort checks, irrelevant vs relevant grammar expansion, and frozen-input Gaussian replay strengthen the scope of the provisional results. No autonomous missing-law discovery or external validation claim.

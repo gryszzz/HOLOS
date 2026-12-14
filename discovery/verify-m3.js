@@ -69,3 +69,7 @@ const unifiedOk=strictArchiveDiff("unified",unifiedRaw,unifiedArchive);
 const representationOk=strictArchiveDiff("representation",require("./m31-representation-evaluation.js").run(),fs.readFileSync(path.join(__dirname,"m31-representation-evaluation-result.json"),"utf8"));
 const probeOk=strictArchiveDiff("representation-probes",require("./m31-representation-probe-evaluation.js").run(),fs.readFileSync(path.join(__dirname,"m31-representation-probe-result.json"),"utf8"));
 assert.ok(unifiedOk&&representationOk&&probeOk,"archive replay discrepancy; see archive-field diagnostics");
+
+const factorialOk=strictArchiveDiff("acquisition-grammar-factorial",require("./m31-acquisition-grammar-factorial.js").run(),fs.readFileSync(path.join(__dirname,"m31-acquisition-grammar-factorial-result.json"),"utf8"));
+const acquisitionAuditOk=strictArchiveDiff("acquisition-design-audit",require("./m31-acquisition-design-audit.js").run(),fs.readFileSync(path.join(__dirname,"m31-acquisition-design-audit-result.json"),"utf8"));
+assert.ok(factorialOk&&acquisitionAuditOk,"acquisition archive discrepancy");
