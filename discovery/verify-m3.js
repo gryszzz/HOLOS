@@ -62,3 +62,5 @@ const acquisitionAuditOk=strictArchiveDiff("acquisition-design-audit",require(".
 assert.ok(factorialOk&&acquisitionAuditOk,"acquisition archive discrepancy");
 
 assert.ok(strictArchiveDiff("replay-contract",require("./m31-replay-contract-audit.js").run(),fs.readFileSync(path.join(__dirname,"m31-replay-contract-result.json"),"utf8")),"replay contract audit discrepancy");
+
+assert.ok(strictArchiveDiff("doubleton-coverage",require("./m31-doubleton-coverage-audit.js").run(),fs.readFileSync(path.join(__dirname,"m31-doubleton-coverage-audit-result.json"),"utf8")),"doubleton and coverage audit discrepancy");
