@@ -300,3 +300,6 @@ HOLOS is released under the [MIT License](LICENSE). Contributions are welcome, p
 
 
 [Prospective geometry routing](discovery/M31-ROUTING-EVALUATION.md) matches the tested regime oracle on fresh draws with familiar observation geometries, but exact-coordinate lookup fails on paired axis swaps. A scoped acceptance policy distinguishes finite conditional identification, witnessed ambiguity, unresolved adequacy and joint-model rejection. External custody and invariant routing remain open.
+
+
+[Symmetry-orbit routing and sensitivity](discovery/M31-INVARIANT-EVALUATION.md) demonstrates acquisition equivariance under tested signed coordinate permutations, not general geometric invariance. Finite completeness certificates, nested degree/noise sensitivity and simultaneous calibration controls make identification and rejection assumptions explicit.

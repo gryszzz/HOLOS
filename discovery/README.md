@@ -125,3 +125,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Prospective geometry routing and acceptance](M31-ROUTING-EVALUATION.md): frozen lookup matches the four-policy regime oracle on 600 fresh same-geometry truths; paired coordinate swaps give zero lookup coverage. Four scoped outcomes, exact capped witnesses, conditional wrong-law counts and noise-bound stress are archived. No independent custody or transformation-invariant router claim.
+
+
+[Symmetry-orbit routing](M31-INVARIANT-EVALUATION.md): 300 fresh paired cases preserve action IDs under axis swap, reflection and quarter rotation; non-orbit scaling falls back. Verified finite enumeration, degree/bound sensitivity and known-reference simultaneous calibration controls. No independent custody or global multiplicity claim.

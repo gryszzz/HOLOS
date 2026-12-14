@@ -44,3 +44,5 @@ const kernel=require("./m31-kernel-audit.js").run();assert.equal(JSON.stringify(
 const regimeWitness=require("./m31-regime-witness-audit.js").run();assert.equal(JSON.stringify(regimeWitness,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-regime-witness-result.json"),"utf8"));console.log("byte-identical: m31-regime-witness-result.json");
 
 const routingEvaluation=require("./m31-routing-evaluation.js").run();assert.equal(JSON.stringify(routingEvaluation,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-routing-evaluation-result.json"),"utf8"));console.log("byte-identical: m31-routing-evaluation-result.json");
+
+const invariantEvaluation=require("./m31-invariant-evaluation.js").run();assert.equal(JSON.stringify(invariantEvaluation,null,2)+"\n",fs.readFileSync(path.join(__dirname,"m31-invariant-evaluation-result.json"),"utf8"));console.log("byte-identical: m31-invariant-evaluation-result.json");

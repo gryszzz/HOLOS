@@ -120,3 +120,6 @@ Wrong noise assumptions produce rejection signals even for correct equations. Re
 
 ## Reproduce and limitations
 Run node discovery/m31-routing-evaluation.js; [evidence](m31-routing-evaluation-result.json). Source freeze is verified by commit order. All truth custody is internal. Existing frozen archives and Paper 1 are untouched. Next test transformation-invariant routing on genuinely novel geometry, independently controlled truth, and calibrated noise/multiplicity-aware adequacy decisions. Independent external reproduction remains open.
+
+
+[Symmetry-orbit follow-up](M31-INVARIANT-EVALUATION.md) repairs exact-axis-swap lookup failures by transporting the policy frame; tests reflection, rotation and out-of-orbit scaling on a fresh seed. Includes finite enumeration and noise sensitivity controls. Original routing evidence is preserved.
