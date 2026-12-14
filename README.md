@@ -291,3 +291,6 @@ HOLOS is released under the [MIT License](LICENSE). Contributions are welcome, p
 
 
 [Validation-induced certainty](discovery/M31-ADEQUACY-VALIDATION.md) traces the pre/post-validation inversion to local aliases. On the archived menu, simple transverse excitation matches the historical three-read outcomes with one reserved observation; the broader challenge-sensitive objective needs two. Both are retrospective authored comparisons, not independently held unfamiliar truths.
+
+
+[Frozen validation designs](discovery/M31-DESIGN-CHALLENGE.md) compare regularized greedy D-optimal design and challenge-sensitive selection on 1,200 fresh authored singleton-validation fixtures. Classical D-design matches the archived one-read result; unfamiliar alias geometries expose complementary failures and limited challenge-relative abstention. All 14 historical certainty creations excluded truth and selected aliases through discrimination-score ties. No independent custody or general dominance claim.

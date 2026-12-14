@@ -72,3 +72,6 @@ Historical active one to three costs 756 additional reads (+43.67%), 29.08 addit
 Noise and observation assumptions remain part of any rejection; earlier noise stress tests still apply. The same cases remain misclassified throughout the sampled penalties 1–100; zero penalty is separate. Freeze policies and challenge language before custody-controlled generation of unfamiliar functions and menus, including alternative axes and noise-model controls.
 
 Run `node discovery/m31-adequacy-validation.js`. [Evidence](m31-adequacy-result.json).
+
+
+[Classical design and frozen challenge](M31-DESIGN-CHALLENGE.md) confirms all 14 created wrong singletons excluded truth and that selected aliases tied with stronger transverse actions. Explicit greedy D-opt matches archived one-read results. Fresh authored unfamiliar menus expose complementary failures and missing alias certificates.

@@ -116,3 +116,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Validation-induced certainty](M31-ADEQUACY-VALIDATION.md): 14 ambiguous wrong active sets become wrong singletons after first validation. All surviving wrong laws agree exactly at the selected coordinate. Retrospective challenge selection reaches zero wrong extensions in two reads; simple transverse excitation in one. Independent unfamiliar-family evaluation remains open.
+
+
+[Frozen design challenge](M31-DESIGN-CHALLENGE.md): explicit classical D-design and 1,200 fresh singleton-validation fixtures with rotated, boundary, capped, high-degree and rational alternatives. All 14 historical certainty creations were tie-break decisions among equally discriminative measurements. No selector dominates; shared challenge guard detects only 55/120 exact capped aliases at one read. Independent custody remains open.
