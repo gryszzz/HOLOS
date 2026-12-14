@@ -67,7 +67,7 @@ Counting rules (no implicit free branches):
 
 ## 4. OMP (v0.10 baseline, exact pseudocode)
 
-The user-requested quantize-and-refit step does not replace prefix enumeration. v0.10 requires exact LS residuals and every coefficient assignment at each nonempty prefix. A nearest-alphabet-only OMP or rounded-residual OMP would be a different comparator. Recommended approval: preserve v0.10, log the rounded proposal/refitted intercept as a diagnostic if instantiated (charge it); do not change traversal order or use it to advance the residual. A separate rounded-only baseline would require prospective approval and protocol change, not silently substitute here.
+The user-requested quantize-and-refit step does not replace prefix enumeration. Its mandatory diagnostic materialization is explicitly charged; this extra work can alter the truncation point and must be approved as part of this implementation specification. v0.10 requires exact LS residuals and every coefficient assignment at each nonempty prefix. A nearest-alphabet-only OMP or rounded-residual OMP would be a different comparator. Recommended approval: preserve v0.10, record the rounded proposal/refitted intercept as a mandatory diagnostic (charge it); do not change traversal order or use it to advance the residual. A separate rounded-only baseline would require prospective approval and protocol change, not silently substitute here.
 
     acquire; run shared T and G0 branch
     if shared branch returned an outcome: return it
@@ -83,9 +83,9 @@ The user-requested quantize-and-refit step does not replace prefix enumeration. 
         materialize and charge continuous fit and its residual evaluation
         r = zc - Xc[:,S] b   # continuous LS residual, never quantized
         rounded = Quantize applied to b in original monomial units
-        if materializing rounded diagnostic, charge model and predictions;
-            refit free intercept = mean(z-X[:,S]rounded);
-            diagnostic only; no priority or extra recovery credit
+        materialize and charge rounded diagnostic model and predictions
+        refit free intercept = mean(z-X[:,S]rounded)
+        log diagnostic only; no priority or extra recovery credit
         for a in A^depth in lexicographic order of coefficients
             assigned to S sorted by dictionary index:
             materialize h with support S and coefficients a
@@ -161,8 +161,9 @@ This is a new algorithm proposal, not a claim about existing HOLOS recovery code
     q fixes all pure-x coefficients for any possible integer candidate
     D_y = 78 monomials with positive y exponent
     remaining cap K = 6-s0
+    reserve root materialization and all row prediction units
+    materialize root vector q and compute its exact charged predictions
     target r0 = y_int-q on all queried points
-    materialize and charge root vector q and its predictions
     rank D_y once by descending squared normalized correlation
         (d dot r0)^2/(d dot d), raw anchored columns d, no intercept
         ties lexicographic; zero columns last (then lexicographic)
@@ -197,7 +198,8 @@ This is a new algorithm proposal, not a claim about existing HOLOS recovery code
                 and all m queried-row predictions
                 child_r = r-b*d_j
                 DFS(a plus (j,b), child_r, j+1, K-1)
-                if verified success or resource exhausted: propagate stop
+                if verified success or integer branch excluded or resource exhausted:
+                    propagate stop through all recursion levels
 
     DFS(q,r0,0,K)
     if verified feasible: COMMIT
