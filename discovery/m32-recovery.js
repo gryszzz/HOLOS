@@ -25,7 +25,7 @@ function engine(lib,offaxis,B,now=()=>Date.now()){
  function remember(c,f){if(!f.ok)return;if(winner&&shapeKey(winner.candidate)!==shapeKey(c))throw Error("distinct feasible candidate invariant");if(!winner)winner={status:"COMMIT",scope:"declared_class_observational_equivalence",candidate:c,interval:[str(f.lo),str(f.hi)],intercept:str(f.mid)}}
  const sparse=terms=>({kind:"sparse",terms:terms.filter(t=>t[1]!==0).sort((a,b)=>a[0]-b[0])});
  function predTerms(terms){return rows.map(r=>R(terms.reduce((s,[j,c])=>I(s,M(r[j],BigInt(c))),0n)))}
- function evalSparse(terms){B.model(reads.length,true);const c=sparse(terms),pred=predTerms(c.terms),f=fit(pred);remember(c,f);return {loss:norm(center(f.residual)),residual:center(f.residual)}}
+ function evalSparse(terms,preReserved=false){if(!preReserved)B.model(reads.length,true);const c=sparse(terms),pred=predTerms(c.terms),f=fit(pred);remember(c,f);const residual=center(f.residual);return {loss:norm(residual),residual}}
  function g0(l,u){work.feature_evaluations++;const [x,y]=u.map(BigInt),[a,b,c,d,e]=l.base.map(BigInt);let q=I(I(I(I(M(a,x),M(b,y)),M(c,M(x,x))),M(d,M(x,y))),M(e,M(y,y)));if(l.family==="Q")return R(q);const s=l.direction==="x"?x:l.direction==="y"?y:l.direction==="sum"?I(x,y):S(x,y),ss=M(s,s),v=M(BigInt(l.k),M(s,S(ss,1n)));return l.family==="R"?add(R(q),R(v,I(1n,ss))):R(I(q,l.family==="C"?v:M(v,S(ss,4n))))}
  async function acquire(query,mode){const used=new Set();async function get(u){B.reserve({reads:1});const z=parse(await query(u));reads.push({u:[...u],z});used.add(String(u));rows.push(row(u))}
  for(const u of (mode==="passive"?passive:prefix))await get(u);
@@ -43,17 +43,15 @@ function engine(lib,offaxis,B,now=()=>Date.now()){
  }}
  function cags(){let a=Array(90).fill(0);B.model(reads.length,false);let r=zc.map(v=>v),loss=norm(r);
  while(true){trace.cags_sweeps++;let best=null;
- function visit(changes){const terms=a.flatMap((v,j)=>{const p=changes.find(c=>c[0]===j);const k=p?p[1]:v;return k?[[j,k]]:[]});const q=evalSparse(terms);if(cmp(q.loss,loss)<0&&(!best||cmp(q.loss,best.loss)<0))best={changes,loss:q.loss,residual:q.residual};trace.cags_best=best?{changes:best.changes,loss:str(best.loss)}:null}
+ function visit(changes){B.model(reads.length,true);const terms=a.flatMap((v,j)=>{const p=changes.find(c=>c[0]===j);const k=p?p[1]:v;return k?[[j,k]]:[]});const q=evalSparse(terms,true),delta=r.map((v,i)=>sub(v,q.residual[i])),updated=sub(add(loss,norm(delta)),mul(R(2),dot(r,delta)));if(cmp(updated,q.loss)!==0)throw Error('SSE delta invariant');if(cmp(updated,loss)<0&&(!best||cmp(updated,best.loss)<0))best={changes,loss:updated,residual:q.residual};trace.cags_best=best?{changes:best.changes,loss:str(best.loss)}:null}
  const size=a.filter(Boolean).length;
  for(let j=0;j<90;j++)for(const k of [-2,-1,0,1,2])if(k!==a[j]&&size+(k!==0?1:0)-(a[j]!==0?1:0)<=6)visit([[j,k]]);
  for(let j=0;j<90;j++)if(a[j])for(let k=0;k<90;k++)if(!a[k])for(const b of A)visit([[j,0],[k,b]]);
  if(!best)break;for(const [j,v] of best.changes)a[j]=v;r=best.residual;loss=best.loss;
  }}
  function holos(){const anchor=reads.find(r=>String(r.u)==="0,0").z,y=reads.map(r=>round(sub(r.z,anchor))),mat=reads.slice(0,13).map(r=>Array.from({length:13},(_,j)=>R(power(BigInt(r.u[0]),j)))),q=solve(mat,y.slice(0,13).map(v=>R(v)));
- if(!q||q[0][0]!==0n)return "integer_branch_excluded";let terms=[];for(let j=1;j<=12;j++){if(q[j][0]===0n)continue;if(q[j][1]!==1n||!A.some(v=>BigInt(v)===q[j][0]))return "integer_branch_excluded";terms.push([D.findIndex(([i,k])=>i===j&&k===0),Number(q[j][0])])}if(terms.length>6)return "integer_branch_excluded";
- // Axis checks evaluate the interpolant on the three validation points before constructing root; charge separately as candidate evaluations.
- B.model(3,false);for(let i=13;i<16;i++){const value=dot(q,Array.from({length:13},(_,j)=>R(power(BigInt(reads[i].u[0]),j))));if(cmp(value,R(y[i]))!==0)return "integer_branch_excluded"}
- B.model(reads.length,false);const p=predTerms(terms).map(v=>v[0]),r0=y.map((v,i)=>S(v,p[i]));
+ if(!q)return "integer_branch_excluded";B.model(reads.length,false);const predictions=reads.map(r=>dot(q,Array.from({length:13},(_,j)=>R(power(BigInt(r.u[0]),j)))));if(q[0][0]!==0n||predictions.slice(0,16).some((v,i)=>cmp(v,R(y[i]))!==0))return "integer_branch_excluded";let terms=[];for(let j=1;j<=12;j++){if(q[j][0]===0n)continue;if(q[j][1]!==1n||!A.some(v=>BigInt(v)===q[j][0]))return "integer_branch_excluded";terms.push([D.findIndex(([i,k])=>i===j&&k===0),Number(q[j][0])])}if(terms.length>6)return "integer_branch_excluded";
+ const p=predictions.map(v=>{if(v[1]!==1n)throw Error("noninteger root");return v[0]}),r0=y.map((v,i)=>S(v,p[i]));
  const order=D.flatMap(([,j],i)=>j?[i]:[]).map(j=>{const d=rows.map(r=>r[j]),nn=idot(d,d),c=idot(d,r0);work.correlations++;return {j,d,nn,n:nn===0n?null:R(M(c,c),nn)}}).sort((a,b)=>a.n===null?b.n===null?a.j-b.j:1:b.n===null?-1:cmp(b.n,a.n)||a.j-b.j);
  // Suffix row bounds and gcd cached from public columns, counted algebra and memory.
  const n=order.length,m=reads.length,g=Array.from({length:n+1},()=>Array(m).fill(0n)),bounds=Array.from({length:n+1},()=>Array.from({length:m},()=>Array(7).fill(0n))),top=Array.from({length:m},()=>[]);
