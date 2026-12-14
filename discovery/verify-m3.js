@@ -64,3 +64,10 @@ assert.ok(factorialOk&&acquisitionAuditOk,"acquisition archive discrepancy");
 assert.ok(strictArchiveDiff("replay-contract",require("./m31-replay-contract-audit.js").run(),fs.readFileSync(path.join(__dirname,"m31-replay-contract-result.json"),"utf8")),"replay contract audit discrepancy");
 
 assert.ok(strictArchiveDiff("doubleton-coverage",require("./m31-doubleton-coverage-audit.js").run(),fs.readFileSync(path.join(__dirname,"m31-doubleton-coverage-audit-result.json"),"utf8")),"doubleton and coverage audit discrepancy");
+
+ // Public M3.2 design certificate: verify frozen exact witness, never regenerate its floating reduction in replay.
+const m32kernel=require("./m32-exact-kernel.js"),m32w=require("./m32-exact-kernel-witness.json");
+assert.deepEqual(m32w.points,m32kernel.P);assert.deepEqual(m32w.monomials,m32kernel.M);
+const m32k=m32kernel.verify(m32w.witness,1034n);assert.equal(m32k.nonzero,0);assert.equal(m32k.leaves,1);assert.deepEqual(m32k,m32w.result);
+assert.ok(strictArchiveDiff("m32-exact-library-audit",require("./m32-exact-library-audit.js").run(),fs.readFileSync(path.join(__dirname,"m32-exact-library-audit-result.json"),"utf8")),"M3.2 full-library audit discrepancy");
+console.log("M3.2 public-prefix exact kernel certificate verified: "+JSON.stringify({rank:m32k.rank,dimension:m32k.dimension,nodes:m32k.nodes,nonzero:m32k.nonzero}));
