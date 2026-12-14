@@ -76,3 +76,6 @@ assert.ok(strictArchiveDiff("m32-difficulty-noise-audit",require("./m32-difficul
 
 // Public-only exact generator/scorer unit fixtures; no hidden case generation.
 console.log("M3.2 public core smoke: "+JSON.stringify(require("./m32-public-core-smoke.js").run()));
+
+// Deterministic public algorithm controls; not a feasibility benchmark.
+require("./m32-recovery-smoke.js").run().then(r=>console.log("M3.2 recovery smoke: "+JSON.stringify(r))).catch(e=>{console.error(e);process.exitCode=1});
