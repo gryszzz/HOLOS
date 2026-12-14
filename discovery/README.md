@@ -134,3 +134,6 @@ The partition refinement is (4,2,2) → (2,2,2,2) → eight singletons. Root-onl
 
 
 [Representation selection](M31-REPRESENTATION-EVALUATION.md): frozen 9,339-law union, two 240-case cohorts; family selection recovers 284 correct and 71 wrong provisionals, union guard preserves 284 correct and reduces wrong to four. Neither cohort passes the predeclared 5% simultaneous upper-risk gate. No external structural validation.
+
+
+[Confirmation probes](M31-REPRESENTATION-PROBE-EVALUATION.md): one expanded observation resolves all 67 original aliases and rejects four residual wrong equations, whereas two repeats do neither. Two fresh 640-case cohorts pass the provisional-risk gate with the baseline and expanded access. Expanded access yields 942 correct and zero wrong provisionals. No external validation.

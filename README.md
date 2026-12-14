@@ -309,3 +309,6 @@ HOLOS is released under the [MIT License](LICENSE). Contributions are welcome, p
 
 
 [Representation selection and provisional risk](discovery/M31-REPRESENTATION-EVALUATION.md) compares four finite languages using held-out interventions and a frozen risk gate. Union-wide uniqueness exposes cross-representation ambiguity, preserves 284 correct provisionals and leaves four wrong. Neither cohort passes the multiplicity-adjusted 5% upper-risk gate; no structural commitment claim.
+
+
+[Acquisition-conditioned adequacy](discovery/M31-REPRESENTATION-PROBE-EVALUATION.md) tests untouched interventions after representation selection and reports the original gate's power. Expanded access resolves exact aliases and exposes weak unrepresented equations on this authored population; two new cohorts pass the declared conditional-risk gate. No general structural validation claim.
