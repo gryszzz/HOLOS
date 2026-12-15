@@ -1,0 +1,63 @@
+[
+  {
+    "method": "LATTICE",
+    "mode": "passive",
+    "n": 10,
+    "represented_n": 4,
+    "represented_correct": 4,
+    "unseen_n": 2,
+    "unseen_correct": 2,
+    "correct_commitments": 6,
+    "wrong_commitments": 0,
+    "valid_certificates": 4,
+    "missed_certificates": 0,
+    "median_seconds": 0.42283474650000064,
+    "max_seconds": 3.3964873369999995,
+    "individual_seconds": [
+      {
+        "case_id": "STANDARD:G0:0",
+        "seconds": 1.242309287
+      },
+      {
+        "case_id": "STANDARD:G0:1",
+        "seconds": 0.9415819630000001
+      },
+      {
+        "case_id": "STANDARD:SPARSE:0",
+        "seconds": 3.3964873369999995
+      },
+      {
+        "case_id": "STANDARD:SPARSE:1",
+        "seconds": 3.374990009000001
+      },
+      {
+        "case_id": "STANDARD:BOUNDARY:0",
+        "seconds": 0.2678656780000001
+      },
+      {
+        "case_id": "STANDARD:BOUNDARY:1",
+        "seconds": 0.2519393009999985
+      },
+      {
+        "case_id": "STANDARD:LARGER:0",
+        "seconds": 0.2593761709999999
+      },
+      {
+        "case_id": "STANDARD:LARGER:1",
+        "seconds": 0.2615509040000015
+      },
+      {
+        "case_id": "STANDARD:ALIAS:0",
+        "seconds": 0.5622546280000006
+      },
+      {
+        "case_id": "STANDARD:ALIAS:1",
+        "seconds": 0.2834148650000006
+      }
+    ],
+    "max_memory_bytes": 69132288,
+    "candidate_evaluations_sum": 1641984,
+    "exhausted": 0,
+    "hard_failures": 0
+  }
+]

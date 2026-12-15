@@ -1,0 +1,34 @@
+{
+  "regressions": [
+    {
+      "method": "OMP",
+      "mode": "passive",
+      "case_id": "STANDARD:SPARSE:0",
+      "matched_historical_outcome": true,
+      "wall_seconds": 4.026482487,
+      "candidate_coordinate_evaluations": 710928
+    },
+    {
+      "method": "CAGS",
+      "mode": "active",
+      "case_id": "STANDARD:SPARSE:1",
+      "matched_historical_outcome": true,
+      "wall_seconds": 2.9631709789999996,
+      "candidate_coordinate_evaluations": 898560
+    }
+  ],
+  "scope": "preflight only, not comparative evidence",
+  "checks": [
+    "instrumentation semantics and operator counts",
+    "atomic budget failure and timeout guard",
+    "real cgroup-capped investigator",
+    "separate terminal scorer",
+    "all five investigator arithmetic modules",
+    "complete 48-read transcript",
+    "ledger replay"
+  ],
+  "case_id": "STANDARD:SPARSE:0",
+  "wall_time": 3.189575487,
+  "peak_memory_bytes": 68927488,
+  "commit": "8b1e4253ef18c937941da5479cbbc7e8c7fe0089"
+}
