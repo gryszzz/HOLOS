@@ -1,0 +1,3350 @@
+{
+  "schema": "holos.m32.exploratory-lattice-correctness.v1",
+  "scope": "integer sparse branch plus T only; no G0 fallback, no active policy, no resource compliance claim; synthetic scorer telemetry is not archived as measurement",
+  "original_seed": "0000000000000000000000000000000000000000000000000000000000000000",
+  "extra_seed": "1111111111111111111111111111111111111111111111111111111111111111",
+  "proof": {
+    "rank": 16,
+    "dimension": 62,
+    "unimodular": true,
+    "exactKernel": true,
+    "bound": "1034",
+    "minSquaredGS": [
+      "35723823236892434869397539882668443148595476005188992726835061324391718781566290153811890788779757021871130648048080277790793197774749813060723017276403252463045856002488395624557792",
+      "91721454548718810155729982076308663107351158434538693843575201652114149035131032112158140761728737338500836874363931452853518449537721540072602876000145515903866811351558500674729"
+    ],
+    "nodes": 1069,
+    "leaves": 1,
+    "nonzero": 0
+  },
+  "setup": {
+    "minSquaredGS": [
+      "35723823236892434869397539882668443148595476005188992726835061324391718781566290153811890788779757021871130648048080277790793197774749813060723017276403252463045856002488395624557792",
+      "91721454548718810155729982076308663107351158434538693843575201652114149035131032112158140761728737338500836874363931452853518449537721540072602876000145515903866811351558500674729"
+    ],
+    "integer_divisions": 78891,
+    "integer_dot_products": 5092,
+    "gram_updates": 77531,
+    "projection_updates": 0,
+    "nearest_plane_steps": 0
+  },
+  "results": [
+    {
+      "group": "original_public_smoke",
+      "id": "STANDARD:G0:0",
+      "stratum": "G0",
+      "observation_kind": "rational",
+      "output": {
+        "status": "UNRESOLVED",
+        "reason": "no_integer_affine_solution"
+      },
+      "reason": "no_integer_affine_solution",
+      "details": {},
+      "work": {
+        "materializations": 1,
+        "candidate_coordinate_evaluations": 48,
+        "candidate_feasibility_checks": 0,
+        "integer_divisions": 2103,
+        "integer_dot_products": 48,
+        "gram_updates": 0,
+        "projection_updates": 0,
+        "nearest_plane_steps": 0
+      },
+      "score": {
+        "support_match": null,
+        "coefficient_match": null,
+        "value_match": null,
+        "symbolic_identity_match": null,
+        "primary_recovery_success": false,
+        "correct_issued_commitment": false,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": null,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "original_public_smoke",
+      "id": "STANDARD:G0:1",
+      "stratum": "G0",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              0,
+              -2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              13,
+              2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-276867",
+            "1000000"
+          ],
+          [
+            "-10791",
+            "40000"
+          ]
+        ],
+        "intercept": [
+          "-273321",
+          "1000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "10",
+        "support": 4
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "original_public_smoke",
+      "id": "STANDARD:SPARSE:0",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              14,
+              1
+            ],
+            [
+              19,
+              -1
+            ],
+            [
+              40,
+              -2
+            ],
+            [
+              42,
+              2
+            ],
+            [
+              59,
+              -1
+            ],
+            [
+              76,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-208441",
+            "250000"
+          ],
+          [
+            "-164607",
+            "200000"
+          ]
+        ],
+        "intercept": [
+          "-1656799",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "12",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "original_public_smoke",
+      "id": "STANDARD:SPARSE:1",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              31,
+              2
+            ],
+            [
+              34,
+              1
+            ],
+            [
+              63,
+              -2
+            ],
+            [
+              69,
+              -1
+            ],
+            [
+              71,
+              -1
+            ],
+            [
+              85,
+              -2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-11",
+            "40"
+          ],
+          [
+            "-270619",
+            "1000000"
+          ]
+        ],
+        "intercept": [
+          "-545619",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "original_public_smoke",
+      "id": "STANDARD:BOUNDARY:0",
+      "stratum": "BOUNDARY",
+      "observation_kind": "other",
+      "output": {
+        "status": "CERTIFIED_INADEQUATE",
+        "T": [
+          "5670359241",
+          "200000"
+        ],
+        "threshold": [
+          "16384",
+          "1"
+        ],
+        "witness_coordinates": [
+          [
+            -8,
+            0
+          ],
+          [
+            -7,
+            0
+          ],
+          [
+            -6,
+            0
+          ],
+          [
+            -5,
+            0
+          ],
+          [
+            -4,
+            0
+          ],
+          [
+            -3,
+            0
+          ],
+          [
+            -2,
+            0
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ]
+      },
+      "reason": "T",
+      "details": {},
+      "work": {
+        "materializations": 0,
+        "candidate_coordinate_evaluations": 0,
+        "candidate_feasibility_checks": 0,
+        "integer_divisions": 15,
+        "integer_dot_products": 0,
+        "gram_updates": 0,
+        "projection_updates": 0,
+        "nearest_plane_steps": 0
+      },
+      "score": {
+        "support_match": null,
+        "coefficient_match": null,
+        "value_match": null,
+        "symbolic_identity_match": null,
+        "primary_recovery_success": null,
+        "correct_issued_commitment": false,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": null,
+        "certificate_valid": true
+      }
+    },
+    {
+      "group": "original_public_smoke",
+      "id": "STANDARD:BOUNDARY:1",
+      "stratum": "BOUNDARY",
+      "observation_kind": "other",
+      "output": {
+        "status": "CERTIFIED_INADEQUATE",
+        "T": [
+          "29662429",
+          "1000"
+        ],
+        "threshold": [
+          "16384",
+          "1"
+        ],
+        "witness_coordinates": [
+          [
+            -8,
+            0
+          ],
+          [
+            -7,
+            0
+          ],
+          [
+            -6,
+            0
+          ],
+          [
+            -5,
+            0
+          ],
+          [
+            -4,
+            0
+          ],
+          [
+            -3,
+            0
+          ],
+          [
+            -2,
+            0
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ]
+      },
+      "reason": "T",
+      "details": {},
+      "work": {
+        "materializations": 0,
+        "candidate_coordinate_evaluations": 0,
+        "candidate_feasibility_checks": 0,
+        "integer_divisions": 15,
+        "integer_dot_products": 0,
+        "gram_updates": 0,
+        "projection_updates": 0,
+        "nearest_plane_steps": 0
+      },
+      "score": {
+        "support_match": null,
+        "coefficient_match": null,
+        "value_match": null,
+        "symbolic_identity_match": null,
+        "primary_recovery_success": null,
+        "correct_issued_commitment": false,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": null,
+        "certificate_valid": true
+      }
+    },
+    {
+      "group": "original_public_smoke",
+      "id": "STANDARD:LARGER:0",
+      "stratum": "LARGER",
+      "observation_kind": "other",
+      "output": {
+        "status": "CERTIFIED_INADEQUATE",
+        "T": [
+          "47398467",
+          "1250"
+        ],
+        "threshold": [
+          "16384",
+          "1"
+        ],
+        "witness_coordinates": [
+          [
+            -8,
+            0
+          ],
+          [
+            -7,
+            0
+          ],
+          [
+            -6,
+            0
+          ],
+          [
+            -5,
+            0
+          ],
+          [
+            -4,
+            0
+          ],
+          [
+            -3,
+            0
+          ],
+          [
+            -2,
+            0
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ]
+      },
+      "reason": "T",
+      "details": {},
+      "work": {
+        "materializations": 0,
+        "candidate_coordinate_evaluations": 0,
+        "candidate_feasibility_checks": 0,
+        "integer_divisions": 15,
+        "integer_dot_products": 0,
+        "gram_updates": 0,
+        "projection_updates": 0,
+        "nearest_plane_steps": 0
+      },
+      "score": {
+        "support_match": null,
+        "coefficient_match": null,
+        "value_match": null,
+        "symbolic_identity_match": null,
+        "primary_recovery_success": null,
+        "correct_issued_commitment": false,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": null,
+        "certificate_valid": true
+      }
+    },
+    {
+      "group": "original_public_smoke",
+      "id": "STANDARD:LARGER:1",
+      "stratum": "LARGER",
+      "observation_kind": "other",
+      "output": {
+        "status": "CERTIFIED_INADEQUATE",
+        "T": [
+          "7794149431",
+          "200000"
+        ],
+        "threshold": [
+          "16384",
+          "1"
+        ],
+        "witness_coordinates": [
+          [
+            -8,
+            0
+          ],
+          [
+            -7,
+            0
+          ],
+          [
+            -6,
+            0
+          ],
+          [
+            -5,
+            0
+          ],
+          [
+            -4,
+            0
+          ],
+          [
+            -3,
+            0
+          ],
+          [
+            -2,
+            0
+          ],
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ]
+      },
+      "reason": "T",
+      "details": {},
+      "work": {
+        "materializations": 0,
+        "candidate_coordinate_evaluations": 0,
+        "candidate_feasibility_checks": 0,
+        "integer_divisions": 15,
+        "integer_dot_products": 0,
+        "gram_updates": 0,
+        "projection_updates": 0,
+        "nearest_plane_steps": 0
+      },
+      "score": {
+        "support_match": null,
+        "coefficient_match": null,
+        "value_match": null,
+        "symbolic_identity_match": null,
+        "primary_recovery_success": null,
+        "correct_issued_commitment": false,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": null,
+        "certificate_valid": true
+      }
+    },
+    {
+      "group": "original_public_smoke",
+      "id": "STANDARD:ALIAS:0",
+      "stratum": "ALIAS",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              0,
+              -2
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              35,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "37857",
+            "50000"
+          ],
+          [
+            "190693",
+            "250000"
+          ]
+        ],
+        "intercept": [
+          "189989",
+          "250000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "6",
+        "support": 3
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": null,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "original_public_smoke",
+      "id": "STANDARD:ALIAS:1",
+      "stratum": "ALIAS",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "UNRESOLVED",
+        "reason": "axis_alphabet_or_support_excluded"
+      },
+      "reason": "axis_alphabet_or_support_excluded",
+      "details": {},
+      "work": {
+        "materializations": 0,
+        "candidate_coordinate_evaluations": 0,
+        "candidate_feasibility_checks": 0,
+        "integer_divisions": 743,
+        "integer_dot_products": 0,
+        "gram_updates": 0,
+        "projection_updates": 0,
+        "nearest_plane_steps": 0
+      },
+      "score": {
+        "support_match": null,
+        "coefficient_match": null,
+        "value_match": null,
+        "symbolic_identity_match": null,
+        "primary_recovery_success": null,
+        "correct_issued_commitment": false,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": null,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:0",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              20,
+              -2
+            ],
+            [
+              31,
+              2
+            ],
+            [
+              38,
+              -1
+            ],
+            [
+              59,
+              -1
+            ],
+            [
+              60,
+              -1
+            ],
+            [
+              77,
+              -2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-55979",
+            "500000"
+          ],
+          [
+            "-110083",
+            "1000000"
+          ]
+        ],
+        "intercept": [
+          "-222041",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:1",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              9,
+              1
+            ],
+            [
+              19,
+              -1
+            ],
+            [
+              37,
+              2
+            ],
+            [
+              41,
+              2
+            ],
+            [
+              57,
+              -2
+            ],
+            [
+              59,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-201387",
+            "1000000"
+          ],
+          [
+            "-46587",
+            "250000"
+          ]
+        ],
+        "intercept": [
+          "-77547",
+          "400000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:2",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              28,
+              -1
+            ],
+            [
+              43,
+              -2
+            ],
+            [
+              49,
+              1
+            ],
+            [
+              59,
+              -1
+            ],
+            [
+              70,
+              1
+            ],
+            [
+              85,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-605511",
+            "1000000"
+          ],
+          [
+            "-297677",
+            "500000"
+          ]
+        ],
+        "intercept": [
+          "-240173",
+          "400000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "9",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:3",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              13,
+              -2
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              32,
+              2
+            ],
+            [
+              80,
+              -1
+            ],
+            [
+              81,
+              -1
+            ],
+            [
+              89,
+              -2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-34461",
+            "500000"
+          ],
+          [
+            "-55493",
+            "1000000"
+          ]
+        ],
+        "intercept": [
+          "-24883",
+          "400000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:4",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              31,
+              2
+            ],
+            [
+              32,
+              1
+            ],
+            [
+              44,
+              2
+            ],
+            [
+              50,
+              -1
+            ],
+            [
+              84,
+              -1
+            ],
+            [
+              88,
+              -2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "471849",
+            "500000"
+          ],
+          [
+            "237107",
+            "250000"
+          ]
+        ],
+        "intercept": [
+          "946063",
+          "1000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:5",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              3,
+              1
+            ],
+            [
+              11,
+              -1
+            ],
+            [
+              56,
+              -1
+            ],
+            [
+              61,
+              2
+            ],
+            [
+              68,
+              -2
+            ],
+            [
+              78,
+              2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "95311",
+            "200000"
+          ],
+          [
+            "495479",
+            "1000000"
+          ]
+        ],
+        "intercept": [
+          "486017",
+          "1000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:6",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              3,
+              1
+            ],
+            [
+              40,
+              -2
+            ],
+            [
+              43,
+              1
+            ],
+            [
+              44,
+              -2
+            ],
+            [
+              66,
+              -2
+            ],
+            [
+              87,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-4357",
+            "125000"
+          ],
+          [
+            "-4717",
+            "200000"
+          ]
+        ],
+        "intercept": [
+          "-58441",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:7",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              42,
+              2
+            ],
+            [
+              51,
+              -1
+            ],
+            [
+              52,
+              1
+            ],
+            [
+              70,
+              -2
+            ],
+            [
+              72,
+              -2
+            ],
+            [
+              87,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-187357",
+            "250000"
+          ],
+          [
+            "-46789",
+            "62500"
+          ]
+        ],
+        "intercept": [
+          "-374513",
+          "500000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:8",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              15,
+              2
+            ],
+            [
+              28,
+              -2
+            ],
+            [
+              29,
+              -1
+            ],
+            [
+              38,
+              -2
+            ],
+            [
+              72,
+              2
+            ],
+            [
+              77,
+              2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "146043",
+            "200000"
+          ],
+          [
+            "367599",
+            "500000"
+          ]
+        ],
+        "intercept": [
+          "1465413",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "21",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:9",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              23,
+              -1
+            ],
+            [
+              36,
+              -1
+            ],
+            [
+              56,
+              1
+            ],
+            [
+              63,
+              1
+            ],
+            [
+              66,
+              1
+            ],
+            [
+              81,
+              2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-872899",
+            "1000000"
+          ],
+          [
+            "-865117",
+            "1000000"
+          ]
+        ],
+        "intercept": [
+          "-54313",
+          "62500"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "9",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:10",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              9,
+              1
+            ],
+            [
+              23,
+              2
+            ],
+            [
+              40,
+              2
+            ],
+            [
+              59,
+              2
+            ],
+            [
+              60,
+              2
+            ],
+            [
+              73,
+              -2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-997793",
+            "1000000"
+          ],
+          [
+            "-62129",
+            "62500"
+          ]
+        ],
+        "intercept": [
+          "-1991857",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "21",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:11",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              16,
+              2
+            ],
+            [
+              29,
+              2
+            ],
+            [
+              34,
+              2
+            ],
+            [
+              35,
+              -2
+            ],
+            [
+              70,
+              -2
+            ],
+            [
+              87,
+              1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "1813",
+            "200000"
+          ],
+          [
+            "13487",
+            "1000000"
+          ]
+        ],
+        "intercept": [
+          "2819",
+          "250000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "21",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:12",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              4,
+              1
+            ],
+            [
+              29,
+              2
+            ],
+            [
+              42,
+              -1
+            ],
+            [
+              59,
+              -1
+            ],
+            [
+              83,
+              1
+            ],
+            [
+              84,
+              -2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "19283",
+            "25000"
+          ],
+          [
+            "391833",
+            "500000"
+          ]
+        ],
+        "intercept": [
+          "777493",
+          "1000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "12",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:13",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              10,
+              -1
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              39,
+              2
+            ],
+            [
+              44,
+              1
+            ],
+            [
+              56,
+              1
+            ],
+            [
+              78,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "411557",
+            "500000"
+          ],
+          [
+            "826627",
+            "1000000"
+          ]
+        ],
+        "intercept": [
+          "1649741",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "12",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:14",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              4,
+              -1
+            ],
+            [
+              9,
+              -1
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              66,
+              1
+            ],
+            [
+              69,
+              2
+            ],
+            [
+              71,
+              -2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-108633",
+            "500000"
+          ],
+          [
+            "-215903",
+            "1000000"
+          ]
+        ],
+        "intercept": [
+          "-433169",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "12",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:15",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              6,
+              2
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              25,
+              -2
+            ],
+            [
+              52,
+              2
+            ],
+            [
+              70,
+              -2
+            ],
+            [
+              88,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "892727",
+            "1000000"
+          ],
+          [
+            "224511",
+            "250000"
+          ]
+        ],
+        "intercept": [
+          "1790771",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "18",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:16",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              14,
+              2
+            ],
+            [
+              43,
+              -1
+            ],
+            [
+              49,
+              2
+            ],
+            [
+              65,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "532731",
+            "1000000"
+          ],
+          [
+            "544659",
+            "1000000"
+          ]
+        ],
+        "intercept": [
+          "107739",
+          "200000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:17",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              3,
+              -1
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              21,
+              2
+            ],
+            [
+              28,
+              -2
+            ],
+            [
+              36,
+              2
+            ],
+            [
+              64,
+              1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-33617",
+            "100000"
+          ],
+          [
+            "-65911",
+            "200000"
+          ]
+        ],
+        "intercept": [
+          "-26629",
+          "80000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "18",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:18",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              5,
+              1
+            ],
+            [
+              10,
+              -1
+            ],
+            [
+              28,
+              1
+            ],
+            [
+              39,
+              1
+            ],
+            [
+              43,
+              -2
+            ],
+            [
+              80,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-70469",
+            "125000"
+          ],
+          [
+            "-555887",
+            "1000000"
+          ]
+        ],
+        "intercept": [
+          "-1119639",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "9",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:19",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              21,
+              1
+            ],
+            [
+              28,
+              2
+            ],
+            [
+              42,
+              2
+            ],
+            [
+              51,
+              2
+            ],
+            [
+              53,
+              2
+            ],
+            [
+              80,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-534909",
+            "1000000"
+          ],
+          [
+            "-520487",
+            "1000000"
+          ]
+        ],
+        "intercept": [
+          "-263849",
+          "500000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "18",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:20",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              5,
+              1
+            ],
+            [
+              16,
+              -1
+            ],
+            [
+              40,
+              2
+            ],
+            [
+              55,
+              -2
+            ],
+            [
+              71,
+              -1
+            ],
+            [
+              74,
+              -2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "57049",
+            "125000"
+          ],
+          [
+            "18717",
+            "40000"
+          ]
+        ],
+        "intercept": [
+          "924317",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:21",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              3,
+              -1
+            ],
+            [
+              37,
+              -2
+            ],
+            [
+              48,
+              2
+            ],
+            [
+              63,
+              2
+            ],
+            [
+              76,
+              2
+            ],
+            [
+              78,
+              2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-464413",
+            "500000"
+          ],
+          [
+            "-462247",
+            "500000"
+          ]
+        ],
+        "intercept": [
+          "-46333",
+          "50000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "21",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:22",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              36,
+              1
+            ],
+            [
+              42,
+              -1
+            ],
+            [
+              48,
+              2
+            ],
+            [
+              54,
+              -1
+            ],
+            [
+              81,
+              2
+            ],
+            [
+              86,
+              1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-347693",
+            "1000000"
+          ],
+          [
+            "-34611",
+            "100000"
+          ]
+        ],
+        "intercept": [
+          "-693803",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "12",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:23",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              17,
+              -1
+            ],
+            [
+              21,
+              -2
+            ],
+            [
+              29,
+              1
+            ],
+            [
+              38,
+              -2
+            ],
+            [
+              63,
+              -2
+            ],
+            [
+              80,
+              1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "387683",
+            "500000"
+          ],
+          [
+            "392133",
+            "500000"
+          ]
+        ],
+        "intercept": [
+          "97477",
+          "125000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:24",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              2,
+              -2
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              41,
+              -2
+            ],
+            [
+              65,
+              -1
+            ],
+            [
+              77,
+              -2
+            ],
+            [
+              86,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-866757",
+            "1000000"
+          ],
+          [
+            "-432507",
+            "500000"
+          ]
+        ],
+        "intercept": [
+          "-1731771",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "18",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:25",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              2,
+              1
+            ],
+            [
+              14,
+              -1
+            ],
+            [
+              18,
+              -2
+            ],
+            [
+              31,
+              -1
+            ],
+            [
+              40,
+              -2
+            ],
+            [
+              67,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "143177",
+            "200000"
+          ],
+          [
+            "91139",
+            "125000"
+          ]
+        ],
+        "intercept": [
+          "1444997",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "12",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:26",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              36,
+              2
+            ],
+            [
+              50,
+              1
+            ],
+            [
+              54,
+              2
+            ],
+            [
+              63,
+              1
+            ],
+            [
+              72,
+              -1
+            ],
+            [
+              76,
+              2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "77889",
+            "250000"
+          ],
+          [
+            "3167",
+            "10000"
+          ]
+        ],
+        "intercept": [
+          "19633",
+          "62500"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:27",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              1,
+              -1
+            ],
+            [
+              10,
+              -2
+            ],
+            [
+              24,
+              -1
+            ],
+            [
+              64,
+              1
+            ],
+            [
+              76,
+              2
+            ],
+            [
+              88,
+              -2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-498667",
+            "1000000"
+          ],
+          [
+            "-243449",
+            "500000"
+          ]
+        ],
+        "intercept": [
+          "-197113",
+          "400000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:28",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              31,
+              1
+            ],
+            [
+              34,
+              2
+            ],
+            [
+              41,
+              -1
+            ],
+            [
+              54,
+              -2
+            ],
+            [
+              63,
+              -1
+            ],
+            [
+              81,
+              -1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "-112099",
+            "125000"
+          ],
+          [
+            "-44511",
+            "50000"
+          ]
+        ],
+        "intercept": [
+          "-446753",
+          "500000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "12",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:29",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              1,
+              -1
+            ],
+            [
+              6,
+              -2
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              16,
+              2
+            ],
+            [
+              29,
+              -2
+            ],
+            [
+              77,
+              2
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "690589",
+            "1000000"
+          ],
+          [
+            "69469",
+            "100000"
+          ]
+        ],
+        "intercept": [
+          "1385279",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "18",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:30",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              23,
+              2
+            ],
+            [
+              32,
+              -2
+            ],
+            [
+              39,
+              1
+            ],
+            [
+              54,
+              -1
+            ],
+            [
+              67,
+              -1
+            ],
+            [
+              84,
+              1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "43659",
+            "500000"
+          ],
+          [
+            "11693",
+            "125000"
+          ]
+        ],
+        "intercept": [
+          "90431",
+          "1000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "12",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    },
+    {
+      "group": "additional_public_sparse_controls",
+      "id": "STANDARD:SPARSE:31",
+      "stratum": "SPARSE",
+      "observation_kind": "integer_polynomial",
+      "output": {
+        "status": "COMMIT",
+        "scope": "declared_class_observational_equivalence",
+        "candidate": {
+          "kind": "sparse",
+          "terms": [
+            [
+              18,
+              -2
+            ],
+            [
+              49,
+              1
+            ],
+            [
+              60,
+              -2
+            ],
+            [
+              84,
+              -1
+            ],
+            [
+              85,
+              2
+            ],
+            [
+              86,
+              1
+            ]
+          ]
+        },
+        "interval": [
+          [
+            "22117",
+            "1000000"
+          ],
+          [
+            "469",
+            "15625"
+          ]
+        ],
+        "intercept": [
+          "52133",
+          "2000000"
+        ]
+      },
+      "reason": "decoded",
+      "details": {
+        "norm2": "15",
+        "support": 6
+      },
+      "work": {
+        "materializations": 2,
+        "candidate_coordinate_evaluations": 96,
+        "candidate_feasibility_checks": 1,
+        "integer_divisions": 3994,
+        "integer_dot_products": 175,
+        "gram_updates": 0,
+        "projection_updates": 1891,
+        "nearest_plane_steps": 62
+      },
+      "score": {
+        "support_match": true,
+        "coefficient_match": true,
+        "value_match": true,
+        "symbolic_identity_match": true,
+        "primary_recovery_success": true,
+        "correct_issued_commitment": true,
+        "incorrect_issued_commitment": false,
+        "intercept_interval_covers_truth": true,
+        "certificate_valid": null
+      }
+    }
+  ],
+  "controls": {
+    "corrupted_discretionary_read_rejected": true
+  }
+}
