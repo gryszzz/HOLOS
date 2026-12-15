@@ -79,3 +79,6 @@ console.log("M3.2 public core smoke: "+JSON.stringify(require("./m32-public-core
 
 // Deterministic public algorithm controls; not a feasibility benchmark.
 require("./m32-recovery-smoke.js").run().then(r=>console.log("M3.2 recovery smoke: "+JSON.stringify(r))).catch(e=>{console.error(e);process.exitCode=1});
+
+// Separate exploratory correctness replay, not an approved M3.2 method or feasibility result.
+assert.ok(strictArchiveDiff("m32-exploratory-lattice",require("./m32-exploratory-lattice-test.js").run(),fs.readFileSync(path.join(__dirname,"m32-exploratory-lattice-result.json"),"utf8")),"M3.2 exploratory lattice archive discrepancy");
