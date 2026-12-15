@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/physics-sparc.yml'
+      - 'physics/sparc/full-audit.js'
   workflow_dispatch:
 permissions:
   contents: read
