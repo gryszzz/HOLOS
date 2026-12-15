@@ -1,8 +1,5 @@
 name: M3.2 exploratory capped comparison
 on:
-  push:
-    paths:
-      - '.github/workflows/m32-exploratory-panel.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -50,6 +47,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: m32-exploratory-${{ matrix.method }}-${{ matrix.mode }}
-          path: ${{ runner.temp }}/m32-public-output
+          path: ${{ runner.temp }}/m32-exploratory-output
           if-no-files-found: warn
           retention-days: 30
