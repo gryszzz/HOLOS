@@ -1,0 +1,55 @@
+name: M3.2 exploratory capped comparison
+on:
+  push:
+    paths:
+      - '.github/workflows/m32-exploratory-panel.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        method: [G0, OMP, CAGS, HOLOS, LATTICE]
+        mode: [passive, active]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify deterministic public recovery controls
+        run: node discovery/m32-exploratory-engine-test.js
+      - name: Provision dedicated memory-controller cgroup on runner
+        shell: bash
+        run: |
+          set -euo pipefail
+          parent="/sys/fs/cgroup/m32-public-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          grep -qw memory /sys/fs/cgroup/cgroup.controllers
+          if ! grep -qw memory /sys/fs/cgroup/cgroup.subtree_control; then
+            echo +memory | sudo tee /sys/fs/cgroup/cgroup.subtree_control >/dev/null
+          fi
+          sudo mkdir "$parent"
+          echo +memory | sudo tee "$parent/cgroup.subtree_control" >/dev/null
+          echo "M32_CGROUP_PARENT=$parent" >> "$GITHUB_ENV"
+      - name: Execute public-only panel with capped worker
+        shell: bash
+        env:
+          M32_METHOD: ${{ matrix.method }}
+          M32_MODE: ${{ matrix.mode }}
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/m32-exploratory-output"
+          mkdir -p "$out"
+          sudo env M32_CGROUP_PARENT="$M32_CGROUP_PARENT" M32_OUTPUT="$out" M32_METHOD="$M32_METHOD" M32_MODE="$M32_MODE" "$(command -v node)" discovery/m32-exploratory-panel.js
+      - name: Preserve public results even on failed controls
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: m32-exploratory-${{ matrix.method }}-${{ matrix.mode }}
+          path: ${{ runner.temp }}/m32-public-output
+          if-no-files-found: warn
+          retention-days: 30
