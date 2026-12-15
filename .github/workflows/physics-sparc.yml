@@ -17,8 +17,7 @@ jobs:
           node-version: '22'
       - name: Replay NGC3198 control
         run: |
-          node physics/sparc/control.js > /tmp/ngc3198-control-result.json
-          cmp /tmp/ngc3198-control-result.json physics/sparc/ngc3198-control-result.json
+          node physics/sparc/replay-control.js "$RUNNER_TEMP/sparc"
       - name: Retrieve published SPARC data
         shell: bash
         run: |
