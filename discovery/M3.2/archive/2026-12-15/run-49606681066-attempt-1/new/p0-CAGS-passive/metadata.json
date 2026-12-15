@@ -1,0 +1,114 @@
+{
+  "seed": "0000000000000000000000000000000000000000000000000000000000000000",
+  "condition": "STANDARD",
+  "method": "CAGS",
+  "mode": "passive",
+  "machine": {
+    "platform": "linux",
+    "release": "7.0.0-1020-azure",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
+    "logical_cpus": 4,
+    "node": "v22.16.0",
+    "total_memory": 16759431168
+  },
+  "manifest": {
+    "G0": {
+      "n": 2,
+      "integer_polynomial": 1,
+      "rational": 1,
+      "other": 0,
+      "p_integer": [
+        "6739",
+        "9339"
+      ],
+      "count_minus_expected": [
+        "-4139",
+        "9339"
+      ],
+      "fraction_minus_expected": [
+        "-4139",
+        "18678"
+      ]
+    },
+    "SPARSE": {
+      "n": 2,
+      "integer_polynomial": 2,
+      "rational": 0,
+      "other": 0,
+      "p_integer": [
+        "1",
+        "1"
+      ],
+      "count_minus_expected": [
+        "0",
+        "1"
+      ],
+      "fraction_minus_expected": [
+        "0",
+        "1"
+      ]
+    },
+    "BOUNDARY": {
+      "n": 2,
+      "integer_polynomial": 0,
+      "rational": 0,
+      "other": 2,
+      "p_integer": [
+        "0",
+        "1"
+      ],
+      "count_minus_expected": [
+        "0",
+        "1"
+      ],
+      "fraction_minus_expected": [
+        "0",
+        "1"
+      ]
+    },
+    "LARGER": {
+      "n": 2,
+      "integer_polynomial": 0,
+      "rational": 0,
+      "other": 2,
+      "p_integer": [
+        "0",
+        "1"
+      ],
+      "count_minus_expected": [
+        "0",
+        "1"
+      ],
+      "fraction_minus_expected": [
+        "0",
+        "1"
+      ]
+    },
+    "ALIAS": {
+      "n": 2,
+      "integer_polynomial": 2,
+      "rational": 0,
+      "other": 0,
+      "p_integer": [
+        "8039",
+        "9339"
+      ],
+      "count_minus_expected": [
+        "2600",
+        "9339"
+      ],
+      "fraction_minus_expected": [
+        "1300",
+        "9339"
+      ]
+    }
+  },
+  "limits": {
+    "wall_seconds": 60,
+    "memory_bytes": 2147483648
+  },
+  "scope": "P0 instrumented exploratory rerun; not formal feasibility or approved arm",
+  "commit": "82aa8eaf947b3f677bad7bab1abe8e4a4b266507",
+  "run_id": "49606681066",
+  "run_attempt": "1"
+}

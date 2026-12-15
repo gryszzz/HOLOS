@@ -1,0 +1,16 @@
+{
+  "scope": "preflight only, not comparative evidence",
+  "checks": [
+    "instrumentation semantics and operator counts",
+    "atomic budget failure and timeout guard",
+    "real cgroup-capped investigator",
+    "separate terminal scorer",
+    "all five investigator arithmetic modules",
+    "complete 48-read transcript",
+    "ledger replay"
+  ],
+  "case_id": "STANDARD:SPARSE:0",
+  "wall_time": 7.250842979,
+  "peak_memory_bytes": 66789376,
+  "commit": "82aa8eaf947b3f677bad7bab1abe8e4a4b266507"
+}
