@@ -1,0 +1,33 @@
+name: M3.2 exploratory arithmetic regression
+on:
+  push:
+    paths:
+      - '.github/workflows/m32-exploratory-regression.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  public-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Exact lattice archive replay
+        run: |
+          node discovery/m32-exploratory-lattice-test.js > /tmp/m32-lattice.json
+          cmp /tmp/m32-lattice.json discovery/m32-exploratory-lattice-result.json
+      - name: Public exact arithmetic equivalence and diagnostic timing
+        run: |
+          node discovery/m32-exploratory-fast-shared-test.js | tee /tmp/m32-fast-shared.json
+      - name: Preserve diagnostic logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: exploratory-arithmetic-regression
+          path: |
+            /tmp/m32-lattice.json
+            /tmp/m32-fast-shared.json
+          if-no-files-found: warn
