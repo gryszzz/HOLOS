@@ -1,0 +1,159 @@
+name: M3.2 P0 audited public closure
+on:
+  push:
+    paths:
+      - '.github/workflows/m32-p0-closure.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - name: Provision memory cap and execute real public preflight
+        shell: bash
+        run: |
+          set -euo pipefail
+          parent="/sys/fs/cgroup/holos-p0-${GITHUB_RUN_ID}-preflight"
+          grep -qw memory /sys/fs/cgroup/cgroup.controllers
+          if ! grep -qw memory /sys/fs/cgroup/cgroup.subtree_control; then
+            echo +memory | sudo tee /sys/fs/cgroup/cgroup.subtree_control >/dev/null
+          fi
+          sudo mkdir "$parent"
+          echo +memory | sudo tee "$parent/cgroup.subtree_control" >/dev/null
+          out="$RUNNER_TEMP/p0-preflight"
+          mkdir -p "$out"
+          sudo env M32_CGROUP_PARENT="$parent" M32_OUTPUT="$out" M32_COMMIT="$GITHUB_SHA" "$(command -v node)" --expose-internals discovery/m32-p0-preflight.js
+          cd "$out"
+          sha256sum preflight.json preflight-record.json > SHA256SUMS
+      - name: Upload preflight traces
+        uses: actions/upload-artifact@v4
+        with:
+          name: p0-preflight
+          path: ${{ runner.temp }}/p0-preflight
+          if-no-files-found: error
+  verify-artifact:
+    needs: preflight
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: p0-preflight
+          path: ${{ runner.temp }}/p0-verified
+      - name: Verify downloaded artifact before allowing any panel job
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/p0-verified"
+          sha256sum --check SHA256SUMS
+          test -s preflight-record.json
+          test -s preflight.json
+  panel:
+    needs: verify-artifact
+    runs-on: ubuntu-latest
+    timeout-minutes: 16
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        method: [G0, OMP, CAGS, HOLOS, LATTICE]
+        mode: [passive, active]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - name: Provision dedicated process-tree memory cap
+        shell: bash
+        run: |
+          set -euo pipefail
+          parent="/sys/fs/cgroup/holos-p0-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          grep -qw memory /sys/fs/cgroup/cgroup.controllers
+          if ! grep -qw memory /sys/fs/cgroup/cgroup.subtree_control; then
+            echo +memory | sudo tee /sys/fs/cgroup/cgroup.subtree_control >/dev/null
+          fi
+          sudo mkdir "$parent"
+          echo +memory | sudo tee "$parent/cgroup.subtree_control" >/dev/null
+          echo "M32_CGROUP_PARENT=$parent" >> "$GITHUB_ENV"
+      - name: Execute audited public panel arm
+        shell: bash
+        env:
+          M32_METHOD: ${{ matrix.method }}
+          M32_MODE: ${{ matrix.mode }}
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/p0-arm"
+          mkdir -p "$out"
+          { git rev-parse HEAD; node --version; uname -a; lscpu; cat /etc/os-release; printf 'run=%s attempt=%s runner=%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$RUNNER_OS"; } > "$out/environment.txt"
+          git ls-files discovery | grep -E '/(m32-|m31-representation-policy)' | xargs sha256sum > "$out/source-sha256.txt"
+          sudo env M32_CGROUP_PARENT="$M32_CGROUP_PARENT" M32_OUTPUT="$out" M32_METHOD="$M32_METHOD" M32_MODE="$M32_MODE" M32_COMMIT="$GITHUB_SHA" M32_RUN_ID="$GITHUB_RUN_ID" M32_RUN_ATTEMPT="$GITHUB_RUN_ATTEMPT" "$(command -v node)" discovery/m32-p0-panel.js
+      - name: Hash all available outcomes even on failure
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/p0-arm"
+          find . -maxdepth 1 -type f ! -name SHA256SUMS -printf '%f\n' | LC_ALL=C sort | xargs -r sha256sum > SHA256SUMS
+          test -s SHA256SUMS
+      - name: Preserve complete arm traces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: p0-${{ matrix.method }}-${{ matrix.mode }}
+          path: ${{ runner.temp }}/p0-arm
+          if-no-files-found: error
+          retention-days: 90
+  archive:
+    needs: [verify-artifact, panel]
+    if: always() && needs.verify-artifact.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - name: Download new evidence
+        uses: actions/download-artifact@v4
+        with:
+          pattern: p0-*
+          path: ${{ runner.temp }}/p0-evidence/new
+      - name: Preserve original run artifacts before expiry
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49331206877
+          path: ${{ runner.temp }}/p0-evidence/original
+      - name: Preserve GRAVITY-01 evidence without running physics
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49451168970
+          path: ${{ runner.temp }}/p0-evidence/gravity01
+      - name: Generate report and durable archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="discovery/M3.2/archive/2026-12-15/run-${GITHUB_RUN_ID}-attempt-${GITHUB_RUN_ATTEMPT}"
+          mkdir -p "$root"
+          cp -a "$RUNNER_TEMP/p0-evidence/." "$root/"
+          status=0
+          node discovery/m32-p0-report.js "$root" || status=$?
+          printf 'report_exit=%s\nsource_commit=%s\nrun=%s\n' "$status" "$GITHUB_SHA" "$GITHUB_RUN_ID" > "$root/archive-status.txt"
+          (cd "$root"; find . -type f ! -name ARCHIVE-SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > ARCHIVE-SHA256SUMS)
+          git config user.name "HOLOS archive CI"
+          git config user.email "actions@users.noreply.github.com"
+          git add "$root"
+          git commit -m "Archive P0 public comparison run $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT (including failures)"
+          git push origin "HEAD:refs/heads/archive/m32-p0-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          exit "$status"
