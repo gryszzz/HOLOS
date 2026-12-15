@@ -50,6 +50,15 @@ function install(){const old=Module._extensions[".js"];Module._extensions[".js"]
  // Only phase markers and accounting-order changes. No recovery objective changes.
  if(base==="m32-exploratory-engine.js"){
   src=src.replace("fast=fastShared(lib,offaxis);","__p0.phase('shared_setup');fast=fastShared(lib,offaxis);").replace("await acquire(query,mode);","__p0.phase('acquisition');await acquire(query,mode);").replace("output=shared();","__p0.phase('T_and_library');output=shared();").replace("trace.branch=method;t=now();","trace.branch=method;t=now();__p0.phase('recovery_'+method);");
+  function edit(a,b){if(!src.includes(a))throw Error("P0 frozen source patch mismatch: "+a);src=src.replace(a,b)}
+  // Rank test is algebra, not a fitted model; reserve before constructing a full-rank LS fit.
+  edit("const trial=ls([...support,k].map(i=>xc[i]),zc);if(trial!==null){j=k;b=trial;break}","const trialCols=[...support,k].map(i=>xc[i]);if(solve(gram(trialCols),trialCols.map(()=>zero))!==null){B.model(reads.length,false);const trial=ls(trialCols,zc);if(trial===null)throw Error('rank/fit mismatch');j=k;b=trial;break}");
+  edit("B.model(reads.length,false);r=zc.map","r=zc.map");
+  edit("evalSparse(ss.map((k,i)=>[k,a[i]]));","B.model(reads.length,true);evalSparse(ss.map((k,i)=>[k,a[i]]),true);");
+  edit("let a=Array(90).fill(0);B.model(reads.length,false);","B.model(reads.length,false);let a=Array(90).fill(0);");
+  edit("q=solve(mat,y.slice(0,13).map(v=>R(v)));","q=(B.model(reads.length,false),solve(mat,y.slice(0,13).map(v=>R(v))));");
+  edit('if(!q)return "integer_branch_excluded";B.model(reads.length,false);','if(!q)return "integer_branch_excluded";');
+
  }
  mod._compile(transform(src,base),file)}else old(mod,file)};return ()=>{Module._extensions[".js"]=old}}
 function snapshot(){const rows={};for(const [k,b] of counters){const max=b.maxPositive>-b.minNegative?b.maxPositive:-b.minNegative;rows[k]={bigint:b.bigint,number:b.number,events:b.events,peak_bigint_bits:max===0n?0:max.toString(2).length}}return {schema:"m32-p0-source-arithmetic-v1",parser_version:acorn.version,coverage:"selected investigator mathematical modules, executed JS numeric operators and tagged rational/matrix calls; no V8 limb counts, native library internals, or scorer operations; Number control operations included; native BigInt conversions counted",site_inventory:inventory,by_module_phase:rows}}
