@@ -1,0 +1,238 @@
+{
+  "run_id": 49451168970,
+  "commit": "426a94464dbca251015a11f230967d3659b7bf26",
+  "interpretation": "Inconclusive weak exploratory signal; no independent validation; further physics experiments deferred.",
+  "results": [
+    {
+      "scenario": {
+        "id": "nominal",
+        "ml": 1,
+        "d": 0,
+        "i": 0
+      },
+      "n_galaxies": 122,
+      "n_radii": 2324,
+      "metrics": {
+        "fixed_RAR": {
+          "equal_galaxy_rmse_dex": 0.14542469576907868,
+          "pooled_rmse_dex": 0.1289531307953189
+        },
+        "acceleration": {
+          "equal_galaxy_rmse_dex": 0.14610828565241443,
+          "pooled_rmse_dex": 0.1312110104460333
+        },
+        "geometry_controls": {
+          "equal_galaxy_rmse_dex": 0.14509807388524965,
+          "pooled_rmse_dex": 0.12992144379742637
+        },
+        "gradient": {
+          "equal_galaxy_rmse_dex": 0.14485589512480462,
+          "pooled_rmse_dex": 0.12923406890491412
+        }
+      },
+      "gradient_vs_geometry": {
+        "mean_galaxy_mse_gain": 0.000070220692800973,
+        "galaxies_improved": 66,
+        "galaxies_worsened": 56
+      }
+    },
+    {
+      "scenario": {
+        "id": "stellar_low",
+        "ml": 0.75,
+        "d": 0,
+        "i": 0
+      },
+      "n_galaxies": 122,
+      "n_radii": 2324,
+      "metrics": {
+        "fixed_RAR": {
+          "equal_galaxy_rmse_dex": 0.15547774404870973,
+          "pooled_rmse_dex": 0.15023248399419814
+        },
+        "acceleration": {
+          "equal_galaxy_rmse_dex": 0.14991102239757115,
+          "pooled_rmse_dex": 0.13396867838953816
+        },
+        "geometry_controls": {
+          "equal_galaxy_rmse_dex": 0.14481912891677726,
+          "pooled_rmse_dex": 0.1296792933963147
+        },
+        "gradient": {
+          "equal_galaxy_rmse_dex": 0.14466828295227951,
+          "pooled_rmse_dex": 0.12910004510792497
+        }
+      },
+      "gradient_vs_geometry": {
+        "mean_galaxy_mse_gain": 0.00004366800785334653,
+        "galaxies_improved": 66,
+        "galaxies_worsened": 56
+      }
+    },
+    {
+      "scenario": {
+        "id": "stellar_high",
+        "ml": 1.25,
+        "d": 0,
+        "i": 0
+      },
+      "n_galaxies": 122,
+      "n_radii": 2324,
+      "metrics": {
+        "fixed_RAR": {
+          "equal_galaxy_rmse_dex": 0.15655475993939358,
+          "pooled_rmse_dex": 0.1388568494584178
+        },
+        "acceleration": {
+          "equal_galaxy_rmse_dex": 0.14426616148121874,
+          "pooled_rmse_dex": 0.1299250832696401
+        },
+        "geometry_controls": {
+          "equal_galaxy_rmse_dex": 0.14527085915535906,
+          "pooled_rmse_dex": 0.13003516915560628
+        },
+        "gradient": {
+          "equal_galaxy_rmse_dex": 0.14498044986380554,
+          "pooled_rmse_dex": 0.12928718223726626
+        }
+      },
+      "gradient_vs_geometry": {
+        "mean_galaxy_mse_gain": 0.00008429167702474373,
+        "galaxies_improved": 64,
+        "galaxies_worsened": 58
+      }
+    },
+    {
+      "scenario": {
+        "id": "distance_low",
+        "ml": 1,
+        "d": -1,
+        "i": 0
+      },
+      "n_galaxies": 122,
+      "n_radii": 2324,
+      "metrics": {
+        "fixed_RAR": {
+          "equal_galaxy_rmse_dex": 0.17253848622213,
+          "pooled_rmse_dex": 0.16913527425216424
+        },
+        "acceleration": {
+          "equal_galaxy_rmse_dex": 0.15923464061324075,
+          "pooled_rmse_dex": 0.14580930902091305
+        },
+        "geometry_controls": {
+          "equal_galaxy_rmse_dex": 0.15955373565541997,
+          "pooled_rmse_dex": 0.14533127768899842
+        },
+        "gradient": {
+          "equal_galaxy_rmse_dex": 0.15886069567201014,
+          "pooled_rmse_dex": 0.14435808763585048
+        }
+      },
+      "gradient_vs_geometry": {
+        "mean_galaxy_mse_gain": 0.0002206739322046278,
+        "galaxies_improved": 68,
+        "galaxies_worsened": 54
+      }
+    },
+    {
+      "scenario": {
+        "id": "distance_high",
+        "ml": 1,
+        "d": 1,
+        "i": 0
+      },
+      "n_galaxies": 122,
+      "n_radii": 2324,
+      "metrics": {
+        "fixed_RAR": {
+          "equal_galaxy_rmse_dex": 0.16864601921266464,
+          "pooled_rmse_dex": 0.1500833976670539
+        },
+        "acceleration": {
+          "equal_galaxy_rmse_dex": 0.14691937043424622,
+          "pooled_rmse_dex": 0.1326499763182898
+        },
+        "geometry_controls": {
+          "equal_galaxy_rmse_dex": 0.14528844896020543,
+          "pooled_rmse_dex": 0.1311830815205208
+        },
+        "gradient": {
+          "equal_galaxy_rmse_dex": 0.1452965384905899,
+          "pooled_rmse_dex": 0.1307850240772647
+        }
+      },
+      "gradient_vs_geometry": {
+        "mean_galaxy_mse_gain": -0.0000023506960852387933,
+        "galaxies_improved": 67,
+        "galaxies_worsened": 55
+      }
+    },
+    {
+      "scenario": {
+        "id": "inclination_low",
+        "ml": 1,
+        "d": 0,
+        "i": -1
+      },
+      "n_galaxies": 122,
+      "n_radii": 2324,
+      "metrics": {
+        "fixed_RAR": {
+          "equal_galaxy_rmse_dex": 0.16616237905050896,
+          "pooled_rmse_dex": 0.14666144010096635
+        },
+        "acceleration": {
+          "equal_galaxy_rmse_dex": 0.1623817147922769,
+          "pooled_rmse_dex": 0.14272447044874267
+        },
+        "geometry_controls": {
+          "equal_galaxy_rmse_dex": 0.16296795649186846,
+          "pooled_rmse_dex": 0.1431098306915425
+        },
+        "gradient": {
+          "equal_galaxy_rmse_dex": 0.16293567247724408,
+          "pooled_rmse_dex": 0.14253358865446847
+        }
+      },
+      "gradient_vs_geometry": {
+        "mean_galaxy_mse_gain": 0.000010521477523773898,
+        "galaxies_improved": 66,
+        "galaxies_worsened": 56
+      }
+    },
+    {
+      "scenario": {
+        "id": "inclination_high",
+        "ml": 1,
+        "d": 0,
+        "i": 1
+      },
+      "n_galaxies": 122,
+      "n_radii": 2324,
+      "metrics": {
+        "fixed_RAR": {
+          "equal_galaxy_rmse_dex": 0.15960669663349558,
+          "pooled_rmse_dex": 0.13681474903747173
+        },
+        "acceleration": {
+          "equal_galaxy_rmse_dex": 0.1507547378338347,
+          "pooled_rmse_dex": 0.1340390087829703
+        },
+        "geometry_controls": {
+          "equal_galaxy_rmse_dex": 0.14899784338897712,
+          "pooled_rmse_dex": 0.13164542399230014
+        },
+        "gradient": {
+          "equal_galaxy_rmse_dex": 0.14892511949154857,
+          "pooled_rmse_dex": 0.13114150991362603
+        }
+      },
+      "gradient_vs_geometry": {
+        "mean_galaxy_mse_gain": 0.000021666118994133112,
+        "galaxies_improved": 69,
+        "galaxies_worsened": 53
+      }
+    }
+  ]
+}
