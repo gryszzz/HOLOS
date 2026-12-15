@@ -1,0 +1,44 @@
+name: Physics Lab GRAVITY-01 exploratory grouped test
+on:
+  push:
+    paths:
+      - '.github/workflows/physics-gravity01.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Retrieve pinned public SPARC inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/gravity01"
+          mkdir -p "$p"
+          for file in MassModels_Lelli2016c.mrt SPARC_Lelli2016c.mrt; do
+            curl --fail --location --max-time 30 "https://astroweb.case.edu/SPARC/$file" -o "$p/$file" ||
+              curl --fail --location --max-time 30 "https://astroweb.cwru.edu/SPARC/$file" -o "$p/$file"
+          done
+          cd "$p"
+          printf '%s\n' '9108994b12cc401b94a1768beca61c53ec354779385c9c9cc571049f3043244c  MassModels_Lelli2016c.mrt' '5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243  SPARC_Lelli2016c.mrt' | sha256sum --check
+      - name: Evaluate all seven nuisance scenarios with entire galaxy folds
+        shell: bash
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/gravity01"
+          node physics/sparc/gravity01.js "$p/MassModels_Lelli2016c.mrt" "$p/SPARC_Lelli2016c.mrt" > "$p/result.json"
+          node -e 'const r=require(process.argv[1]); for(const s of r.results) console.log("GRAVITY01 "+JSON.stringify({scenario:s.scenario,n_galaxies:s.n_galaxies,n_radii:s.n_radii,metrics:s.metrics,gradient_vs_geometry:s.gradient_vs_geometry}));' "$p/result.json"
+      - name: Preserve all measurements, fits, predictions and exclusions
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gravity01-public-grouped-test
+          path: ${{ runner.temp }}/gravity01
+          if-no-files-found: warn
+          retention-days: 30
