@@ -20,7 +20,17 @@ async function main(){
  const phases=r.telemetry.arithmetic_counters.by_module_phase;
  for(const n of ["m31-representation-policy.js","m32-exploratory-engine.js","m32-exploratory-fast-shared.js","m32-exact-kernel.js","m32-exploratory-lattice-capped.js"])assert(Object.keys(phases).some(k=>k.startsWith(n+"|")),"missing "+n);
  assert(Object.values(phases).some(x=>x.peak_bigint_bits>64));
- const proof={scope:"preflight only, not comparative evidence",checks:["instrumentation semantics and operator counts","atomic budget failure and timeout guard","real cgroup-capped investigator","separate terminal scorer","all five investigator arithmetic modules","complete 48-read transcript","ledger replay"],case_id:r.record.case_id,wall_time:r.record.wall_time,peak_memory_bytes:r.record.peak_memory_bytes,commit:process.env.M32_COMMIT||null};
+ // Predeclared controls target the two affected methods, compare historical score and logical work.
+ const historical=require("./M3.2/archive/2026-12-15/optimized-historical-scorer-records.json"),regressions=[];
+ for(const [method,mode,index] of [["OMP","passive",0],["CAGS","active",1]]){
+  const c=m.publicCase("00".repeat(32),"STANDARD","SPARSE",index),v=await one(c,method,mode,parent);
+  fs.writeFileSync(p+"/preflight-"+method+".json",JSON.stringify(v,null,2)+"\n");
+  const prev=historical.arms.find(a=>a.name==="public-smoke ("+method+", "+mode+")").records.find(x=>x.case_id===c.id);
+  assert(prev);assert(!v.telemetry.hard_kill);assert(v.telemetry.ledger_verified);assert(v.checkpoints.length>0);
+  for(const k of ["output_status","primary_recovery_success","correct_issued_commitment","incorrect_issued_commitment","materializations","candidate_coordinate_evaluations","candidate_feasibility_checks","budget_exhausted"])assert.deepEqual(v.record[k],prev[k],method+" "+k);
+  regressions.push({method,mode,case_id:c.id,matched_historical_outcome:true,wall_seconds:v.record.wall_time,candidate_coordinate_evaluations:v.record.candidate_coordinate_evaluations});
+ }
+ const proof={regressions,scope:"preflight only, not comparative evidence",checks:["instrumentation semantics and operator counts","atomic budget failure and timeout guard","real cgroup-capped investigator","separate terminal scorer","all five investigator arithmetic modules","complete 48-read transcript","ledger replay"],case_id:r.record.case_id,wall_time:r.record.wall_time,peak_memory_bytes:r.record.peak_memory_bytes,commit:process.env.M32_COMMIT||null};
  fs.writeFileSync(p+"/preflight.json",JSON.stringify(proof,null,2)+"\n");console.log("M32_P0_PREFLIGHT "+JSON.stringify(proof));
 }
 main().catch(e=>{console.error(e);process.exitCode=1});
