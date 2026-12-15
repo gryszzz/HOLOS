@@ -1,4 +1,4 @@
-name: M3.2 P0 audited public closure
+name: M3.2 P0 v2 audited public closure
 on:
   push:
     paths:
@@ -30,9 +30,16 @@ jobs:
           out="$RUNNER_TEMP/p0-preflight"
           mkdir -p "$out"
           sudo env M32_CGROUP_PARENT="$parent" M32_OUTPUT="$out" M32_COMMIT="$GITHUB_SHA" "$(command -v node)" --expose-internals discovery/m32-p0-preflight.js
-          cd "$out"
-          sha256sum preflight.json preflight-record.json > SHA256SUMS
+      - name: Hash preflight evidence even when a control fails
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/p0-preflight"
+          find . -maxdepth 1 -type f ! -name SHA256SUMS -printf '%f\n' | LC_ALL=C sort | xargs -r sha256sum > SHA256SUMS
+          test -s SHA256SUMS
       - name: Upload preflight traces
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: p0-preflight
@@ -53,6 +60,8 @@ jobs:
           cd "$RUNNER_TEMP/p0-verified"
           sha256sum --check SHA256SUMS
           test -s preflight-record.json
+          test -s preflight-OMP.json
+          test -s preflight-CAGS.json
           test -s preflight.json
   panel:
     needs: verify-artifact
