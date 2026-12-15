@@ -60,7 +60,7 @@ function install(){const old=Module._extensions[".js"];Module._extensions[".js"]
   edit("const q=evalSparse(terms,true),delta=r.map((v,i)=>sub(v,q.residual[i])),updated=sub(add(loss,norm(delta)),mul(R(2),dot(r,delta)));if(cmp(updated,q.loss)!==0)throw Error(\'SSE delta invariant\');if(cmp(updated,loss)<0&&(!best||cmp(updated,best.loss)<0))","const q=scaledFit(terms,true),delta=r.map((v,i)=>v-q.residual[i]),updated=loss+idot(delta,delta)-2n*idot(r,delta);if(updated!==q.loss)throw Error(\'SSE delta invariant\');if(updated<loss&&(!best||updated<best.loss))");
   edit("loss:str(best.loss)","loss:str(R(best.loss,(scale*BigInt(reads.length))**2n))");
   edit("trace.cags_sweeps++;let best=null;","trace.cags_sweeps++;let best=null;");
-  edit("if(!best)break;for(const [j,v] of best.changes)","if(!best)break;(trace.cags_moves??=[]).push({changes:best.changes,loss:str(R(best.loss,(scale*BigInt(reads.length))**2n))});for(const [j,v] of best.changes)");
+  edit("if(!best)break;for(const [j,v] of best.changes)","if(!best)break;(trace.cags_moves||(trace.cags_moves=[])).push({changes:best.changes,loss:str(R(best.loss,(scale*BigInt(reads.length))**2n))});for(const [j,v] of best.changes)");
   // The AST counter tracks extrema directly; remove duplicate binary-string conversion on each legacy primitive.
   edit("function bits(v){const s=(v<0n?-v:v).toString(2).length;if(s>work.peak_operand_bits)work.peak_operand_bits=s}","function bits(v){}");
   edit("peak_operand_bits:0","peak_operand_bits:null");
