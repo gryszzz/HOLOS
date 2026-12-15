@@ -1,0 +1,36 @@
+name: P0 independent archived acquisition audit
+on:
+  push:
+    paths:
+      - '.github/workflows/m32-p0-acquisition-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  archived-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - uses: actions/checkout@v4
+        with:
+          ref: archive/m32-p0-49606681066-1
+          path: archived-p0
+      - name: Verify previous archive and independently reconstruct schedules
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="archived-p0/discovery/M3.2/archive/2026-12-15/run-49606681066-attempt-1"
+          (cd "$root"; sha256sum --check ARCHIVE-SHA256SUMS)
+          mkdir -p "$RUNNER_TEMP/p0-acquisition-audit"
+          node discovery/m32-p0-acquisition-audit.js "$root" > "$RUNNER_TEMP/p0-acquisition-audit/result.json"
+          node -e 'const r=require(process.argv[1]);console.log("P0_ACQUISITION_AUDIT "+JSON.stringify({unique_case_modes:r.unique_case_modes,reference_active_steps:r.reference_active_steps,errors:r.errors}))' "$RUNNER_TEMP/p0-acquisition-audit/result.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p0-acquisition-independent-audit
+          path: ${{ runner.temp }}/p0-acquisition-audit
+          if-no-files-found: error
