@@ -13,13 +13,16 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - uses: leanprover/lean-action@v1
-        with:
-          lake-package-directory: formal
-          auto-config: false
-          build: false
-          use-mathlib-cache: false
-          use-github-cache: false
+      - name: Install pinned official Lean release
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/holos-proof"
+          mkdir -p "$out"
+          curl --fail --location --retry 2 --max-time 120 "https://releases.lean-lang.org/lean4/v4.19.0/lean-4.19.0-linux.tar.zst" -o "$RUNNER_TEMP/lean.tar.zst"
+          sha256sum "$RUNNER_TEMP/lean.tar.zst" > "$out/toolchain-download-sha256.txt"
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-4.19.0-linux/bin" >> "$GITHUB_PATH"
       - name: Compile and audit proofs
         working-directory: formal
         shell: bash
@@ -29,6 +32,7 @@ jobs:
           lean --version | tee "$RUNNER_TEMP/holos-proof/version.txt"
           git rev-parse HEAD > "$RUNNER_TEMP/holos-proof/commit.txt"
           sha256sum lean-toolchain lakefile.toml Holos.lean Holos/Foundations.lean > "$RUNNER_TEMP/holos-proof/source-sha256.txt"
+          lake update 2>&1 | tee "$RUNNER_TEMP/holos-proof/lake-update.txt"
           lake build 2>&1 | tee "$RUNNER_TEMP/holos-proof/build.txt"
           lake env lean Holos/Foundations.lean 2>&1 | tee "$RUNNER_TEMP/holos-proof/axioms.txt"
           if grep -E 'sorryAx|warning:.*sorry|^error:' "$RUNNER_TEMP/holos-proof/"{build,axioms}.txt; then exit 1; fi
