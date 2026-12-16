@@ -1,0 +1,47 @@
+name: Spectral intervention public replay
+on:
+  push:
+    paths:
+      - '.github/workflows/spectral-intervention.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Replay exact spectral intervention histograms
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/spectral-intervention"
+          mkdir -p "$out"
+          git rev-parse HEAD > "$out/commit.txt"
+          node --version > "$out/node-version.txt"
+          node research/spectral-intervention/experiment.js > "$out/result.json"
+          cmp research/spectral-intervention/result.json "$out/result.json"
+          echo "SPECTRAL_INTERVENTION exact histogram replay passed"
+      - name: Independently check Graph Atlas small graphs
+        run: |
+          python -m pip install networkx==3.6.1
+          python research/spectral-intervention/atlas_control.py > "$RUNNER_TEMP/spectral-intervention/atlas.json"
+          python -c 'import json,sys; x=json.load(open(sys.argv[1])); print("ATLAS_CONTROL",[(r["n"],r["connected_graphs"],r["cospectral_pairs"]) for r in x["rows"]])' "$RUNNER_TEMP/spectral-intervention/atlas.json"
+      - name: Hash evidence
+        if: always()
+        run: |
+          cd "$RUNNER_TEMP/spectral-intervention"
+          find . -maxdepth 1 -type f ! -name SHA256SUMS -printf '%f\n' | LC_ALL=C sort | xargs -r sha256sum > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spectral-intervention-exact-replay
+          path: ${{ runner.temp }}/spectral-intervention
+          if-no-files-found: error
