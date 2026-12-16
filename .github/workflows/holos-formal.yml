@@ -1,0 +1,43 @@
+name: HOLOS formal proof gate
+on:
+  push:
+    paths:
+      - 'formal/**'
+      - '.github/workflows/holos-formal.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kernel-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal
+          auto-config: false
+          build: false
+          use-mathlib-cache: false
+          use-github-cache: false
+      - name: Compile and audit proofs
+        working-directory: formal
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/holos-proof"
+          lean --version | tee "$RUNNER_TEMP/holos-proof/version.txt"
+          git rev-parse HEAD > "$RUNNER_TEMP/holos-proof/commit.txt"
+          sha256sum lean-toolchain lakefile.toml Holos.lean Holos/Foundations.lean > "$RUNNER_TEMP/holos-proof/source-sha256.txt"
+          lake build 2>&1 | tee "$RUNNER_TEMP/holos-proof/build.txt"
+          lake env lean Holos/Foundations.lean 2>&1 | tee "$RUNNER_TEMP/holos-proof/axioms.txt"
+          if grep -E 'sorryAx|warning:.*sorry|^error:' "$RUNNER_TEMP/holos-proof/"{build,axioms}.txt; then exit 1; fi
+          for theorem in anchored_discrepancy_le unique_compatible strict_half_unique descending_unique triangular_unique strict_boundary_example; do
+            grep -F "'Holos.$theorem'" "$RUNNER_TEMP/holos-proof/axioms.txt"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: holos-kernel-proof-audit
+          path: ${{ runner.temp }}/holos-proof
+          if-no-files-found: error
