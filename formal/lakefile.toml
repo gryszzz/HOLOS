@@ -1,0 +1,6 @@
+name = "holos-formal"
+version = "0.1.0"
+defaultTargets = ["Holos"]
+
+[[lean_lib]]
+name = "Holos"
