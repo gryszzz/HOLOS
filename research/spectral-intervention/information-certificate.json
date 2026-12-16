@@ -1,0 +1,131 @@
+{
+  "schema": "holos.spectral-information.integer-certificate.v1",
+  "scale": "1000000000000000000",
+  "log_100_over_19_interval": [
+    "1660731206821650883",
+    "1660731206821651012"
+  ],
+  "log_10_interval": [
+    "2302585092994045639",
+    "2302585092994045768"
+  ],
+  "scope": "exact conservative integer bounds on equal-prior IID binary Bayes sample complexity at 5 percent mean error; not worst-case conditional error or adaptive access",
+  "results": [
+    {
+      "removed": 6,
+      "observable": "edges",
+      "total": 376740,
+      "affinity_scaled_interval": [
+        "376736554294142255938518",
+        "376736554294142255938529"
+      ],
+      "affinity_denominator": "376740000000000000000000",
+      "necessary": 90789,
+      "sufficient": 251756,
+      "necessary_vertex_removals": 544734,
+      "sufficient_vertex_removals": 1510536
+    },
+    {
+      "removed": 6,
+      "observable": "edge_triangle",
+      "total": 376740,
+      "affinity_scaled_interval": [
+        "376728344442172370417885",
+        "376728344442172370417920"
+      ],
+      "affinity_denominator": "376740000000000000000000",
+      "necessary": 26839,
+      "sufficient": 74426,
+      "necessary_vertex_removals": 161034,
+      "sufficient_vertex_removals": 446556
+    },
+    {
+      "removed": 6,
+      "observable": "full_spectrum",
+      "total": 376740,
+      "affinity_scaled_interval": [
+        "376719976065523513197184",
+        "376719976065523513197262"
+      ],
+      "affinity_denominator": "376740000000000000000000",
+      "necessary": 15623,
+      "sufficient": 43322,
+      "necessary_vertex_removals": 93738,
+      "sufficient_vertex_removals": 259932
+    },
+    {
+      "removed": 7,
+      "observable": "edges",
+      "total": 1184040,
+      "affinity_scaled_interval": [
+        "1184034691939039926900818",
+        "1184034691939039926900830"
+      ],
+      "affinity_denominator": "1184040000000000000000000",
+      "necessary": 185225,
+      "sufficient": 513626,
+      "necessary_vertex_removals": 1296575,
+      "sufficient_vertex_removals": 3595382
+    },
+    {
+      "removed": 7,
+      "observable": "edge_triangle",
+      "total": 1184040,
+      "affinity_scaled_interval": [
+        "1183899776277447173678422",
+        "1183899776277447173678482"
+      ],
+      "affinity_denominator": "1184040000000000000000000",
+      "necessary": 7011,
+      "sufficient": 19443,
+      "necessary_vertex_removals": 49077,
+      "sufficient_vertex_removals": 136101
+    },
+    {
+      "removed": 8,
+      "observable": "edges",
+      "total": 3108105,
+      "affinity_scaled_interval": [
+        "3108098632613274624053608",
+        "3108098632613274624053623"
+      ],
+      "affinity_denominator": "3108105000000000000000000",
+      "necessary": 405325,
+      "sufficient": 1123959,
+      "necessary_vertex_removals": 3242600,
+      "sufficient_vertex_removals": 8991672
+    },
+    {
+      "removed": 8,
+      "observable": "edge_triangle",
+      "total": 3108105,
+      "affinity_scaled_interval": [
+        "3107055765356085019120711",
+        "3107055765356085019120809"
+      ],
+      "affinity_denominator": "3108105000000000000000000",
+      "necessary": 2459,
+      "sufficient": 6821,
+      "necessary_vertex_removals": 19672,
+      "sufficient_vertex_removals": 54568
+    }
+  ],
+  "strict_comparisons": {
+    "more_removed_edges_only_is_worse": {
+      "six_sufficient": 251756,
+      "eight_necessary": 405325,
+      "six_vertex_budget": 1510536,
+      "eight_vertex_budget": 3242600
+    },
+    "eight_edge_triangle_beats_six_full_spectrum": {
+      "eight_sufficient": 6821,
+      "six_necessary": 15623,
+      "eight_vertex_budget": 54568,
+      "six_vertex_budget": 93738
+    },
+    "seven_edge_triangle_beats_six_edge_only": {
+      "seven_sufficient": 19443,
+      "six_necessary": 90789
+    }
+  }
+}
