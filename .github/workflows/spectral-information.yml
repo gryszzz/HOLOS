@@ -1,0 +1,41 @@
+name: Spectral information exact certificate replay
+on:
+  push:
+    paths:
+      - '.github/workflows/spectral-information.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - name: Replay distributions and integer-certified bounds
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/spectral-information"
+          mkdir -p "$out"
+          git rev-parse HEAD > "$out/commit.txt"
+          node --version > "$out/node-version.txt"
+          node research/spectral-intervention/information.js > "$out/information-result.json"
+          node -e 'const fs=require("fs"),a=require("./research/spectral-intervention/information-result.json"),b=JSON.parse(fs.readFileSync(process.argv[1]));if(JSON.stringify(a.records)!==JSON.stringify(b.records)||a.full_mask_cache!==b.full_mask_cache)throw Error("exact histogram mismatch");const c=require("./research/spectral-intervention/information-certificate.js").certify(b);fs.writeFileSync(process.argv[2],JSON.stringify(c,null,2)+"\n");console.log("SPECTRAL_INFORMATION_CERTIFIED "+JSON.stringify(c.strict_comparisons));' "$out/information-result.json" "$out/information-certificate.json"
+          cmp research/spectral-intervention/information-certificate.json "$out/information-certificate.json"
+          echo "SPECTRAL_INFORMATION exact histograms and certificate replay passed"
+      - name: Hash evidence
+        if: always()
+        shell: bash
+        run: |
+          cd "$RUNNER_TEMP/spectral-information"
+          find . -maxdepth 1 -type f ! -name SHA256SUMS -printf '%f\n' | LC_ALL=C sort | xargs -r sha256sum > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spectral-information-exact-replay
+          path: ${{ runner.temp }}/spectral-information
+          if-no-files-found: error
